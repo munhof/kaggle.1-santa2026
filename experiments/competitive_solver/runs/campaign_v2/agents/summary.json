@@ -1,0 +1,32 @@
+{
+  "A1_coupled_miner": {
+    "module": "experiments/competitive_solver/coupled_miner.py",
+    "tests": "experiments/competitive_solver/tests/test_coupled_miner.py",
+    "tests_passed": 6,
+    "status": "completed"
+  },
+  "A2_coupled_synthesizer": {
+    "module": "experiments/competitive_solver/coupled_synthesizer.py",
+    "tests": "experiments/competitive_solver/tests/test_coupled_synthesizer.py",
+    "tests_passed": 12,
+    "status": "completed"
+  },
+  "A3_boundary_optimizer": {
+    "module": "experiments/competitive_solver/boundary_optimizer.py",
+    "tests": "experiments/competitive_solver/tests/test_boundary_optimizer.py",
+    "tests_passed": 9,
+    "status": "completed"
+  },
+  "A4_coupled_integrator": {
+    "module": "experiments/competitive_solver/coupled_integrator.py",
+    "tests": "experiments/competitive_solver/tests/test_coupled_integrator.py",
+    "tests_passed": 5,
+    "status": "completed"
+  },
+  "A5_independent_validator": {
+    "module": "experiments/competitive_solver/validator/validate_coupled.py",
+    "tests": "experiments/competitive_solver/validator/test_validate_coupled.py",
+    "tests_passed": 19,
+    "status": "completed"
+  }
+}

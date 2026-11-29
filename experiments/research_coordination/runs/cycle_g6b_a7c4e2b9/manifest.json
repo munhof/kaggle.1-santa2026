@@ -1,0 +1,104 @@
+{
+  "run_id": "cycle_g6b_a7c4e2b9",
+  "run_dir": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9",
+  "title": "G6-B \u2014 Joint Frontier and Arithmetic Circuit Synthesis",
+  "head": "2ed61cc3b99693abc53896b50c3b24ebafdb5ae2",
+  "prior_g6a": "experiments/research_coordination/runs/cycle_g6a_7wdnoib5",
+  "prior_g5": "experiments/research_coordination/runs/cycle_gemini_s4_g5",
+  "prior_cycle": "experiments/research_coordination/runs/cycle_43zo97pl",
+  "datasets": {
+    "practice": {
+      "puzzles": "practice_puzzles.csv",
+      "baseline": "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/validator/final/practice_best.csv",
+      "ids_file": "experiments/research_coordination/runs/cycle_43zo97pl/practice_ids.json",
+      "full_ids": 200,
+      "full_baseline": 31325,
+      "subset_ids": 20,
+      "subset_baseline": 2612,
+      "sha256": {
+        "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+        "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/validator/final/practice_best.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+        "experiments/research_coordination/runs/cycle_43zo97pl/practice_ids.json": "50970dad0311d8bbf57d18958e3d37b07115e4558b8a643413b60ceae566007b"
+      }
+    },
+    "scored": {
+      "puzzles": "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv",
+      "baseline": "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_baseline.csv",
+      "ids_file": "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_ids.json",
+      "full_ids": 97,
+      "full_baseline": 12372,
+      "reference_full_baseline": 128182,
+      "sha256": {
+        "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+        "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_baseline.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+        "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_ids.json": "55507e665c8e57f1b866eb468c105b979794fefa13f679680a7d9c6018029c07"
+      }
+    }
+  },
+  "input_policy": {
+    "source_attributions": "reports/public_frontier_128182/sources.csv",
+    "attribution_sha256": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+    "excluded_source": "tkm2261",
+    "excluded_from_s1": [
+      "scored_0223",
+      "scored_0287",
+      "scored_0369"
+    ],
+    "excluded_count": 36
+  },
+  "timelimit_recheck_ids": [
+    "scored_0014",
+    "scored_0137",
+    "scored_0221",
+    "scored_0233",
+    "scored_0630",
+    "scored_0654",
+    "scored_0777",
+    "scored_0880",
+    "scored_0957",
+    "scored_0981",
+    "scored_0989"
+  ],
+  "arms": {
+    "B0": "G6-A fixed frontier control",
+    "B1": "Selective removal of 1-2 frontier anchors (F1)",
+    "B2": "Frontier anchor substitution by new shared hubs (F2 + A2)",
+    "B3": "Iterative frontier-synthesis-MILP optimization (A3 loop)",
+    "B4": "Combined B1 + B2 + B3 under matched CPU budget"
+  },
+  "protocol": {
+    "seed": 42,
+    "workers": 1,
+    "block_sizes": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "resource_policy": "one CPU-intensive benchmark at a time"
+  },
+  "status": "COMPLETED",
+  "artifact_sha256": {
+    "protocol.md": "d282739767c22c4b5cc1a2764475793daae94b9209b49791b6007ab5273e136a",
+    "report.md": "be68e6cb3b00c3dc233142db0e37d2f91d82a5345d2f9f699c0fd4f1d8756fce",
+    "timelimit_recheck/recheck_timelimits.py": "5f742c00dd0821b9a4ca04c513f3362c789e2d2489fe4c2d47f342136aefecf4",
+    "timelimit_recheck/recheck_results.jsonl": "8a5db7decb1881aa40b9fec5cddd19293d52bcb4d86abecadcc6b977457392d4",
+    "timelimit_recheck/summary.json": "55830860717c34a6e3d2c5d992ce36a57b8a5f8bb6e92d99e5d257655d97b8e7",
+    "frontier_selection/flexible_frontier.py": "68c7b4c2439927c5c0479b3b0609466cca8e36eeaee6e320f09ca5d381ab4f70",
+    "frontier_selection/test_flexible_frontier.py": "4c6dba9e5cff7cd5ec3e00a01b2ada4a04241354a6737aa40b0d922286addd21",
+    "hub_synthesis/shared_hub_synth.py": "c21fef61cdf0768dd2a72224f277e76c657597ace44a7bf9150d0242f04d9212",
+    "hub_synthesis/test_shared_hub_synth.py": "cef1913af4569cbf27286d61aed971ec75ea773355282e1e6a81976fce3abf37",
+    "iterative_milp/joint_milp.py": "af666c747178ded0d6d262ddd6412d9a5dfb82178e83daba742003287162a348",
+    "iterative_milp/test_joint_milp.py": "2a5ace4715d8e8f2da0808299e86607f9095f09ff60cdc406a6ea0207aebdb6f",
+    "validator/validate_g6b.py": "eb3fcd87e944af992d6153964c0fc9ccc568131c1e3b3cfeea392b4d8e177a38",
+    "validator/test_validate_g6b.py": "9c17019d618b3e6f78954e73d93d92ba10b4ea8ff9d25b1aa1a61150fe35ce55",
+    "benchmarks/run_g6b_benchmark.py": "dfbfa6f68fd05c379afae8366b2cd5b8e9b85e6fbee0300518f00bd6447f0e00",
+    "benchmarks/test_g6b_integration.py": "20f4655205e4593cdd3838371163a4b28eb28797173e0527cca455f6a0166a3b",
+    "benchmarks/practice_filtered/summary.json": "705fa4589117574666ae9fc6641af9c09dad79f4fb18a6af810e80be87bee98c",
+    "benchmarks/scored/summary.json": "5872303a194ed0d55f270f45a1c7dc4ab11cc0745c7e37a0c5d78e1952fc98e8",
+    "portfolios/practice/practice_best.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "portfolios/practice/verification.json": "21f53982abe09fcaca655688e4945169a95e61edb8cfdced617c78a24fa280b9",
+    "portfolios/scored/scored_best.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "portfolios/scored/verification.json": "3f65903d1ad208a491a8a611c87314ebcdc17f3ac16e451af2f54b04b3123a8c"
+  }
+}

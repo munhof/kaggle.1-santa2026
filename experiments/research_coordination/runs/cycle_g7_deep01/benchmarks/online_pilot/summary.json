@@ -1,0 +1,154 @@
+{
+  "snapshot": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g7_deep01/benchmarks/t1_snapshot",
+  "sha256": {
+    "scored_0630_shared.json": "34f04edfe3115ccf0a325bc27eb6d90d206d966177fd5e6fa0881d31b06dd84d",
+    "scored_0696_shared.json": "b18815bf47a58bc634cb04468e574ac5f4f40864c79da952fd0a33635d4f6e9c",
+    "scored_0014_lns.json": "479aafbd0efed0139448fe92c52aeff3f1a54c39ba0fde96b6cfa101bba515d9",
+    "scored_0221_lns.json": "3ee225b9a7e3081d2d9cb5958a8f92abe6a84635838a9de4020316d2032df430"
+  },
+  "budget_per_policy": 20,
+  "keys": [
+    [
+      "scored_0630",
+      "shared"
+    ],
+    [
+      "scored_0696",
+      "shared"
+    ],
+    [
+      "scored_0014",
+      "lns"
+    ],
+    [
+      "scored_0221",
+      "lns"
+    ]
+  ],
+  "policies": {
+    "P0": {
+      "nominal_cpu": 20,
+      "decisions": [
+        {
+          "pair": [
+            "scored_0014",
+            "lns"
+          ],
+          "allocated": 5,
+          "observed_cpu_before": 10.007311086000001,
+          "observed_cpu_after": 15.013566185000002,
+          "status": "running"
+        },
+        {
+          "pair": [
+            "scored_0221",
+            "lns"
+          ],
+          "allocated": 5,
+          "observed_cpu_before": 10.015669442,
+          "observed_cpu_after": 15.022708435999998,
+          "status": "running"
+        },
+        {
+          "pair": [
+            "scored_0630",
+            "shared"
+          ],
+          "allocated": 5,
+          "observed_cpu_before": 9.998408203,
+          "observed_cpu_after": 15.017451145999999,
+          "status": "running"
+        },
+        {
+          "pair": [
+            "scored_0696",
+            "shared"
+          ],
+          "allocated": 5,
+          "observed_cpu_before": 9.995015183000024,
+          "observed_cpu_after": 14.998069406000024,
+          "status": "running"
+        }
+      ],
+      "actual_cpu": 20.035391258999997,
+      "new_dags": 404,
+      "physical": {
+        "scored_0445": 227,
+        "scored_0798": 2,
+        "scored_0630": 25,
+        "scored_0696": 73,
+        "scored_0883": 7,
+        "scored_0989": 77,
+        "scored_0769": 95,
+        "scored_0221": 34,
+        "scored_0545": 103,
+        "scored_0887": 3,
+        "scored_0014": 24,
+        "scored_0131": 89
+      },
+      "physical_saved": 0
+    },
+    "P1": {
+      "nominal_cpu": 20,
+      "decisions": [
+        {
+          "pair": [
+            "scored_0014",
+            "lns"
+          ],
+          "allocated": 5,
+          "observed_cpu_before": 10.007311086000001,
+          "observed_cpu_after": 15.015334261000003,
+          "status": "running"
+        },
+        {
+          "pair": [
+            "scored_0630",
+            "shared"
+          ],
+          "allocated": 5,
+          "observed_cpu_before": 9.998408203,
+          "observed_cpu_after": 15.023960943000002,
+          "status": "running"
+        },
+        {
+          "pair": [
+            "scored_0630",
+            "shared"
+          ],
+          "allocated": 5,
+          "observed_cpu_before": 15.023960943000002,
+          "observed_cpu_after": 20.022465012,
+          "status": "running"
+        },
+        {
+          "pair": [
+            "scored_0014",
+            "lns"
+          ],
+          "allocated": 5,
+          "observed_cpu_before": 15.015334261000003,
+          "observed_cpu_after": 20.022988595000005,
+          "status": "running"
+        }
+      ],
+      "actual_cpu": 20.039734318000004,
+      "new_dags": 667,
+      "physical": {
+        "scored_0445": 227,
+        "scored_0798": 2,
+        "scored_0630": 25,
+        "scored_0696": 73,
+        "scored_0883": 7,
+        "scored_0989": 77,
+        "scored_0769": 95,
+        "scored_0221": 34,
+        "scored_0545": 103,
+        "scored_0887": 3,
+        "scored_0014": 24,
+        "scored_0131": 89
+      },
+      "physical_saved": 0
+    }
+  }
+}

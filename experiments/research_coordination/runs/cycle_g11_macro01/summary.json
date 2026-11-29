@@ -1,0 +1,210 @@
+{
+  "run_id": "cycle_g11_macro01",
+  "title": "G11 \u2014 Family-Aware Macro Arithmetic Synthesis",
+  "e1_classification": {
+    "selected_model": "LogisticRegression",
+    "cv_accuracy": null,
+    "cv_balanced_accuracy": null,
+    "cv_macro_f1": null,
+    "cv_brier": null,
+    "cv_ece": null,
+    "scored_predicted_counts": {
+      "shared": 26,
+      "independent": 25,
+      "multiplicative": 23,
+      "mixed": 20,
+      "tiny": 3
+    },
+    "scored_uncertain_lt_070": 7
+  },
+  "e2_global_benchmark": {
+    "cases": 20,
+    "g10_control_recovered": 0,
+    "g10_control_cpu_s": 6.1904,
+    "a2_macro": {
+      "cases": 20,
+      "improved_cases": 20,
+      "recall_any_improvement": 1.0,
+      "recall_ge_50pct_gap": 1.0,
+      "total_physical_saved": 4614,
+      "total_known_gap": 5924,
+      "overall_gap_recovered_pct": 77.89,
+      "mean_gap_recovered_pct": 79.73,
+      "total_cpu_s": 6.227,
+      "cpu_per_improvement_s": 0.3114,
+      "valid_physical_programs": 20
+    },
+    "a3_bidirectional": {
+      "cases": 20,
+      "improved_cases": 20,
+      "recall_any_improvement": 1.0,
+      "recall_ge_50pct_gap": 1.0,
+      "total_physical_saved": 4502,
+      "total_known_gap": 5924,
+      "overall_gap_recovered_pct": 76.0,
+      "mean_gap_recovered_pct": 81.03,
+      "total_cpu_s": 2.2291,
+      "cpu_per_improvement_s": 0.1115,
+      "valid_physical_programs": 20
+    },
+    "a2_a3_combined_m2": {
+      "cases": 20,
+      "improved_cases": 20,
+      "recall_any_improvement": 1.0,
+      "recall_ge_50pct_gap": 1.0,
+      "total_physical_saved": 4954,
+      "total_known_gap": 5924,
+      "overall_gap_recovered_pct": 83.63,
+      "mean_gap_recovered_pct": 86.61,
+      "total_cpu_s": 22.9034,
+      "cpu_per_improvement_s": 1.1452,
+      "valid_physical_programs": 20
+    },
+    "promoted_to_e3": true
+  },
+  "e3_scored_eligible": {
+    "pilot_count": 18,
+    "deep_pass_count": 6,
+    "e3c_enriched_m2_count": 10,
+    "e3c_infeasible_count": 9,
+    "e3c_time_limit_count": 1,
+    "scored_structural_improvements": 0,
+    "scored_physical_improvements": 0,
+    "total_e3_cpu_s": 9.4851
+  },
+  "e4_ablation_holdout": {
+    "macro_blind": {
+      "cases": 10,
+      "improved_cases": 10,
+      "recall": 1.0,
+      "total_physical_saved": 2935,
+      "overall_gap_recovered_pct": 77.79,
+      "mean_gap_recovered_pct": 79.89,
+      "total_synth_cpu_s": 1.0896,
+      "total_cpu_s": 3.2099,
+      "saved_per_synth_cpu_s": 2693.65
+    },
+    "macro_family_aware": {
+      "cases": 10,
+      "improved_cases": 10,
+      "recall": 1.0,
+      "total_physical_saved": 2935,
+      "overall_gap_recovered_pct": 77.79,
+      "mean_gap_recovered_pct": 79.89,
+      "total_synth_cpu_s": 0.9218,
+      "total_cpu_s": 2.9429,
+      "saved_per_synth_cpu_s": 3183.99
+    },
+    "bidir_blind": {
+      "cases": 10,
+      "improved_cases": 10,
+      "recall": 1.0,
+      "total_physical_saved": 2780,
+      "overall_gap_recovered_pct": 73.68,
+      "mean_gap_recovered_pct": 77.76,
+      "total_synth_cpu_s": 0.0261,
+      "total_cpu_s": 1.2241,
+      "saved_per_synth_cpu_s": 106513.41
+    },
+    "bidir_family_aware": {
+      "cases": 10,
+      "improved_cases": 10,
+      "recall": 1.0,
+      "total_physical_saved": 2778,
+      "overall_gap_recovered_pct": 73.63,
+      "mean_gap_recovered_pct": 77.71,
+      "total_synth_cpu_s": 0.0228,
+      "total_cpu_s": 1.138,
+      "saved_per_synth_cpu_s": 121842.11
+    },
+    "combined_blind": {
+      "cases": 10,
+      "improved_cases": 10,
+      "recall": 1.0,
+      "total_physical_saved": 2935,
+      "overall_gap_recovered_pct": 77.79,
+      "mean_gap_recovered_pct": 79.89,
+      "total_synth_cpu_s": 0.909,
+      "total_cpu_s": 2.6932,
+      "saved_per_synth_cpu_s": 3228.82
+    },
+    "combined_family_aware": {
+      "cases": 10,
+      "improved_cases": 10,
+      "recall": 1.0,
+      "total_physical_saved": 2935,
+      "overall_gap_recovered_pct": 77.79,
+      "mean_gap_recovered_pct": 79.89,
+      "total_synth_cpu_s": 0.81,
+      "total_cpu_s": 2.6553,
+      "saved_per_synth_cpu_s": 3623.46
+    }
+  },
+  "portfolios": {
+    "baselines_immutable": true,
+    "baseline_sha256": {
+      "practice": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+      "scored": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8"
+    },
+    "excluded_source": "tkm2261",
+    "excluded_count": 36,
+    "sources_sha256": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+    "datasets": {
+      "practice": {
+        "puzzles_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/practice_puzzles.csv",
+        "puzzles_sha256": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+        "baseline_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g10_scaffold01/portfolios/practice.csv",
+        "baseline_sha256": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+        "output_csv": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g11_macro01/portfolios/practice.csv",
+        "output_sha256": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+        "puzzle_count": 200,
+        "baseline_total": 31323,
+        "final_total": 31323,
+        "net_saved": 0,
+        "accepted_count": 0,
+        "rejected_count": 0,
+        "accepted": [],
+        "rejected": [],
+        "external_validator_command": [
+          "/usr/bin/python3",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/validate_submission.py",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g11_macro01/portfolios/practice.csv",
+          "--puzzles",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/practice_puzzles.csv"
+        ],
+        "external_validator_returncode": 0,
+        "external_validator_stdout": "200 programas v\u00e1lidos, 31323 instrucciones"
+      },
+      "scored": {
+        "puzzles_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv",
+        "puzzles_sha256": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+        "baseline_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g10_scaffold01/portfolios/scored.csv",
+        "baseline_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+        "output_csv": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g11_macro01/portfolios/scored.csv",
+        "output_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+        "puzzle_count": 97,
+        "baseline_total": 12372,
+        "final_total": 12372,
+        "net_saved": 0,
+        "accepted_count": 0,
+        "rejected_count": 0,
+        "accepted": [],
+        "rejected": [],
+        "external_validator_command": [
+          "/usr/bin/python3",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/validate_submission.py",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g11_macro01/portfolios/scored.csv",
+          "--puzzles",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv"
+        ],
+        "external_validator_returncode": 0,
+        "external_validator_stdout": "97 programas v\u00e1lidos, 12372 instrucciones"
+      }
+    }
+  },
+  "criteria": {
+    "methodological_success": true,
+    "competitive_success_scored": false,
+    "scientific_success": true
+  }
+}

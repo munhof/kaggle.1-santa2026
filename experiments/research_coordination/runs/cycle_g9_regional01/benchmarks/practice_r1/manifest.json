@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "phase": "practice",
+    "output": "practice_r1",
+    "methods": [
+      "G9"
+    ],
+    "seconds": 1,
+    "regions": 4,
+    "s4": 0.1,
+    "minimum": 5,
+    "maximum": 12,
+    "hints": false
+  },
+  "cases": [
+    "practice_0066",
+    "practice_0092",
+    "practice_0087",
+    "practice_0143",
+    "practice_0069",
+    "practice_0138",
+    "practice_0094",
+    "practice_0079",
+    "practice_0162",
+    "practice_0128",
+    "practice_0056",
+    "practice_0174"
+  ],
+  "public_inputs_hash": "02a406165bc0bc16a3f7885aefcf253b2afc550ce9329ffbd80eaf8debf92696"
+}

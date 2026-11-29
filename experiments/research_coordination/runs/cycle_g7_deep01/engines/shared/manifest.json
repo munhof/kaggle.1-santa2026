@@ -1,0 +1,31 @@
+{
+  "engine": "shared",
+  "worker": 1,
+  "phase": "G7",
+  "per_contract_cpu_seconds": 0.36,
+  "block_sizes": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "strategies": [
+    "F3",
+    "F0",
+    "F1",
+    "F2"
+  ],
+  "lineage_slots": 6,
+  "lineage_depth": 2,
+  "nearby_dag_margin": 6,
+  "sha256": {
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/shared/engine.py": "0abc716fbe21aae4ffd4a51a43b19aa216daa595fbe497defcaaa0b7e1fea134",
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/shared/test_engine.py": "875671ab8d46b94be7b58be32f7268f5f7d8d380177c1af9c89018ae97bf32ad",
+    "experiments/research_coordination/runs/cycle_g7_deep01/manifest.json": "5bae101944cde8e8b8e05f275812dc13b2633a866dafcc62245a9c31afd9531c",
+    "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/hub_synthesis/shared_hub_synth.py": "c21fef61cdf0768dd2a72224f277e76c657597ace44a7bf9150d0242f04d9212",
+    "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/frontier_selection/flexible_frontier.py": "68c7b4c2439927c5c0479b3b0609466cca8e36eeaee6e320f09ca5d381ab4f70",
+    "elf_calculator/optimizers/elf_partial.py": "cf336e5fb79336356ca8071b7b72d5f51778833c08d4e628c6bf1ef0b875d3c5"
+  }
+}

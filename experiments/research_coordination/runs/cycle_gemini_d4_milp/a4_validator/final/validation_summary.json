@@ -1,0 +1,577 @@
+{
+  "datasets": {
+    "practice": {
+      "puzzles_path": "practice_puzzles.csv",
+      "baseline_path": "experiments/research_coordination/runs/cycle_43zo97pl/validator/expanded/combined_practice.csv",
+      "valid_ids": 200,
+      "baseline_steps": 31334,
+      "final_steps": 31329,
+      "saved": 5,
+      "improved_puzzles": 5,
+      "non_regression_verified": true,
+      "provenance_verified": true,
+      "validate_submission_subprocess": {
+        "command": [
+          "/usr/bin/python3",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/validate_submission.py",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_gemini_d4_milp/a4_validator/final/combined_practice.csv",
+          "--puzzles",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/practice_puzzles.csv"
+        ],
+        "returncode": 0,
+        "stdout": "200 programas válidos, 31329 instrucciones",
+        "stderr": ""
+      },
+      "cpu_seconds": 0.183159,
+      "agents": {
+        "a1_d4": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/out_practice/practice_d4_improved.csv",
+          "sha256": "bec8c244b3347f4667815f6d75db69ed2abca57bfd74c33cb9bb08ba26c5d7a9",
+          "rows": 1,
+          "accepted": 1,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {
+            "accepted": 1
+          },
+          "saved": 1,
+          "rejection_samples": [],
+          "wins_selected": 1,
+          "wins_tied_for_best": 1,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "a2_milp_arith": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/arith/arith_improved.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "rejection_samples": [],
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "a2_milp_combined": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/combined/combined_improved.csv",
+          "sha256": "9fd03252f1227029ac4c9df96fe8fa3702ff9a6001820dd1abd69bed698141c1",
+          "rows": 5,
+          "accepted": 5,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {
+            "accepted": 5
+          },
+          "saved": 5,
+          "rejection_samples": [],
+          "wins_selected": 4,
+          "wins_tied_for_best": 5,
+          "wins_exclusive": 3,
+          "marginal_saved": 3
+        },
+        "a2_milp_d4": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/d4/d4_improved.csv",
+          "sha256": "43bf39fc70a447e73e0601c2f84dc301c3cb337b3680ab6241c0aa542f294ecc",
+          "rows": 1,
+          "accepted": 1,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {
+            "accepted": 1
+          },
+          "saved": 1,
+          "rejection_samples": [],
+          "wins_selected": 0,
+          "wins_tied_for_best": 1,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "a2_milp_prev": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/prev/prev_improved.csv",
+          "sha256": "5cb4b8ed747b8b8efc05e586970f8d238e7b9dcb449018459aef4e011b3758ae",
+          "rows": 1,
+          "accepted": 1,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {
+            "accepted": 1
+          },
+          "saved": 1,
+          "rejection_samples": [],
+          "wins_selected": 0,
+          "wins_tied_for_best": 1,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "a3_arith": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/out_practice/practice_arith_improved.csv",
+          "sha256": "093d414377b92f94446d434875162ebaea27a4ff6609d2cc48aead74c2f39259",
+          "rows": 200,
+          "accepted": 0,
+          "rejected": 200,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {
+            "equal_length": 200
+          },
+          "saved": 0,
+          "rejection_samples": [
+            {
+              "id": "practice_0001",
+              "line": 2,
+              "status": "equal_length",
+              "reason": "No improvement: 133 == baseline 133"
+            },
+            {
+              "id": "practice_0002",
+              "line": 3,
+              "status": "equal_length",
+              "reason": "No improvement: 230 == baseline 230"
+            },
+            {
+              "id": "practice_0003",
+              "line": 4,
+              "status": "equal_length",
+              "reason": "No improvement: 245 == baseline 245"
+            },
+            {
+              "id": "practice_0004",
+              "line": 5,
+              "status": "equal_length",
+              "reason": "No improvement: 118 == baseline 118"
+            },
+            {
+              "id": "practice_0005",
+              "line": 6,
+              "status": "equal_length",
+              "reason": "No improvement: 194 == baseline 194"
+            },
+            {
+              "id": "practice_0006",
+              "line": 7,
+              "status": "equal_length",
+              "reason": "No improvement: 27 == baseline 27"
+            },
+            {
+              "id": "practice_0007",
+              "line": 8,
+              "status": "equal_length",
+              "reason": "No improvement: 93 == baseline 93"
+            },
+            {
+              "id": "practice_0008",
+              "line": 9,
+              "status": "equal_length",
+              "reason": "No improvement: 225 == baseline 225"
+            },
+            {
+              "id": "practice_0009",
+              "line": 10,
+              "status": "equal_length",
+              "reason": "No improvement: 133 == baseline 133"
+            },
+            {
+              "id": "practice_0010",
+              "line": 11,
+              "status": "equal_length",
+              "reason": "No improvement: 126 == baseline 126"
+            },
+            {
+              "id": "practice_0011",
+              "line": 12,
+              "status": "equal_length",
+              "reason": "No improvement: 113 == baseline 113"
+            },
+            {
+              "id": "practice_0012",
+              "line": 13,
+              "status": "equal_length",
+              "reason": "No improvement: 220 == baseline 220"
+            },
+            {
+              "id": "practice_0013",
+              "line": 14,
+              "status": "equal_length",
+              "reason": "No improvement: 190 == baseline 190"
+            },
+            {
+              "id": "practice_0014",
+              "line": 15,
+              "status": "equal_length",
+              "reason": "No improvement: 124 == baseline 124"
+            },
+            {
+              "id": "practice_0015",
+              "line": 16,
+              "status": "equal_length",
+              "reason": "No improvement: 181 == baseline 181"
+            },
+            {
+              "id": "practice_0016",
+              "line": 17,
+              "status": "equal_length",
+              "reason": "No improvement: 185 == baseline 185"
+            },
+            {
+              "id": "practice_0017",
+              "line": 18,
+              "status": "equal_length",
+              "reason": "No improvement: 145 == baseline 145"
+            },
+            {
+              "id": "practice_0018",
+              "line": 19,
+              "status": "equal_length",
+              "reason": "No improvement: 297 == baseline 297"
+            },
+            {
+              "id": "practice_0019",
+              "line": 20,
+              "status": "equal_length",
+              "reason": "No improvement: 166 == baseline 166"
+            },
+            {
+              "id": "practice_0020",
+              "line": 21,
+              "status": "equal_length",
+              "reason": "No improvement: 106 == baseline 106"
+            },
+            {
+              "id": "practice_0021",
+              "line": 22,
+              "status": "equal_length",
+              "reason": "No improvement: 127 == baseline 127"
+            },
+            {
+              "id": "practice_0022",
+              "line": 23,
+              "status": "equal_length",
+              "reason": "No improvement: 130 == baseline 130"
+            },
+            {
+              "id": "practice_0023",
+              "line": 24,
+              "status": "equal_length",
+              "reason": "No improvement: 170 == baseline 170"
+            },
+            {
+              "id": "practice_0024",
+              "line": 25,
+              "status": "equal_length",
+              "reason": "No improvement: 29 == baseline 29"
+            },
+            {
+              "id": "practice_0025",
+              "line": 26,
+              "status": "equal_length",
+              "reason": "No improvement: 168 == baseline 168"
+            }
+          ],
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        }
+      },
+      "portfolio": "combined_practice.csv",
+      "portfolio_sha256": "09a902a443e5faa5e39e08119e6116a46a0ad936d19b2c55eddba8cafa6faff1"
+    },
+    "scored": {
+      "puzzles_path": "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv",
+      "baseline_path": "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_baseline.csv",
+      "valid_ids": 97,
+      "baseline_steps": 12372,
+      "final_steps": 12372,
+      "saved": 0,
+      "improved_puzzles": 0,
+      "non_regression_verified": true,
+      "provenance_verified": true,
+      "validate_submission_subprocess": {
+        "command": [
+          "/usr/bin/python3",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/validate_submission.py",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_gemini_d4_milp/a4_validator/final/combined_scored.csv",
+          "--puzzles",
+          "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv"
+        ],
+        "returncode": 0,
+        "stdout": "97 programas válidos, 12372 instrucciones",
+        "stderr": ""
+      },
+      "cpu_seconds": 0.074048,
+      "agents": {
+        "a1_d4": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/out_scored/scored_d4_improved.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "rejection_samples": [],
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "a2_milp_arith": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/arith/arith_improved.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "rejection_samples": [],
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "a2_milp_combined": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/combined/combined_improved.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "rejection_samples": [],
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "a2_milp_d4": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/d4/d4_improved.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "rejection_samples": [],
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "a2_milp_prev": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/prev/prev_improved.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "rejection_samples": [],
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "a3_arith": {
+          "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/out_scored/scored_arith_improved.csv",
+          "sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+          "rows": 97,
+          "accepted": 0,
+          "rejected": 97,
+          "invalid_rows": 0,
+          "regressive_rows": 0,
+          "outcomes": {
+            "equal_length": 97
+          },
+          "saved": 0,
+          "rejection_samples": [
+            {
+              "id": "scored_0002",
+              "line": 2,
+              "status": "equal_length",
+              "reason": "No improvement: 237 == baseline 237"
+            },
+            {
+              "id": "scored_0014",
+              "line": 3,
+              "status": "equal_length",
+              "reason": "No improvement: 24 == baseline 24"
+            },
+            {
+              "id": "scored_0057",
+              "line": 4,
+              "status": "equal_length",
+              "reason": "No improvement: 207 == baseline 207"
+            },
+            {
+              "id": "scored_0068",
+              "line": 5,
+              "status": "equal_length",
+              "reason": "No improvement: 115 == baseline 115"
+            },
+            {
+              "id": "scored_0073",
+              "line": 6,
+              "status": "equal_length",
+              "reason": "No improvement: 111 == baseline 111"
+            },
+            {
+              "id": "scored_0080",
+              "line": 7,
+              "status": "equal_length",
+              "reason": "No improvement: 140 == baseline 140"
+            },
+            {
+              "id": "scored_0100",
+              "line": 8,
+              "status": "equal_length",
+              "reason": "No improvement: 116 == baseline 116"
+            },
+            {
+              "id": "scored_0115",
+              "line": 9,
+              "status": "equal_length",
+              "reason": "No improvement: 198 == baseline 198"
+            },
+            {
+              "id": "scored_0116",
+              "line": 10,
+              "status": "equal_length",
+              "reason": "No improvement: 81 == baseline 81"
+            },
+            {
+              "id": "scored_0118",
+              "line": 11,
+              "status": "equal_length",
+              "reason": "No improvement: 101 == baseline 101"
+            },
+            {
+              "id": "scored_0131",
+              "line": 12,
+              "status": "equal_length",
+              "reason": "No improvement: 89 == baseline 89"
+            },
+            {
+              "id": "scored_0137",
+              "line": 13,
+              "status": "equal_length",
+              "reason": "No improvement: 49 == baseline 49"
+            },
+            {
+              "id": "scored_0148",
+              "line": 14,
+              "status": "equal_length",
+              "reason": "No improvement: 163 == baseline 163"
+            },
+            {
+              "id": "scored_0156",
+              "line": 15,
+              "status": "equal_length",
+              "reason": "No improvement: 109 == baseline 109"
+            },
+            {
+              "id": "scored_0159",
+              "line": 16,
+              "status": "equal_length",
+              "reason": "No improvement: 208 == baseline 208"
+            },
+            {
+              "id": "scored_0169",
+              "line": 17,
+              "status": "equal_length",
+              "reason": "No improvement: 94 == baseline 94"
+            },
+            {
+              "id": "scored_0175",
+              "line": 18,
+              "status": "equal_length",
+              "reason": "No improvement: 89 == baseline 89"
+            },
+            {
+              "id": "scored_0177",
+              "line": 19,
+              "status": "equal_length",
+              "reason": "No improvement: 103 == baseline 103"
+            },
+            {
+              "id": "scored_0205",
+              "line": 20,
+              "status": "equal_length",
+              "reason": "No improvement: 126 == baseline 126"
+            },
+            {
+              "id": "scored_0214",
+              "line": 21,
+              "status": "equal_length",
+              "reason": "No improvement: 124 == baseline 124"
+            },
+            {
+              "id": "scored_0215",
+              "line": 22,
+              "status": "equal_length",
+              "reason": "No improvement: 157 == baseline 157"
+            },
+            {
+              "id": "scored_0221",
+              "line": 23,
+              "status": "equal_length",
+              "reason": "No improvement: 34 == baseline 34"
+            },
+            {
+              "id": "scored_0229",
+              "line": 24,
+              "status": "equal_length",
+              "reason": "No improvement: 138 == baseline 138"
+            },
+            {
+              "id": "scored_0233",
+              "line": 25,
+              "status": "equal_length",
+              "reason": "No improvement: 32 == baseline 32"
+            },
+            {
+              "id": "scored_0236",
+              "line": 26,
+              "status": "equal_length",
+              "reason": "No improvement: 102 == baseline 102"
+            }
+          ],
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        }
+      },
+      "portfolio": "combined_scored.csv",
+      "portfolio_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8"
+    }
+  },
+  "provenance": {
+    "excluded_count": 36,
+    "excluded_s1_ids": [
+      "scored_0223",
+      "scored_0287",
+      "scored_0369"
+    ],
+    "excluded_ids_sha256": "a5695f679783d16825c6bf60f694ed5a406985b1cec9ed94be925980ded9b9e4"
+  },
+  "cpu_seconds": 0.263217,
+  "max_rss_kib": 147304
+}

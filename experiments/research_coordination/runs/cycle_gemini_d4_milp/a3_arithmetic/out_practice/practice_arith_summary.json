@@ -1,0 +1,268 @@
+{
+  "dataset": "practice",
+  "evaluated_puzzles": 20,
+  "full_portfolio_puzzles": 200,
+  "subset_baseline_instructions": 2621,
+  "subset_final_instructions": 2621,
+  "full_baseline_instructions": 31334,
+  "full_final_instructions": 31334,
+  "saved_instructions": 0,
+  "improved_puzzles": 0,
+  "wins_by_puzzle": {},
+  "totals": {
+    "bank_candidates": 1054,
+    "proposals": 1794,
+    "cyclic": 23690,
+    "invalid": 0,
+    "too_large": 299,
+    "duplicate": 169,
+    "emitted": 1326,
+    "strictly_improving_dags": 0,
+    "compiled": 0,
+    "expired": 0,
+    "timeout": 0
+  },
+  "parameters": {
+    "seconds": 2.0,
+    "delta": 2,
+    "max_bank": 64,
+    "max_compile": 24,
+    "override_ids": null
+  },
+  "inputs_sha256": {
+    "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "experiments/research_coordination/runs/cycle_43zo97pl/validator/expanded/combined_practice.csv": "093d414377b92f94446d434875162ebaea27a4ff6609d2cc48aead74c2f39259",
+    "experiments/research_coordination/runs/cycle_43zo97pl/practice_ids.json": "50970dad0311d8bbf57d18958e3d37b07115e4558b8a643413b60ceae566007b",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/run_arith.py": "5df344644102cd149668ae85e32b9be2a565efe24a1dc3dc18122ed33a32d8d6",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/multi_target_synth.py": "d7f853da164d93227b394962afcd38da7e36372ced132e14b40b4c4004aed37f"
+  },
+  "outputs_sha256": {
+    "practice_arith_bank.jsonl": "02570af08a1fecd9f6e55c759d7d9a447728999a6316cc0ad81c4495173bd358",
+    "practice_arith_improved.csv": "093d414377b92f94446d434875162ebaea27a4ff6609d2cc48aead74c2f39259"
+  },
+  "cpu_seconds": 3.3909,
+  "max_rss_kib": 48828,
+  "python": "3.14.10",
+  "per_puzzle": [
+    {
+      "puzzle_id": "practice_0005",
+      "baseline_len": 194,
+      "final_len": 194,
+      "saved": 0,
+      "base_dag_nodes": 194,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2042,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0116",
+      "baseline_len": 57,
+      "final_len": 57,
+      "saved": 0,
+      "base_dag_nodes": 57,
+      "bank_emitted": 44,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.0274,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0076",
+      "baseline_len": 289,
+      "final_len": 289,
+      "saved": 0,
+      "base_dag_nodes": 289,
+      "bank_emitted": 46,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2214,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0057",
+      "baseline_len": 224,
+      "final_len": 224,
+      "saved": 0,
+      "base_dag_nodes": 224,
+      "bank_emitted": 49,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2451,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0118",
+      "baseline_len": 33,
+      "final_len": 33,
+      "saved": 0,
+      "base_dag_nodes": 33,
+      "bank_emitted": 52,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.0118,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0044",
+      "baseline_len": 194,
+      "final_len": 194,
+      "saved": 0,
+      "base_dag_nodes": 194,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2095,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0035",
+      "baseline_len": 233,
+      "final_len": 233,
+      "saved": 0,
+      "base_dag_nodes": 233,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2622,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0078",
+      "baseline_len": 239,
+      "final_len": 239,
+      "saved": 0,
+      "base_dag_nodes": 239,
+      "bank_emitted": 57,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2565,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0099",
+      "baseline_len": 117,
+      "final_len": 117,
+      "saved": 0,
+      "base_dag_nodes": 117,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.1823,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0109",
+      "baseline_len": 127,
+      "final_len": 127,
+      "saved": 0,
+      "base_dag_nodes": 127,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2064,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0030",
+      "baseline_len": 129,
+      "final_len": 129,
+      "saved": 0,
+      "base_dag_nodes": 129,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2314,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0066",
+      "baseline_len": 99,
+      "final_len": 99,
+      "saved": 0,
+      "base_dag_nodes": 99,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2096,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0042",
+      "baseline_len": 150,
+      "final_len": 150,
+      "saved": 0,
+      "base_dag_nodes": 150,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0016",
+      "baseline_len": 185,
+      "final_len": 185,
+      "saved": 0,
+      "base_dag_nodes": 185,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2362,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0143",
+      "baseline_len": 136,
+      "final_len": 136,
+      "saved": 0,
+      "base_dag_nodes": 136,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.2538,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0158",
+      "baseline_len": 196,
+      "final_len": 196,
+      "saved": 0,
+      "base_dag_nodes": 196,
+      "bank_emitted": 64,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.3044,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0039",
+      "baseline_len": 6,
+      "final_len": 6,
+      "saved": 0,
+      "base_dag_nodes": 6,
+      "bank_emitted": 25,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.0001,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0125",
+      "baseline_len": 3,
+      "final_len": 3,
+      "saved": 0,
+      "base_dag_nodes": 3,
+      "bank_emitted": 19,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.0,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0051",
+      "baseline_len": 5,
+      "final_len": 5,
+      "saved": 0,
+      "base_dag_nodes": 5,
+      "bank_emitted": 21,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.0006,
+      "winning_patch": null
+    },
+    {
+      "puzzle_id": "practice_0072",
+      "baseline_len": 5,
+      "final_len": 5,
+      "saved": 0,
+      "base_dag_nodes": 5,
+      "bank_emitted": 37,
+      "strictly_improving_dags": 0,
+      "cpu_seconds": 0.001,
+      "winning_patch": null
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "practice": {
+    "analysis_units": "exported complete DAG occurrence by constructor and mode",
+    "predictor": "Jaccard distance between canonical arithmetic producers",
+    "response": "global DAG producers minus incumbent DAG producers",
+    "results": {
+      "A_seed_only": {
+        "n": 15,
+        "median_excess": 1,
+        "spearman": -0.05862733440486594
+      },
+      "A_anchored": {
+        "n": 32,
+        "median_excess": 3.0,
+        "spearman": 0.117325728286475
+      },
+      "B_seed_only": {
+        "n": 28,
+        "median_excess": 8.0,
+        "spearman": -0.2205746488914401
+      },
+      "B_anchored": {
+        "n": 57,
+        "median_excess": 7,
+        "spearman": -0.2284307317473352
+      }
+    },
+    "sizes": {
+      "anchored": {
+        "2": 64,
+        "4": 21,
+        "8": 3,
+        "10": 1
+      },
+      "seed_only": {
+        "2": 30,
+        "4": 10,
+        "10": 1,
+        "8": 2
+      }
+    },
+    "cohorts_note": "Descriptive only. Possible repeats across arms and uncontrolled puzzle/block variation."
+  },
+  "scored": {
+    "analysis_units": "exported complete DAG occurrence by constructor and mode",
+    "predictor": "Jaccard distance between canonical arithmetic producers",
+    "response": "global DAG producers minus incumbent DAG producers",
+    "results": {
+      "A_seed_only": {
+        "n": 40,
+        "median_excess": 11.0,
+        "spearman": -0.19137472547972598
+      },
+      "A_anchored": {
+        "n": 128,
+        "median_excess": 5.0,
+        "spearman": 0.234037850823638
+      },
+      "B_seed_only": {
+        "n": 82,
+        "median_excess": 13.0,
+        "spearman": -0.06495940666609572
+      },
+      "B_anchored": {
+        "n": 240,
+        "median_excess": 10.0,
+        "spearman": 0.2667818824482864
+      }
+    },
+    "sizes": {
+      "anchored": {
+        "2": 254,
+        "4": 85,
+        "6": 2,
+        "8": 16,
+        "11": 2,
+        "12": 3,
+        "9": 2,
+        "7": 4
+      },
+      "seed_only": {
+        "2": 87,
+        "4": 21,
+        "6": 2,
+        "8": 1,
+        "11": 2,
+        "12": 3,
+        "9": 2,
+        "7": 4
+      }
+    },
+    "cohorts_note": "Descriptive only. Possible repeats across arms and uncontrolled puzzle/block variation."
+  }
+}

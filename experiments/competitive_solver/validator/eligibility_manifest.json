@@ -1,0 +1,19 @@
+{
+  "excluded_count": 36,
+  "selected_count": 100,
+  "eligible_count": 97,
+  "exact_set_verified": true,
+  "excluded_selected_ids": [
+    "scored_0223",
+    "scored_0287",
+    "scored_0369"
+  ],
+  "inputs": {
+    "reports/public_frontier_128182/sources.csv": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_ids.json": "cef9eca53110e37d21d2e0327bf705f724ea5d47bcdfef7628842e7e7cfc9759",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_ids.json": "55507e665c8e57f1b866eb468c105b979794fefa13f679680a7d9c6018029c07",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+    "experiments/research_coordination/runs/cycle_g12_gap01/portfolios/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "experiments/research_coordination/runs/cycle_g12_gap01/portfolios/practice.csv": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5"
+  }
+}

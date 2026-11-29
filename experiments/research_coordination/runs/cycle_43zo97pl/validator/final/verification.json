@@ -1,0 +1,21 @@
+{
+  "byte_identical": [
+    "combined_practice.csv",
+    "combined_scored.csv",
+    "savings_by_id.csv",
+    "replay_events.jsonl"
+  ],
+  "checked_hashes": 30,
+  "test_count": 5,
+  "tests_passed": true,
+  "replays": {
+    "practice": {
+      "ids": 200,
+      "instructions": 31337
+    },
+    "scored": {
+      "ids": 97,
+      "instructions": 12372
+    }
+  }
+}

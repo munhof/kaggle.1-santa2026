@@ -1,0 +1,7151 @@
+{
+  "known_cases": [
+    {
+      "id": "known_A01",
+      "split": "development",
+      "class_name": "A",
+      "before": 5,
+      "witness": 3,
+      "known": 2,
+      "dag_incumbent": 5,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 3
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 5,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 5
+        },
+        "shared_producers": 0,
+        "destination_registers": 5
+      }
+    },
+    {
+      "id": "known_A02",
+      "split": "calibration",
+      "class_name": "A",
+      "before": 6,
+      "witness": 3,
+      "known": 3,
+      "dag_incumbent": 6,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 4
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 6
+      }
+    },
+    {
+      "id": "known_A03",
+      "split": "holdout",
+      "class_name": "A",
+      "before": 7,
+      "witness": 4,
+      "known": 3,
+      "dag_incumbent": 7,
+      "dag_witness": 4,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 8
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 7
+      }
+    },
+    {
+      "id": "known_A04",
+      "split": "holdout",
+      "class_name": "A",
+      "before": 7,
+      "witness": 2,
+      "known": 5,
+      "dag_incumbent": 7,
+      "dag_witness": 2,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 1
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 7
+      }
+    },
+    {
+      "id": "known_A05",
+      "split": "calibration",
+      "class_name": "A",
+      "before": 8,
+      "witness": 3,
+      "known": 5,
+      "dag_incumbent": 8,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 3
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 8,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 8
+        },
+        "shared_producers": 0,
+        "destination_registers": 8
+      }
+    },
+    {
+      "id": "known_A06",
+      "split": "development",
+      "class_name": "A",
+      "before": 9,
+      "witness": 3,
+      "known": 6,
+      "dag_incumbent": 9,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 4
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 9,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 9
+        },
+        "shared_producers": 0,
+        "destination_registers": 9
+      }
+    },
+    {
+      "id": "known_B01",
+      "split": "development",
+      "class_name": "B",
+      "before": 138,
+      "witness": 134,
+      "known": 4,
+      "dag_incumbent": 138,
+      "dag_witness": 134,
+      "exact_reference": null,
+      "degradation": "paired_multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 2,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 47
+      }
+    },
+    {
+      "id": "known_B02",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 51,
+      "witness": 46,
+      "known": 5,
+      "dag_incumbent": 51,
+      "dag_witness": 46,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 43
+      }
+    },
+    {
+      "id": "known_B03",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 178,
+      "witness": 174,
+      "known": 4,
+      "dag_incumbent": 178,
+      "dag_witness": 174,
+      "exact_reference": null,
+      "degradation": "paired_multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 2,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_B04",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 176,
+      "witness": 170,
+      "known": 6,
+      "dag_incumbent": 176,
+      "dag_witness": 170,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 45
+      }
+    },
+    {
+      "id": "known_B05",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 166,
+      "witness": 159,
+      "known": 7,
+      "dag_incumbent": 166,
+      "dag_witness": 159,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 8,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 8
+        },
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_B06",
+      "split": "development",
+      "class_name": "B",
+      "before": 104,
+      "witness": 98,
+      "known": 6,
+      "dag_incumbent": 104,
+      "dag_witness": 98,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B07",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 117,
+      "witness": 108,
+      "known": 9,
+      "dag_incumbent": 117,
+      "dag_witness": 108,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 10,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 10
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B08",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 142,
+      "witness": 133,
+      "known": 9,
+      "dag_incumbent": 142,
+      "dag_witness": 133,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 10,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 10
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B09",
+      "split": "development",
+      "class_name": "B",
+      "before": 149,
+      "witness": 141,
+      "known": 8,
+      "dag_incumbent": 149,
+      "dag_witness": 141,
+      "exact_reference": null,
+      "degradation": "paired_multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 10,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 10
+        },
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_B10",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 112,
+      "witness": 102,
+      "known": 10,
+      "dag_incumbent": 112,
+      "dag_witness": 102,
+      "exact_reference": null,
+      "degradation": "paired_multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 12,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 12
+        },
+        "shared_producers": 0,
+        "destination_registers": 44
+      }
+    },
+    {
+      "id": "known_B11",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 254,
+      "witness": 243,
+      "known": 11,
+      "dag_incumbent": 254,
+      "dag_witness": 243,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 12,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 12
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B12",
+      "split": "development",
+      "class_name": "B",
+      "before": 124,
+      "witness": 113,
+      "known": 11,
+      "dag_incumbent": 124,
+      "dag_witness": 113,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 12,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 12
+        },
+        "shared_producers": 0,
+        "destination_registers": 45
+      }
+    },
+    {
+      "id": "known_C01",
+      "split": "holdout",
+      "class_name": "C",
+      "before": 35,
+      "witness": 33,
+      "known": 2,
+      "dag_incumbent": 35,
+      "dag_witness": 33,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 35
+      }
+    },
+    {
+      "id": "known_C02",
+      "split": "calibration",
+      "class_name": "C",
+      "before": 118,
+      "witness": 116,
+      "known": 2,
+      "dag_incumbent": 118,
+      "dag_witness": 116,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_C03",
+      "split": "development",
+      "class_name": "C",
+      "before": 138,
+      "witness": 136,
+      "known": 2,
+      "dag_incumbent": 138,
+      "dag_witness": 136,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 47
+      }
+    },
+    {
+      "id": "known_C04",
+      "split": "calibration",
+      "class_name": "C",
+      "before": 196,
+      "witness": 185,
+      "known": 11,
+      "dag_incumbent": 196,
+      "dag_witness": 185,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_C05",
+      "split": "development",
+      "class_name": "C",
+      "before": 225,
+      "witness": 223,
+      "known": 2,
+      "dag_incumbent": 225,
+      "dag_witness": 223,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_C06",
+      "split": "holdout",
+      "class_name": "C",
+      "before": 290,
+      "witness": 289,
+      "known": 1,
+      "dag_incumbent": 290,
+      "dag_witness": 289,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    }
+  ],
+  "classes": {
+    "A": 6,
+    "B": 12,
+    "C": 6
+  },
+  "run_results": [
+    {
+      "id": "practice_0066",
+      "puzzle_id": "practice_0066",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 98,
+      "final": 98,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 1.4476618270000001,
+      "regional_states": {
+        "UNSAT": 3,
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "f837003785fb1fede53fedbe388476cf04d6042a0093aab638f13d114d8253b2",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.007742115999999993,
+          "states_explored": 2467
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "52f45469cd0eafee9d21a4c5c6342b0378e038526d70a238bfb50060257c1eb2",
+          "size": 6,
+          "input_count": 4,
+          "output_count": 5,
+          "shared_producers": 4,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.005654311000000009,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "73bc214a3c2f32a13799c065885c8a826bd897460eec350a3bc4bce41220e984",
+          "size": 7,
+          "input_count": 7,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.394048962,
+          "states_explored": 592707
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "b7c681d58e83f78ada458c01545330ebd5c1d0da8e919bf53011e15ec8c928d7",
+          "size": 8,
+          "input_count": 9,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0022711499999999,
+          "states_explored": 1527040
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0092",
+      "puzzle_id": "practice_0092",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 149,
+      "final": 149,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 2.382858378,
+      "regional_states": {
+        "UNSAT": 2,
+        "TIME_LIMIT": 2
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "d7ea8f775a5299b26579fe44d28e5be9242ffa8491e8a143af5514503547086b",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.06022333599999996,
+          "states_explored": 90961
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "c61d57063173c123315c6cfdddfd04f14b63dab0e18c53cc3646bb7831dfc1e8",
+          "size": 6,
+          "input_count": 6,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.2670599090000001,
+          "states_explored": 442388
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "15af554af8ba5b337e9f61d8d2f03bb982e92bd4e0cbfe619aa22ef221ef2935",
+          "size": 7,
+          "input_count": 6,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.002730982,
+          "states_explored": 1531584
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "d3015f16db8b9647156466f9d6065c3b230cbabb938b642f4c82cf4b138b49d0",
+          "size": 8,
+          "input_count": 7,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 7,
+          "search_cpu_seconds": 1.0027833649999995,
+          "states_explored": 1516096
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0087",
+      "puzzle_id": "practice_0087",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 220,
+      "final": 220,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.10350344499999942,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "74aa208ac859f5f9b5506c5237603e5a55a96add8c54825a2808193bfef64c17",
+          "size": 5,
+          "input_count": 1,
+          "output_count": 4,
+          "shared_producers": 5,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.005883267000000192,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "046845b06699f86f212a87fb84d85f192af349fa686adc89635a1cc205861bb9",
+          "size": 6,
+          "input_count": 1,
+          "output_count": 5,
+          "shared_producers": 6,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.005754707999999553,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "527f0399c793f23538460c3168612a2b4151e69c14398c30adda09b0f7bb2954",
+          "size": 7,
+          "input_count": 1,
+          "output_count": 6,
+          "shared_producers": 7,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.005834230000000051,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "b5d765048eba8d5ea3da9f800bfb2e2a2665df0d7827f37e628efd5198916e05",
+          "size": 8,
+          "input_count": 1,
+          "output_count": 6,
+          "shared_producers": 7,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.005294423000000492,
+          "states_explored": 3
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0143",
+      "puzzle_id": "practice_0143",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 136,
+      "final": 135,
+      "saved": 1,
+      "program": [
+        [
+          "-",
+          2,
+          0,
+          3
+        ],
+        [
+          "*",
+          3,
+          3,
+          4
+        ],
+        [
+          "*",
+          4,
+          4,
+          5
+        ],
+        [
+          "-",
+          0,
+          4,
+          6
+        ],
+        [
+          "/",
+          0,
+          3,
+          7
+        ],
+        [
+          "+",
+          4,
+          7,
+          8
+        ],
+        [
+          "-",
+          6,
+          8,
+          9
+        ],
+        [
+          "-",
+          5,
+          9,
+          10
+        ],
+        [
+          "-",
+          10,
+          4,
+          11
+        ],
+        [
+          "+",
+          2,
+          2,
+          12
+        ],
+        [
+          "*",
+          2,
+          2,
+          13
+        ],
+        [
+          "*",
+          12,
+          13,
+          14
+        ],
+        [
+          "+",
+          8,
+          14,
+          15
+        ],
+        [
+          "*",
+          10,
+          15,
+          16
+        ],
+        [
+          "+",
+          11,
+          16,
+          17
+        ],
+        [
+          "*",
+          13,
+          13,
+          18
+        ],
+        [
+          "-",
+          7,
+          3,
+          19
+        ],
+        [
+          "-",
+          18,
+          19,
+          20
+        ],
+        [
+          "*",
+          0,
+          20,
+          21
+        ],
+        [
+          "+",
+          17,
+          21,
+          22
+        ],
+        [
+          "+",
+          3,
+          7,
+          23
+        ],
+        [
+          "*",
+          23,
+          6,
+          24
+        ],
+        [
+          "-",
+          22,
+          24,
+          25
+        ],
+        [
+          "+",
+          1,
+          12,
+          26
+        ],
+        [
+          "*",
+          26,
+          16,
+          27
+        ],
+        [
+          "*",
+          4,
+          8,
+          28
+        ],
+        [
+          "-",
+          27,
+          28,
+          29
+        ],
+        [
+          "+",
+          2,
+          27,
+          30
+        ],
+        [
+          "-",
+          30,
+          1,
+          31
+        ],
+        [
+          "-",
+          27,
+          22,
+          32
+        ],
+        [
+          "-",
+          20,
+          6,
+          33
+        ],
+        [
+          "*",
+          12,
+          33,
+          34
+        ],
+        [
+          "+",
+          32,
+          34,
+          35
+        ],
+        [
+          "+",
+          5,
+          23,
+          36
+        ],
+        [
+          "+",
+          36,
+          35,
+          37
+        ],
+        [
+          "*",
+          3,
+          4,
+          38
+        ],
+        [
+          "+",
+          9,
+          12,
+          39
+        ],
+        [
+          "*",
+          38,
+          39,
+          40
+        ],
+        [
+          "+",
+          9,
+          40,
+          41
+        ],
+        [
+          "*",
+          23,
+          41,
+          42
+        ],
+        [
+          "+",
+          11,
+          1,
+          43
+        ],
+        [
+          "+",
+          36,
+          43,
+          44
+        ],
+        [
+          "+",
+          44,
+          22,
+          45
+        ],
+        [
+          "+",
+          42,
+          45,
+          46
+        ],
+        [
+          "*",
+          19,
+          46,
+          47
+        ],
+        [
+          "-",
+          47,
+          11,
+          14
+        ],
+        [
+          "+",
+          26,
+          14,
+          10
+        ],
+        [
+          "/",
+          10,
+          38,
+          15
+        ],
+        [
+          "*",
+          3,
+          15,
+          18
+        ],
+        [
+          "*",
+          7,
+          28,
+          21
+        ],
+        [
+          "*",
+          39,
+          21,
+          24
+        ],
+        [
+          "+",
+          39,
+          24,
+          25
+        ],
+        [
+          "*",
+          28,
+          25,
+          16
+        ],
+        [
+          "-",
+          18,
+          16,
+          29
+        ],
+        [
+          "*",
+          38,
+          45,
+          31
+        ],
+        [
+          "-",
+          13,
+          26,
+          20
+        ],
+        [
+          "+",
+          3,
+          2,
+          33
+        ],
+        [
+          "-",
+          33,
+          1,
+          32
+        ],
+        [
+          "-",
+          35,
+          36,
+          34
+        ],
+        [
+          "*",
+          32,
+          34,
+          23
+        ],
+        [
+          "+",
+          20,
+          23,
+          44
+        ],
+        [
+          "*",
+          5,
+          34,
+          22
+        ],
+        [
+          "*",
+          12,
+          12,
+          46
+        ],
+        [
+          "-",
+          22,
+          46,
+          47
+        ],
+        [
+          "*",
+          2,
+          27,
+          14
+        ],
+        [
+          "+",
+          21,
+          14,
+          10
+        ],
+        [
+          "*",
+          11,
+          9,
+          7
+        ],
+        [
+          "+",
+          32,
+          38,
+          24
+        ],
+        [
+          "-",
+          17,
+          24,
+          25
+        ],
+        [
+          "*",
+          7,
+          25,
+          16
+        ],
+        [
+          "*",
+          26,
+          16,
+          29
+        ],
+        [
+          "+",
+          11,
+          21,
+          31
+        ],
+        [
+          "*",
+          33,
+          37,
+          13
+        ],
+        [
+          "+",
+          31,
+          13,
+          35
+        ],
+        [
+          "*",
+          43,
+          34,
+          20
+        ],
+        [
+          "*",
+          24,
+          19,
+          23
+        ],
+        [
+          "+",
+          2,
+          34,
+          44
+        ],
+        [
+          "*",
+          23,
+          44,
+          5
+        ],
+        [
+          "+",
+          40,
+          5,
+          22
+        ],
+        [
+          "-",
+          36,
+          8,
+          46
+        ],
+        [
+          "*",
+          46,
+          0,
+          47
+        ],
+        [
+          "+",
+          33,
+          41,
+          27
+        ],
+        [
+          "+",
+          27,
+          45,
+          14
+        ],
+        [
+          "*",
+          47,
+          14,
+          17
+        ],
+        [
+          "+",
+          46,
+          26,
+          25
+        ],
+        [
+          "*",
+          24,
+          8,
+          16
+        ],
+        [
+          "+",
+          16,
+          15,
+          29
+        ],
+        [
+          "+",
+          25,
+          29,
+          21
+        ],
+        [
+          "*",
+          23,
+          21,
+          37
+        ],
+        [
+          "+",
+          0,
+          37,
+          31
+        ],
+        [
+          "*",
+          6,
+          28,
+          13
+        ],
+        [
+          "-",
+          15,
+          13,
+          35
+        ],
+        [
+          "+",
+          35,
+          37,
+          20
+        ],
+        [
+          "+",
+          31,
+          20,
+          19
+        ],
+        [
+          "*",
+          41,
+          14,
+          2
+        ],
+        [
+          "*",
+          43,
+          41,
+          34
+        ],
+        [
+          "*",
+          46,
+          34,
+          5
+        ],
+        [
+          "+",
+          38,
+          5,
+          22
+        ],
+        [
+          "-",
+          2,
+          22,
+          36
+        ],
+        [
+          "*",
+          4,
+          44,
+          27
+        ],
+        [
+          "*",
+          39,
+          27,
+          45
+        ],
+        [
+          "*",
+          41,
+          29,
+          47
+        ],
+        [
+          "+",
+          30,
+          30,
+          17
+        ],
+        [
+          "*",
+          41,
+          17,
+          26
+        ],
+        [
+          "+",
+          34,
+          26,
+          24
+        ],
+        [
+          "*",
+          11,
+          21,
+          8
+        ],
+        [
+          "-",
+          8,
+          44,
+          16
+        ],
+        [
+          "*",
+          41,
+          16,
+          25
+        ],
+        [
+          "*",
+          32,
+          16,
+          23
+        ],
+        [
+          "-",
+          25,
+          23,
+          15
+        ],
+        [
+          "-",
+          25,
+          46,
+          13
+        ],
+        [
+          "*",
+          32,
+          41,
+          35
+        ],
+        [
+          "/",
+          16,
+          3,
+          37
+        ],
+        [
+          "-",
+          37,
+          0,
+          20
+        ],
+        [
+          "*",
+          35,
+          20,
+          19
+        ],
+        [
+          "*",
+          33,
+          16,
+          14
+        ],
+        [
+          "+",
+          28,
+          14,
+          38
+        ],
+        [
+          "*",
+          0,
+          38,
+          2
+        ],
+        [
+          "*",
+          39,
+          31,
+          22
+        ],
+        [
+          "*",
+          9,
+          39,
+          36
+        ],
+        [
+          "+",
+          3,
+          17,
+          4
+        ],
+        [
+          "-",
+          10,
+          4,
+          27
+        ],
+        [
+          "*",
+          36,
+          27,
+          45
+        ],
+        [
+          "+",
+          40,
+          18,
+          29
+        ],
+        [
+          "*",
+          41,
+          29,
+          47
+        ],
+        [
+          "-",
+          47,
+          7,
+          30
+        ],
+        [
+          "*",
+          7,
+          30,
+          26
+        ],
+        [
+          "*",
+          12,
+          25,
+          24
+        ],
+        [
+          "+",
+          34,
+          24,
+          11
+        ],
+        [
+          "*",
+          6,
+          1,
+          21
+        ],
+        [
+          "+",
+          46,
+          42,
+          8
+        ],
+        [
+          "*",
+          21,
+          8,
+          44
+        ],
+        [
+          "+",
+          43,
+          44,
+          23
+        ],
+        [
+          "*",
+          5,
+          23,
+          15
+        ],
+        [
+          "-",
+          11,
+          15,
+          13
+        ]
+      ],
+      "status": "COMPLETED",
+      "cpu_seconds": 0.1030526010000008,
+      "regional_states": {
+        "SAT": 4
+      },
+      "regional_gains": {
+        "regional": 4,
+        "global": 4,
+        "physical": 4
+      },
+      "regional_global_saved": 1,
+      "attempts": [
+        {
+          "status": "SAT",
+          "region_id": "d81502ff99fcf6bed21ec1b6ca39ee5030ba92415c9b2956d29364fa9fc7447f",
+          "size": 5,
+          "input_count": 2,
+          "output_count": 4,
+          "shared_producers": 3,
+          "lower_bound": 4,
+          "search_cpu_seconds": 0.0059279640000013956,
+          "states_explored": 1,
+          "regional_before": 5,
+          "regional_after": 4,
+          "candidate_hash": "63feeeeb92cb8212c485a05b2e34fed5b613e01506e1fe003cef201b2c59a01b",
+          "global_before": 136,
+          "global_after": 135,
+          "validation_status": "replayed",
+          "physical_before": 136,
+          "physical_after": 135,
+          "scheduler": "S0"
+        },
+        {
+          "status": "SAT",
+          "region_id": "eb9e638fe1b7c0d587ade390a4a8c23a549d32487525d61b6a314efca79fd76c",
+          "size": 6,
+          "input_count": 1,
+          "output_count": 5,
+          "shared_producers": 4,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.008625166999999934,
+          "states_explored": 1,
+          "regional_before": 6,
+          "regional_after": 5,
+          "candidate_hash": "d27ad6fed0cdcd6ee14ca567d2b625657021521ff9a648eec12876dc6b54c00c",
+          "global_before": 136,
+          "global_after": 135,
+          "validation_status": "replayed",
+          "physical_before": 136,
+          "physical_after": 135,
+          "scheduler": "S0"
+        },
+        {
+          "status": "SAT",
+          "region_id": "46c2ab65303357a47a5bfd616b25e26986d20baf52b2bc2f218e7b95b206a516",
+          "size": 7,
+          "input_count": 2,
+          "output_count": 5,
+          "shared_producers": 4,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.006128593000000571,
+          "states_explored": 37,
+          "regional_before": 7,
+          "regional_after": 6,
+          "candidate_hash": "9604070de72277b6b89f32fd1f4c500891bcb598546ee50d44ab90497a6e2fcd",
+          "global_before": 136,
+          "global_after": 135,
+          "validation_status": "replayed",
+          "physical_before": 136,
+          "physical_after": 135,
+          "scheduler": "S0"
+        },
+        {
+          "status": "SAT",
+          "region_id": "72d41e0cc4082892c6fa94aa25fe52f8184ba17d94cf7cd19439838e0fc62f77",
+          "size": 8,
+          "input_count": 3,
+          "output_count": 5,
+          "shared_producers": 5,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.008874924999999756,
+          "states_explored": 5087,
+          "regional_before": 8,
+          "regional_after": 7,
+          "candidate_hash": "fb0aa99236afc9f88ca628a6a627b17d556f5d1ce3b0f500be41c5db4cc931a1",
+          "global_before": 136,
+          "global_after": 135,
+          "validation_status": "replayed",
+          "physical_before": 136,
+          "physical_after": 135,
+          "scheduler": "S0"
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": 0.1030526010000008,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0069",
+      "puzzle_id": "practice_0069",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 189,
+      "final": 189,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.08959316400000006,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "1bd81e199687f16693fbdc433f87af669e1ad2fbc42baabd18e8e2bff479b024",
+          "size": 5,
+          "input_count": 3,
+          "output_count": 4,
+          "shared_producers": 4,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.005799223999999548,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "e604c16768ef957582d77cfb7182f270cd67b694ac123eee555977edbc5fcce1",
+          "size": 6,
+          "input_count": 2,
+          "output_count": 5,
+          "shared_producers": 5,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.005630072000000652,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "543b8da823d99f0fff389fbcbceb70bf1822014a85907c9bcfc5d2ce21d3d7ef",
+          "size": 7,
+          "input_count": 1,
+          "output_count": 6,
+          "shared_producers": 6,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.0056261790000000644,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "d628b9c94114f5d83322ad481c77f992c310d773fa47f6f43f42702b1d3d7700",
+          "size": 8,
+          "input_count": 1,
+          "output_count": 7,
+          "shared_producers": 7,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.005779894999999868,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0138",
+      "puzzle_id": "practice_0138",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 303,
+      "final": 303,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 3.186471708,
+      "regional_states": {
+        "UNSAT": 1,
+        "TIME_LIMIT": 3
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "a106c2ab7c688ec2abf0cc2c3a52f95c7b7050bc961fb1a22bee89349b720781",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.07116373099999951,
+          "states_explored": 107189
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "3c0c930cc36b890d633615759d28aab7eb84e0e475a4a013e79418de383c9a81",
+          "size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0021846849999996,
+          "states_explored": 1632768
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "07f7719e0db9de5ce363170404bc1ff9947b989e739f1857e6088d59b247ed53",
+          "size": 7,
+          "input_count": 6,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0023331550000005,
+          "states_explored": 1653696
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "4427e734b2f45c083d79a2d75a6605510d09785485821ab8299938c6d730dd02",
+          "size": 8,
+          "input_count": 8,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0022557499999998,
+          "states_explored": 1616576
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0094",
+      "puzzle_id": "practice_0094",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 126,
+      "final": 126,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.14045287000000073,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "bfc14949afaa9ed2ce50bbf203b9b6bb3cc22b6e9ca90d4fbc004afe3f13ba8b",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.07840305300000061,
+          "states_explored": 122651
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "993235edc94d112cdb8e3800ec4652e5893d73a9057a8e750004d0f0770d8ad1",
+          "size": 6,
+          "input_count": 5,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.009336588999999229,
+          "states_explored": 5862
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "88676da9e5ec6ae8e028a1957f39ee3e595d1c6733e6ddd36d44f683fe94e435",
+          "size": 7,
+          "input_count": 3,
+          "output_count": 6,
+          "shared_producers": 6,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.008218317999999947,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "adcb2269bd366d559d7b253858a7da985e4b6b9aea7df342a5230c0f31922e0d",
+          "size": 8,
+          "input_count": 3,
+          "output_count": 7,
+          "shared_producers": 7,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.006475552000001272,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0079",
+      "puzzle_id": "practice_0079",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 119,
+      "final": 119,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.06355173000000036,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "9669f5fa2cbb501020a03e79b57f384812fab3dc8b986225e182d2c61b99b1e0",
+          "size": 5,
+          "input_count": 4,
+          "output_count": 2,
+          "shared_producers": 2,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.00918123599999987,
+          "states_explored": 2149
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "1af4f4dfb88aa48c9fbf44e88bea1f6938ca2409d26d59a837d4f0aff90330f7",
+          "size": 6,
+          "input_count": 3,
+          "output_count": 5,
+          "shared_producers": 4,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.006348067999999429,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "fe3d18954a4e7a132ab764b77cf412d4d28bf9339cfbc56f8a8765179f69f0dd",
+          "size": 7,
+          "input_count": 2,
+          "output_count": 6,
+          "shared_producers": 5,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.005566667000000081,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "baf5a481c4ea573379a36d8deac7ca87f19552b90c496cc3ca86735c2bfbaf98",
+          "size": 8,
+          "input_count": 1,
+          "output_count": 7,
+          "shared_producers": 6,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.005205997000000018,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0162",
+      "puzzle_id": "practice_0162",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 240,
+      "final": 240,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.17948445599999907,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "2c55c8bfc4c59db1f62de269073ed42c1b19b895294cc0186edbf6a912222374",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.0694592949999997,
+          "states_explored": 105449
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "d49e9b5993da392e3db049ba24c4cc3a478e0b32b284400bc83a84c1383b7671",
+          "size": 6,
+          "input_count": 2,
+          "output_count": 5,
+          "shared_producers": 5,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.005761201999999521,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "607b1bf303941d301b17da123cae2f5f59b18bae6e1d83391aa2f8edd849b48e",
+          "size": 7,
+          "input_count": 2,
+          "output_count": 6,
+          "shared_producers": 6,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.005701348999999745,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "72cbd29d809eb4b6aede96a058266c1302b4d5eea72d8e497693becbd95679d6",
+          "size": 8,
+          "input_count": 2,
+          "output_count": 7,
+          "shared_producers": 7,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.007914457000000041,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0128",
+      "puzzle_id": "practice_0128",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 2,
+      "final": 2,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.00012161200000004868,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0056",
+      "puzzle_id": "practice_0056",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 4,
+      "final": 4,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 5.8018999999909227e-05,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0174",
+      "puzzle_id": "practice_0174",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 2,
+      "final": 2,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 3.284099999945056e-05,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_r1"
+    },
+    {
+      "id": "practice_0066",
+      "puzzle_id": "practice_0066",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 98,
+      "final": 98,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.048851982000000016,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "d7350d4a2873d8cd496fda222bc7c61faa96d64a2a067b3aaef1ceffa65b5f4a",
+          "size": 9,
+          "input_count": 5,
+          "output_count": 8,
+          "shared_producers": 7,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.006162472000000002,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "68217f367d18dfbdefb302c133f05183cb5dabe6942a79276805c9e4d5116150",
+          "size": 10,
+          "input_count": 4,
+          "output_count": 9,
+          "shared_producers": 8,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.005834312999999994,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "adc806f76668de7f331983e38dfee20c9f598109f0c7acbea3919a169e9161b9",
+          "size": 11,
+          "input_count": 3,
+          "output_count": 10,
+          "shared_producers": 9,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.005748438999999994,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "686fe7589993330d5c9d20245596664d64a2b291eb4c79c8d3063af07cf88593",
+          "size": 12,
+          "input_count": 3,
+          "output_count": 11,
+          "shared_producers": 10,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.005729020000000015,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0092",
+      "puzzle_id": "practice_0092",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 149,
+      "final": 149,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 3.0434112890000002,
+      "regional_states": {
+        "TIME_LIMIT": 3,
+        "UNSAT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "33080706195dac7c0f1b1117eedd37f278f0577d4a65d696bc4a18ec77aa81b6",
+          "size": 9,
+          "input_count": 8,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 7,
+          "search_cpu_seconds": 1.0023330819999998,
+          "states_explored": 1471424
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "07ba4846af09de90944d10e163af849ea1a5802c9490bf49c0687917f5185d4e",
+          "size": 10,
+          "input_count": 9,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.002229788,
+          "states_explored": 1460096
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "648f4f3165dd94ea8ae891e5da69ffb352a53bc96ee7a4373d1051cb0a782b24",
+          "size": 11,
+          "input_count": 10,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0028074789999994,
+          "states_explored": 1407616
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "4f791fd4aadd65a37a11ecb89feb8b168f1677c4742954bd4ddb22a38909696a",
+          "size": 12,
+          "input_count": 3,
+          "output_count": 11,
+          "shared_producers": 10,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.007072737000000551,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0087",
+      "puzzle_id": "practice_0087",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 220,
+      "final": 219,
+      "saved": 1,
+      "program": [
+        [
+          "/",
+          0,
+          0,
+          5
+        ],
+        [
+          "-",
+          0,
+          5,
+          6
+        ],
+        [
+          "-",
+          6,
+          5,
+          7
+        ],
+        [
+          "+",
+          7,
+          7,
+          8
+        ],
+        [
+          "*",
+          7,
+          7,
+          9
+        ],
+        [
+          "-",
+          8,
+          5,
+          10
+        ],
+        [
+          "*",
+          9,
+          9,
+          11
+        ],
+        [
+          "*",
+          11,
+          11,
+          12
+        ],
+        [
+          "*",
+          9,
+          2,
+          13
+        ],
+        [
+          "+",
+          10,
+          9,
+          14
+        ],
+        [
+          "-",
+          12,
+          2,
+          15
+        ],
+        [
+          "*",
+          13,
+          14,
+          16
+        ],
+        [
+          "-",
+          15,
+          8,
+          17
+        ],
+        [
+          "*",
+          16,
+          17,
+          18
+        ],
+        [
+          "-",
+          7,
+          5,
+          19
+        ],
+        [
+          "/",
+          15,
+          19,
+          20
+        ],
+        [
+          "*",
+          7,
+          8,
+          21
+        ],
+        [
+          "+",
+          18,
+          20,
+          22
+        ],
+        [
+          "*",
+          21,
+          21,
+          23
+        ],
+        [
+          "*",
+          22,
+          23,
+          24
+        ],
+        [
+          "+",
+          24,
+          0,
+          25
+        ],
+        [
+          "*",
+          9,
+          22,
+          26
+        ],
+        [
+          "+",
+          19,
+          8,
+          27
+        ],
+        [
+          "*",
+          27,
+          27,
+          28
+        ],
+        [
+          "-",
+          16,
+          28,
+          29
+        ],
+        [
+          "-",
+          24,
+          29,
+          30
+        ],
+        [
+          "*",
+          8,
+          8,
+          31
+        ],
+        [
+          "*",
+          31,
+          31,
+          32
+        ],
+        [
+          "*",
+          8,
+          9,
+          33
+        ],
+        [
+          "-",
+          32,
+          33,
+          34
+        ],
+        [
+          "+",
+          34,
+          1,
+          35
+        ],
+        [
+          "+",
+          35,
+          24,
+          36
+        ],
+        [
+          "*",
+          32,
+          32,
+          37
+        ],
+        [
+          "+",
+          6,
+          8,
+          38
+        ],
+        [
+          "*",
+          38,
+          23,
+          39
+        ],
+        [
+          "+",
+          13,
+          39,
+          40
+        ],
+        [
+          "+",
+          9,
+          37,
+          41
+        ],
+        [
+          "+",
+          3,
+          1,
+          42
+        ],
+        [
+          "*",
+          40,
+          41,
+          43
+        ],
+        [
+          "+",
+          42,
+          12,
+          44
+        ],
+        [
+          "+",
+          43,
+          44,
+          45
+        ],
+        [
+          "-",
+          21,
+          5,
+          46
+        ],
+        [
+          "*",
+          46,
+          31,
+          47
+        ],
+        [
+          "*",
+          39,
+          46,
+          17
+        ],
+        [
+          "-",
+          47,
+          1,
+          0
+        ],
+        [
+          "-",
+          45,
+          0,
+          25
+        ],
+        [
+          "-",
+          25,
+          2,
+          22
+        ],
+        [
+          "*",
+          22,
+          4,
+          30
+        ],
+        [
+          "*",
+          45,
+          3,
+          33
+        ],
+        [
+          "+",
+          11,
+          3,
+          34
+        ],
+        [
+          "+",
+          9,
+          5,
+          36
+        ],
+        [
+          "+",
+          23,
+          36,
+          32
+        ],
+        [
+          "*",
+          32,
+          42,
+          38
+        ],
+        [
+          "-",
+          33,
+          38,
+          43
+        ],
+        [
+          "-",
+          38,
+          19,
+          44
+        ],
+        [
+          "-",
+          11,
+          27,
+          46
+        ],
+        [
+          "+",
+          46,
+          40,
+          25
+        ],
+        [
+          "-",
+          17,
+          25,
+          22
+        ],
+        [
+          "*",
+          22,
+          15,
+          30
+        ],
+        [
+          "-",
+          30,
+          23,
+          45
+        ],
+        [
+          "*",
+          45,
+          36,
+          3
+        ],
+        [
+          "+",
+          9,
+          6,
+          32
+        ],
+        [
+          "+",
+          32,
+          16,
+          33
+        ],
+        [
+          "+",
+          33,
+          3,
+          43
+        ],
+        [
+          "/",
+          39,
+          7,
+          19
+        ],
+        [
+          "-",
+          13,
+          7,
+          15
+        ],
+        [
+          "-",
+          19,
+          32,
+          45
+        ],
+        [
+          "+",
+          45,
+          3,
+          43
+        ],
+        [
+          "*",
+          45,
+          11,
+          7
+        ],
+        [
+          "+",
+          45,
+          24,
+          3
+        ],
+        [
+          "-",
+          7,
+          16,
+          43
+        ],
+        [
+          "+",
+          46,
+          10,
+          11
+        ],
+        [
+          "-",
+          35,
+          11,
+          24
+        ],
+        [
+          "*",
+          24,
+          3,
+          16
+        ],
+        [
+          "-",
+          9,
+          5,
+          11
+        ],
+        [
+          "+",
+          8,
+          5,
+          3
+        ],
+        [
+          "-",
+          24,
+          11,
+          5
+        ],
+        [
+          "+",
+          41,
+          3,
+          11
+        ],
+        [
+          "-",
+          11,
+          22,
+          11
+        ],
+        [
+          "+",
+          16,
+          11,
+          16
+        ],
+        [
+          "/",
+          37,
+          23,
+          16
+        ],
+        [
+          "*",
+          37,
+          35,
+          37
+        ],
+        [
+          "*",
+          15,
+          37,
+          15
+        ],
+        [
+          "+",
+          15,
+          26,
+          37
+        ],
+        [
+          "*",
+          37,
+          44,
+          15
+        ],
+        [
+          "+",
+          15,
+          47,
+          37
+        ],
+        [
+          "+",
+          16,
+          40,
+          44
+        ],
+        [
+          "-",
+          41,
+          17,
+          15
+        ],
+        [
+          "*",
+          44,
+          15,
+          47
+        ],
+        [
+          "+",
+          11,
+          41,
+          40
+        ],
+        [
+          "*",
+          28,
+          21,
+          44
+        ],
+        [
+          "+",
+          47,
+          44,
+          15
+        ],
+        [
+          "*",
+          15,
+          25,
+          41
+        ],
+        [
+          "+",
+          41,
+          14,
+          47
+        ],
+        [
+          "*",
+          5,
+          40,
+          15
+        ],
+        [
+          "+",
+          45,
+          24,
+          41
+        ],
+        [
+          "+",
+          15,
+          41,
+          14
+        ],
+        [
+          "-",
+          41,
+          32,
+          47
+        ],
+        [
+          "-",
+          24,
+          27,
+          15
+        ],
+        [
+          "+",
+          32,
+          18,
+          41
+        ],
+        [
+          "*",
+          44,
+          18,
+          24
+        ],
+        [
+          "+",
+          31,
+          20,
+          32
+        ],
+        [
+          "*",
+          14,
+          32,
+          18
+        ],
+        [
+          "-",
+          18,
+          28,
+          14
+        ],
+        [
+          "+",
+          39,
+          46,
+          32
+        ],
+        [
+          "-",
+          39,
+          3,
+          18
+        ],
+        [
+          "-",
+          32,
+          31,
+          14
+        ],
+        [
+          "*",
+          18,
+          33,
+          39
+        ],
+        [
+          "*",
+          39,
+          8,
+          31
+        ],
+        [
+          "+",
+          31,
+          24,
+          39
+        ],
+        [
+          "*",
+          39,
+          38,
+          8
+        ],
+        [
+          "-",
+          8,
+          5,
+          31
+        ],
+        [
+          "*",
+          23,
+          23,
+          24
+        ],
+        [
+          "-",
+          24,
+          22,
+          8
+        ],
+        [
+          "-",
+          8,
+          20,
+          31
+        ],
+        [
+          "-",
+          8,
+          18,
+          24
+        ],
+        [
+          "*",
+          24,
+          0,
+          20
+        ],
+        [
+          "-",
+          30,
+          20,
+          24
+        ],
+        [
+          "*",
+          18,
+          46,
+          0
+        ],
+        [
+          "+",
+          24,
+          26,
+          30
+        ],
+        [
+          "*",
+          24,
+          1,
+          20
+        ],
+        [
+          "*",
+          20,
+          38,
+          18
+        ],
+        [
+          "-",
+          18,
+          36,
+          26
+        ],
+        [
+          "*",
+          26,
+          2,
+          24
+        ],
+        [
+          "-",
+          30,
+          0,
+          20
+        ],
+        [
+          "-",
+          19,
+          6,
+          18
+        ],
+        [
+          "+",
+          7,
+          18,
+          36
+        ],
+        [
+          "*",
+          18,
+          25,
+          26
+        ],
+        [
+          "*",
+          26,
+          47,
+          24
+        ],
+        [
+          "+",
+          24,
+          15,
+          30
+        ],
+        [
+          "+",
+          19,
+          15,
+          7
+        ],
+        [
+          "-",
+          19,
+          42,
+          26
+        ],
+        [
+          "*",
+          26,
+          1,
+          47
+        ],
+        [
+          "+",
+          47,
+          20,
+          24
+        ],
+        [
+          "-",
+          14,
+          42,
+          15
+        ],
+        [
+          "*",
+          30,
+          10,
+          19
+        ],
+        [
+          "*",
+          30,
+          31,
+          1
+        ],
+        [
+          "-",
+          1,
+          29,
+          47
+        ],
+        [
+          "*",
+          26,
+          12,
+          42
+        ],
+        [
+          "+",
+          42,
+          3,
+          10
+        ],
+        [
+          "*",
+          10,
+          0,
+          30
+        ],
+        [
+          "-",
+          30,
+          32,
+          29
+        ],
+        [
+          "+",
+          29,
+          1,
+          47
+        ],
+        [
+          "*",
+          22,
+          12,
+          42
+        ],
+        [
+          "/",
+          42,
+          9,
+          10
+        ],
+        [
+          "-",
+          42,
+          36,
+          30
+        ],
+        [
+          "*",
+          30,
+          18,
+          32
+        ],
+        [
+          "-",
+          32,
+          23,
+          29
+        ],
+        [
+          "+",
+          23,
+          21,
+          1
+        ],
+        [
+          "+",
+          1,
+          46,
+          47
+        ],
+        [
+          "+",
+          1,
+          36,
+          9
+        ],
+        [
+          "+",
+          35,
+          28,
+          42
+        ],
+        [
+          "*",
+          29,
+          42,
+          30
+        ],
+        [
+          "+",
+          42,
+          8,
+          18
+        ],
+        [
+          "+",
+          35,
+          40,
+          32
+        ],
+        [
+          "+",
+          32,
+          31,
+          23
+        ],
+        [
+          "*",
+          23,
+          25,
+          46
+        ],
+        [
+          "-",
+          46,
+          14,
+          36
+        ],
+        [
+          "*",
+          36,
+          43,
+          29
+        ],
+        [
+          "-",
+          29,
+          26,
+          30
+        ],
+        [
+          "-",
+          40,
+          4,
+          42
+        ],
+        [
+          "*",
+          31,
+          2,
+          8
+        ],
+        [
+          "*",
+          24,
+          8,
+          35
+        ],
+        [
+          "+",
+          35,
+          18,
+          32
+        ],
+        [
+          "*",
+          34,
+          18,
+          25
+        ],
+        [
+          "+",
+          42,
+          25,
+          46
+        ],
+        [
+          "*",
+          46,
+          47,
+          14
+        ],
+        [
+          "*",
+          14,
+          9,
+          36
+        ],
+        [
+          "+",
+          36,
+          44,
+          29
+        ],
+        [
+          "*",
+          34,
+          31,
+          26
+        ],
+        [
+          "*",
+          33,
+          44,
+          30
+        ],
+        [
+          "+",
+          30,
+          41,
+          40
+        ],
+        [
+          "*",
+          40,
+          21,
+          24
+        ],
+        [
+          "-",
+          11,
+          22,
+          8
+        ],
+        [
+          "*",
+          1,
+          8,
+          35
+        ],
+        [
+          "-",
+          35,
+          0,
+          32
+        ],
+        [
+          "*",
+          32,
+          45,
+          18
+        ],
+        [
+          "-",
+          8,
+          43,
+          42
+        ],
+        [
+          "-",
+          26,
+          42,
+          25
+        ],
+        [
+          "+",
+          15,
+          8,
+          46
+        ],
+        [
+          "-",
+          11,
+          13,
+          47
+        ],
+        [
+          "+",
+          18,
+          27,
+          14
+        ],
+        [
+          "+",
+          28,
+          28,
+          9
+        ],
+        [
+          "*",
+          47,
+          9,
+          36
+        ],
+        [
+          "+",
+          28,
+          4,
+          29
+        ],
+        [
+          "-",
+          36,
+          29,
+          34
+        ],
+        [
+          "*",
+          34,
+          23,
+          31
+        ],
+        [
+          "*",
+          36,
+          12,
+          44
+        ],
+        [
+          "-",
+          44,
+          24,
+          30
+        ],
+        [
+          "-",
+          37,
+          30,
+          41
+        ],
+        [
+          "+",
+          12,
+          22,
+          40
+        ],
+        [
+          "-",
+          16,
+          33,
+          21
+        ],
+        [
+          "-",
+          31,
+          21,
+          1
+        ],
+        [
+          "*",
+          1,
+          6,
+          35
+        ],
+        [
+          "+",
+          14,
+          35,
+          0
+        ],
+        [
+          "+",
+          33,
+          16,
+          32
+        ],
+        [
+          "*",
+          33,
+          38,
+          45
+        ],
+        [
+          "*",
+          25,
+          45,
+          43
+        ],
+        [
+          "+",
+          43,
+          32,
+          26
+        ],
+        [
+          "*",
+          26,
+          2,
+          42
+        ],
+        [
+          "+",
+          32,
+          20,
+          15
+        ],
+        [
+          "*",
+          21,
+          13,
+          8
+        ],
+        [
+          "-",
+          8,
+          40,
+          11
+        ],
+        [
+          "*",
+          11,
+          15,
+          18
+        ],
+        [
+          "-",
+          18,
+          46,
+          47
+        ],
+        [
+          "+",
+          47,
+          41,
+          9
+        ],
+        [
+          "/",
+          38,
+          3,
+          28
+        ],
+        [
+          "+",
+          21,
+          17,
+          29
+        ],
+        [
+          "*",
+          29,
+          28,
+          34
+        ],
+        [
+          "-",
+          34,
+          3,
+          23
+        ],
+        [
+          "+",
+          23,
+          39,
+          36
+        ],
+        [
+          "*",
+          36,
+          17,
+          44
+        ],
+        [
+          "-",
+          44,
+          7,
+          24
+        ],
+        [
+          "+",
+          28,
+          27,
+          37
+        ],
+        [
+          "*",
+          37,
+          4,
+          30
+        ],
+        [
+          "+",
+          30,
+          10,
+          12
+        ],
+        [
+          "-",
+          19,
+          12,
+          31
+        ],
+        [
+          "*",
+          31,
+          22,
+          1
+        ],
+        [
+          "+",
+          1,
+          5,
+          6
+        ]
+      ],
+      "status": "COMPLETED",
+      "cpu_seconds": 0.2901297290000002,
+      "regional_states": {
+        "UNSAT": 2,
+        "SAT": 2
+      },
+      "regional_gains": {
+        "regional": 2,
+        "global": 2,
+        "physical": 1
+      },
+      "regional_global_saved": 1,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "71f823d71a708b09231689cd963dab2f39e66f5877a0b11bbce701aef19d1913",
+          "size": 9,
+          "input_count": 1,
+          "output_count": 7,
+          "shared_producers": 8,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.005737335999999704,
+          "states_explored": 3
+        },
+        {
+          "status": "SAT",
+          "region_id": "9da5e4ff033447a8e762365bedfe2f3b093082d4b517d87f723ef1affd53e4b1",
+          "size": 10,
+          "input_count": 1,
+          "output_count": 8,
+          "shared_producers": 9,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.007277969999999634,
+          "states_explored": 10,
+          "regional_before": 10,
+          "regional_after": 9,
+          "candidate_hash": "1288b5566d8ae893f95432ecde52b9db7c9b34cc76f059dccba5570c4b8e7a24",
+          "global_before": 220,
+          "global_after": 219,
+          "validation_status": "replayed",
+          "physical_before": 220,
+          "physical_after": 219,
+          "scheduler": "S3"
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "2268cd0919ae78453083d56d611d00fdc0ac64c7ec301f9a40782cf4da9fa4b0",
+          "size": 11,
+          "input_count": 2,
+          "output_count": 7,
+          "shared_producers": 8,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.007746934000000039,
+          "states_explored": 2890
+        },
+        {
+          "status": "SAT",
+          "region_id": "6fe350c3c3b7c4139a9390ed1e59dc18e417b21838693728a677530c4cdffb5c",
+          "size": 12,
+          "input_count": 2,
+          "output_count": 8,
+          "shared_producers": 9,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.051041527999999836,
+          "states_explored": 61866,
+          "regional_before": 12,
+          "regional_after": 11,
+          "candidate_hash": "24124209bb39f899dde43ac7a833ea7ec0758ecacc4404497b530476c990cc07",
+          "global_before": 220,
+          "global_after": 219,
+          "validation_status": "replayed",
+          "physical_before": 220,
+          "physical_after": 220,
+          "scheduler": "original"
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": 0.2901297290000002,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0143",
+      "puzzle_id": "practice_0143",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 136,
+      "final": 135,
+      "saved": 1,
+      "program": [
+        [
+          "-",
+          2,
+          0,
+          3
+        ],
+        [
+          "*",
+          3,
+          3,
+          4
+        ],
+        [
+          "*",
+          4,
+          4,
+          5
+        ],
+        [
+          "-",
+          0,
+          4,
+          6
+        ],
+        [
+          "/",
+          0,
+          3,
+          7
+        ],
+        [
+          "+",
+          4,
+          7,
+          8
+        ],
+        [
+          "-",
+          6,
+          8,
+          9
+        ],
+        [
+          "-",
+          5,
+          9,
+          10
+        ],
+        [
+          "-",
+          10,
+          4,
+          11
+        ],
+        [
+          "+",
+          2,
+          2,
+          12
+        ],
+        [
+          "*",
+          12,
+          12,
+          13
+        ],
+        [
+          "*",
+          5,
+          13,
+          14
+        ],
+        [
+          "+",
+          8,
+          14,
+          15
+        ],
+        [
+          "*",
+          10,
+          15,
+          16
+        ],
+        [
+          "+",
+          11,
+          16,
+          17
+        ],
+        [
+          "*",
+          5,
+          12,
+          18
+        ],
+        [
+          "*",
+          18,
+          18,
+          19
+        ],
+        [
+          "-",
+          7,
+          3,
+          20
+        ],
+        [
+          "-",
+          19,
+          20,
+          21
+        ],
+        [
+          "*",
+          0,
+          21,
+          22
+        ],
+        [
+          "+",
+          17,
+          22,
+          23
+        ],
+        [
+          "+",
+          3,
+          7,
+          24
+        ],
+        [
+          "*",
+          24,
+          6,
+          25
+        ],
+        [
+          "-",
+          23,
+          25,
+          26
+        ],
+        [
+          "+",
+          1,
+          12,
+          27
+        ],
+        [
+          "*",
+          27,
+          16,
+          28
+        ],
+        [
+          "*",
+          4,
+          8,
+          29
+        ],
+        [
+          "-",
+          28,
+          29,
+          30
+        ],
+        [
+          "+",
+          2,
+          28,
+          31
+        ],
+        [
+          "-",
+          31,
+          1,
+          32
+        ],
+        [
+          "-",
+          28,
+          23,
+          33
+        ],
+        [
+          "-",
+          21,
+          6,
+          34
+        ],
+        [
+          "*",
+          12,
+          34,
+          35
+        ],
+        [
+          "+",
+          33,
+          35,
+          36
+        ],
+        [
+          "+",
+          5,
+          24,
+          37
+        ],
+        [
+          "+",
+          37,
+          36,
+          38
+        ],
+        [
+          "*",
+          3,
+          4,
+          39
+        ],
+        [
+          "+",
+          9,
+          12,
+          40
+        ],
+        [
+          "*",
+          39,
+          40,
+          41
+        ],
+        [
+          "+",
+          9,
+          41,
+          42
+        ],
+        [
+          "*",
+          24,
+          42,
+          43
+        ],
+        [
+          "+",
+          11,
+          1,
+          44
+        ],
+        [
+          "+",
+          37,
+          44,
+          45
+        ],
+        [
+          "+",
+          45,
+          23,
+          46
+        ],
+        [
+          "+",
+          43,
+          46,
+          47
+        ],
+        [
+          "*",
+          20,
+          47,
+          14
+        ],
+        [
+          "-",
+          14,
+          11,
+          10
+        ],
+        [
+          "+",
+          27,
+          10,
+          15
+        ],
+        [
+          "/",
+          15,
+          39,
+          19
+        ],
+        [
+          "*",
+          3,
+          19,
+          22
+        ],
+        [
+          "*",
+          7,
+          29,
+          25
+        ],
+        [
+          "*",
+          40,
+          25,
+          26
+        ],
+        [
+          "+",
+          40,
+          26,
+          16
+        ],
+        [
+          "*",
+          29,
+          16,
+          30
+        ],
+        [
+          "-",
+          22,
+          30,
+          32
+        ],
+        [
+          "*",
+          39,
+          46,
+          21
+        ],
+        [
+          "-",
+          18,
+          27,
+          34
+        ],
+        [
+          "+",
+          3,
+          2,
+          33
+        ],
+        [
+          "-",
+          33,
+          1,
+          35
+        ],
+        [
+          "-",
+          36,
+          37,
+          24
+        ],
+        [
+          "*",
+          35,
+          24,
+          45
+        ],
+        [
+          "+",
+          34,
+          45,
+          23
+        ],
+        [
+          "*",
+          5,
+          24,
+          47
+        ],
+        [
+          "-",
+          47,
+          13,
+          14
+        ],
+        [
+          "*",
+          2,
+          28,
+          10
+        ],
+        [
+          "+",
+          25,
+          10,
+          15
+        ],
+        [
+          "*",
+          11,
+          9,
+          7
+        ],
+        [
+          "+",
+          35,
+          39,
+          26
+        ],
+        [
+          "-",
+          17,
+          26,
+          16
+        ],
+        [
+          "*",
+          7,
+          16,
+          30
+        ],
+        [
+          "*",
+          27,
+          30,
+          32
+        ],
+        [
+          "+",
+          11,
+          25,
+          21
+        ],
+        [
+          "*",
+          33,
+          38,
+          18
+        ],
+        [
+          "+",
+          21,
+          18,
+          36
+        ],
+        [
+          "*",
+          44,
+          24,
+          34
+        ],
+        [
+          "*",
+          26,
+          20,
+          45
+        ],
+        [
+          "+",
+          2,
+          24,
+          23
+        ],
+        [
+          "*",
+          45,
+          23,
+          5
+        ],
+        [
+          "+",
+          41,
+          5,
+          47
+        ],
+        [
+          "-",
+          37,
+          8,
+          13
+        ],
+        [
+          "*",
+          13,
+          0,
+          14
+        ],
+        [
+          "+",
+          33,
+          42,
+          28
+        ],
+        [
+          "+",
+          28,
+          46,
+          10
+        ],
+        [
+          "*",
+          14,
+          10,
+          17
+        ],
+        [
+          "+",
+          13,
+          27,
+          16
+        ],
+        [
+          "*",
+          26,
+          8,
+          30
+        ],
+        [
+          "+",
+          30,
+          19,
+          32
+        ],
+        [
+          "+",
+          16,
+          32,
+          25
+        ],
+        [
+          "*",
+          45,
+          25,
+          38
+        ],
+        [
+          "+",
+          0,
+          38,
+          21
+        ],
+        [
+          "*",
+          6,
+          29,
+          18
+        ],
+        [
+          "-",
+          19,
+          18,
+          36
+        ],
+        [
+          "+",
+          36,
+          38,
+          34
+        ],
+        [
+          "+",
+          21,
+          34,
+          20
+        ],
+        [
+          "*",
+          42,
+          10,
+          2
+        ],
+        [
+          "*",
+          44,
+          42,
+          24
+        ],
+        [
+          "*",
+          13,
+          24,
+          5
+        ],
+        [
+          "+",
+          39,
+          5,
+          47
+        ],
+        [
+          "-",
+          2,
+          47,
+          37
+        ],
+        [
+          "*",
+          4,
+          23,
+          28
+        ],
+        [
+          "*",
+          40,
+          28,
+          46
+        ],
+        [
+          "*",
+          42,
+          32,
+          14
+        ],
+        [
+          "+",
+          31,
+          31,
+          17
+        ],
+        [
+          "*",
+          42,
+          17,
+          27
+        ],
+        [
+          "+",
+          24,
+          27,
+          26
+        ],
+        [
+          "*",
+          11,
+          25,
+          8
+        ],
+        [
+          "-",
+          8,
+          23,
+          30
+        ],
+        [
+          "*",
+          42,
+          30,
+          16
+        ],
+        [
+          "*",
+          35,
+          30,
+          45
+        ],
+        [
+          "-",
+          16,
+          45,
+          19
+        ],
+        [
+          "-",
+          16,
+          13,
+          18
+        ],
+        [
+          "*",
+          35,
+          42,
+          36
+        ],
+        [
+          "/",
+          30,
+          3,
+          38
+        ],
+        [
+          "-",
+          38,
+          0,
+          34
+        ],
+        [
+          "*",
+          36,
+          34,
+          20
+        ],
+        [
+          "*",
+          33,
+          30,
+          10
+        ],
+        [
+          "+",
+          29,
+          10,
+          39
+        ],
+        [
+          "*",
+          0,
+          39,
+          2
+        ],
+        [
+          "*",
+          40,
+          21,
+          47
+        ],
+        [
+          "*",
+          9,
+          40,
+          37
+        ],
+        [
+          "+",
+          3,
+          17,
+          4
+        ],
+        [
+          "-",
+          15,
+          4,
+          28
+        ],
+        [
+          "*",
+          37,
+          28,
+          46
+        ],
+        [
+          "+",
+          41,
+          22,
+          32
+        ],
+        [
+          "*",
+          42,
+          32,
+          14
+        ],
+        [
+          "-",
+          14,
+          7,
+          31
+        ],
+        [
+          "*",
+          7,
+          31,
+          27
+        ],
+        [
+          "*",
+          12,
+          16,
+          26
+        ],
+        [
+          "+",
+          24,
+          26,
+          11
+        ],
+        [
+          "*",
+          6,
+          1,
+          25
+        ],
+        [
+          "+",
+          13,
+          43,
+          8
+        ],
+        [
+          "*",
+          25,
+          8,
+          23
+        ],
+        [
+          "+",
+          44,
+          23,
+          45
+        ],
+        [
+          "*",
+          5,
+          45,
+          19
+        ],
+        [
+          "-",
+          11,
+          19,
+          18
+        ]
+      ],
+      "status": "COMPLETED",
+      "cpu_seconds": 0.08049329600000021,
+      "regional_states": {
+        "SAT": 3,
+        "UNSAT": 1
+      },
+      "regional_gains": {
+        "regional": 3,
+        "global": 3,
+        "physical": 3
+      },
+      "regional_global_saved": 1,
+      "attempts": [
+        {
+          "status": "SAT",
+          "region_id": "4182fb0df3e54e567fd13ce99c3ad46c0d681e3a915354395501705abd294c30",
+          "size": 9,
+          "input_count": 4,
+          "output_count": 6,
+          "shared_producers": 6,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.012437445000000213,
+          "states_explored": 11023,
+          "regional_before": 9,
+          "regional_after": 8,
+          "candidate_hash": "246ebb98be4ce98d7f9fffef8890d417816fe34bdd53ff6ccd3913d775e7342d",
+          "global_before": 136,
+          "global_after": 135,
+          "validation_status": "replayed",
+          "physical_before": 136,
+          "physical_after": 135,
+          "scheduler": "S0"
+        },
+        {
+          "status": "SAT",
+          "region_id": "ce7088a11ca9d4687f9b234581d27bccdca04f973a6289d7592f6ec20757639d",
+          "size": 10,
+          "input_count": 3,
+          "output_count": 8,
+          "shared_producers": 7,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.007091025000000695,
+          "states_explored": 82,
+          "regional_before": 10,
+          "regional_after": 9,
+          "candidate_hash": "94cd40606f924004fa1b6a9d429965dcd9b899c33db2c88bcc1c90539b6cfcbd",
+          "global_before": 136,
+          "global_after": 135,
+          "validation_status": "replayed",
+          "physical_before": 136,
+          "physical_after": 135,
+          "scheduler": "S0"
+        },
+        {
+          "status": "SAT",
+          "region_id": "3666c87aabd6b96cde4079faefbdefdda0f2cb3136c72c8c112e71f045bbfb01",
+          "size": 11,
+          "input_count": 2,
+          "output_count": 9,
+          "shared_producers": 8,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.005676197000000549,
+          "states_explored": 82,
+          "regional_before": 11,
+          "regional_after": 10,
+          "candidate_hash": "59feb3936644b7835d07bbf83d3fc022bbcdbbc04a6b2d932f9f303ab4e90a28",
+          "global_before": 136,
+          "global_after": 135,
+          "validation_status": "replayed",
+          "physical_before": 136,
+          "physical_after": 135,
+          "scheduler": "S0"
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "e4a9fb9d7fdf5c61631586af3ca5e666a66e802888c2a4166a1ce2cdb912159a",
+          "size": 12,
+          "input_count": 2,
+          "output_count": 11,
+          "shared_producers": 10,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.005777318999999892,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": 0.08049329600000021,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0069",
+      "puzzle_id": "practice_0069",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 189,
+      "final": 189,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.060443278000000156,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "1dedf59a338f531459e12e29f91a77fcbf3306b1a95808d561975cf227c4989f",
+          "size": 9,
+          "input_count": 1,
+          "output_count": 8,
+          "shared_producers": 8,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.005673892999999985,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "3412c0ff2fa2c276b2f8d25bc453aa6ebc9c38f107202cb9f1583487bd23c4ec",
+          "size": 10,
+          "input_count": 1,
+          "output_count": 9,
+          "shared_producers": 9,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.0054921079999998845,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "98298be16087609639bb1bfb0dd883a962274647f1a4fba8568abd3a9fd88f7a",
+          "size": 11,
+          "input_count": 1,
+          "output_count": 10,
+          "shared_producers": 11,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.005944096000000343,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "7d32efa2dd369595cd9132fe8a3cd21bcabcd06f94949c97c0a60b98082dddd6",
+          "size": 12,
+          "input_count": 1,
+          "output_count": 11,
+          "shared_producers": 12,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.005723469000000314,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0138",
+      "puzzle_id": "practice_0138",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 303,
+      "final": 303,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 2.0848263009999997,
+      "regional_states": {
+        "TIME_LIMIT": 2,
+        "UNSAT": 2
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "969596ebc1e00969b4f040c8b44e66aebf9e0a241122321bdc16a325ca0f39f0",
+          "size": 9,
+          "input_count": 8,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0022586640000002,
+          "states_explored": 1639872
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "694716bb4a692fd50b9324144a50f9b275395dd65caf65aba9aafc9c4621027b",
+          "size": 10,
+          "input_count": 9,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.002011498,
+          "states_explored": 1675264
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "01f487aa23aa07311e214e0584603b75e3e47a09ad230c4c78fc161ff7166725",
+          "size": 11,
+          "input_count": 2,
+          "output_count": 10,
+          "shared_producers": 10,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.0076868729999999275,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "08e6dff74a7276fd5d0c02f3f224b55126f134e8a48d63ca8f301444238737fe",
+          "size": 12,
+          "input_count": 1,
+          "output_count": 11,
+          "shared_producers": 11,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.006079292000000791,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0094",
+      "puzzle_id": "practice_0094",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 126,
+      "final": 126,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.04777422699999878,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "1ed06e3067e3f0fc9cadd5a1d0b3fa35ee3ccbefddf13cb3ad3d42c0f2fcd9e4",
+          "size": 9,
+          "input_count": 3,
+          "output_count": 8,
+          "shared_producers": 8,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.00575179599999931,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "a647e247ed0e156d186284fc119c8c2d468d5cbd7054025c9c354ddd065b6c0d",
+          "size": 10,
+          "input_count": 3,
+          "output_count": 8,
+          "shared_producers": 9,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.00588605200000103,
+          "states_explored": 88
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "77b849cbb447dd5e66c66579c3c21a1df5383dd39eb0fd2dd1a5257b9f2aa04b",
+          "size": 11,
+          "input_count": 3,
+          "output_count": 9,
+          "shared_producers": 10,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.005883811999999544,
+          "states_explored": 87
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "53836db016c427216eec7352d04ff8b316aab0c730a9bca84151652236c080a0",
+          "size": 12,
+          "input_count": 3,
+          "output_count": 11,
+          "shared_producers": 11,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.008419665999999992,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0079",
+      "puzzle_id": "practice_0079",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 119,
+      "final": 119,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.04603595000000027,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "d16137f79d8bc2ecbb5a24bd1caae59324c9f1409e2ad4680aeaaa0f4e3b77dc",
+          "size": 9,
+          "input_count": 2,
+          "output_count": 7,
+          "shared_producers": 7,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.005641288000000522,
+          "states_explored": 43
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "71395facaae270e35e019e07e971a6f7d2d911af3f622b76ee8754f29a573991",
+          "size": 10,
+          "input_count": 1,
+          "output_count": 8,
+          "shared_producers": 8,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.005947595000000305,
+          "states_explored": 43
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "14dd1df6086c42f2da3cb8def3d737d2b41ae59c367b806ae2f9d7ce7380687f",
+          "size": 11,
+          "input_count": 1,
+          "output_count": 9,
+          "shared_producers": 9,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.00592597500000025,
+          "states_explored": 43
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "f996f9cdffadd257568b223266b8c3147cbfcdd4fd6a461bf49db1380b104e3c",
+          "size": 12,
+          "input_count": 1,
+          "output_count": 11,
+          "shared_producers": 11,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.007968007999999749,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0162",
+      "puzzle_id": "practice_0162",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 240,
+      "final": 240,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.074195982,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "966b8add989fffe1d1506ec871152c4e3c2e2c18cb59d4f4497ed68464749537",
+          "size": 9,
+          "input_count": 2,
+          "output_count": 8,
+          "shared_producers": 8,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.0057524659999996786,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "1d55ae451744693eb529e99883365902aae04e2e23dc79aed8f0076ec97f2f9d",
+          "size": 10,
+          "input_count": 2,
+          "output_count": 9,
+          "shared_producers": 9,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.00584513799999975,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "a7394ba0a286586fae3a59e1a4c3b6efe6b69b03fd938f1a955b1c580f786f66",
+          "size": 11,
+          "input_count": 2,
+          "output_count": 10,
+          "shared_producers": 10,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.006166711999999741,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "ecbcbe5ab756622d7a8ee430a9c75c56240585d6dfbfad9162cc3982ab4d6176",
+          "size": 12,
+          "input_count": 2,
+          "output_count": 11,
+          "shared_producers": 11,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.00571710700000061,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0128",
+      "puzzle_id": "practice_0128",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 2,
+      "final": 2,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 7.780600000018012e-05,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0056",
+      "puzzle_id": "practice_0056",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 4,
+      "final": 4,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 6.239599999968704e-05,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "practice_0174",
+      "puzzle_id": "practice_0174",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 2,
+      "final": 2,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 4.4123000000340085e-05,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "practice_large_r1"
+    },
+    {
+      "id": "scored_0279",
+      "puzzle_id": "scored_0279",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 253,
+      "final": 253,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.128604286,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "4ef53c67082cbbebe694bf6f3246fa9168df6d42e3aed8e4690b56013e1fc371",
+          "size": 5,
+          "input_count": 2,
+          "output_count": 4,
+          "shared_producers": 3,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.00585336799999997,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "b1196862c072242a132f6aa24705eef2dcfa352fb316507198a9827f07145836",
+          "size": 6,
+          "input_count": 2,
+          "output_count": 5,
+          "shared_producers": 4,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.006104384000000018,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "821a6033b84fde5a8bae8d4745fed03be9b15e554715b247d86053ce6fc0b6a1",
+          "size": 7,
+          "input_count": 1,
+          "output_count": 6,
+          "shared_producers": 5,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.008586502999999995,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "e89eee34cf50b6ca7d6f07deecc35dd7d507b4875d8fae6e85ec8454f8325b90",
+          "size": 8,
+          "input_count": 1,
+          "output_count": 7,
+          "shared_producers": 6,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.005895654,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0682",
+      "puzzle_id": "scored_0682",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 252,
+      "final": 252,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.550276412,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "04ecfb98b6b12a37d22156616f4808a0a650de4593345f2f60d5c5b8b06f151e",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.049415086,
+          "states_explored": 73254
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "edbcaad4e92a360ad771f6c04b263c6b86c0963a5e9a2da7a52b18c4ad758a0c",
+          "size": 6,
+          "input_count": 5,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.009247899000000004,
+          "states_explored": 4862
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "b316bf4ec903a8cd0a6b2f5f5ac2700f530e9ec2796a4fced32e7400cd436e4b",
+          "size": 7,
+          "input_count": 6,
+          "output_count": 3,
+          "shared_producers": 3,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.3959670219999999,
+          "states_explored": 638987
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "aa1c0c7d63c490319b1e51c424acf7bb4e1249534f5dbc702f275b49d2f4f7fa",
+          "size": 8,
+          "input_count": 4,
+          "output_count": 7,
+          "shared_producers": 7,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.005645534999999979,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0636",
+      "puzzle_id": "scored_0636",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 243,
+      "final": 243,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 2.29638892,
+      "regional_states": {
+        "UNSAT": 2,
+        "TIME_LIMIT": 2
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "20c3a250f72f1125ad7d0b000143081d179906ab14ee86df89f0761e5af5465d",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.06866929300000013,
+          "states_explored": 102319
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "3c227172b61ca5e7c4276c5e68b1cc128bad30f8e6cb56afbc3b72fd49e145f9",
+          "size": 6,
+          "input_count": 5,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.13811470199999998,
+          "states_explored": 219130
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "c65156ee0ef899d07baaf2c64b0a3ff9357ef7da6e9a7dcb0459c879657e2bdf",
+          "size": 7,
+          "input_count": 6,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0024145250000003,
+          "states_explored": 1668608
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "13f55a5d67524d9a781f1c0a0828d922db8454dcd4b7b7c795a88039e1a43509",
+          "size": 8,
+          "input_count": 7,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.002599756,
+          "states_explored": 1699456
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0002",
+      "puzzle_id": "scored_0002",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 237,
+      "final": 237,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.6816876119999997,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "a5298bac852d389b40a712378d4a24bce1a7c49a438ae7862f27b18be7587d72",
+          "size": 5,
+          "input_count": 6,
+          "output_count": 1,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.16447971900000002,
+          "states_explored": 267537
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "b6c1fba2e39bdbf40ac2e813ab7468c992b773efb75d9c06a6853d00be0c0922",
+          "size": 6,
+          "input_count": 5,
+          "output_count": 3,
+          "shared_producers": 3,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.009402614999999948,
+          "states_explored": 4546
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "8cb15436b1d758c31114788aa35435a8096a35f5fdcba9dcd24deb27ea4489d7",
+          "size": 7,
+          "input_count": 5,
+          "output_count": 4,
+          "shared_producers": 3,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.009945957000000227,
+          "states_explored": 6909
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "13a79b58c6a48fb604e1af8c9f10fb25c16d6128a94015c9261fccb03ef44092",
+          "size": 8,
+          "input_count": 6,
+          "output_count": 4,
+          "shared_producers": 4,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.4185922030000002,
+          "states_explored": 601393
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0946",
+      "puzzle_id": "scored_0946",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 204,
+      "final": 204,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 2.850222944999999,
+      "regional_states": {
+        "UNSAT": 2,
+        "TIME_LIMIT": 2
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "62e72224d9ceaf07ca97f4f70972653186e2ca024397eba0fc2d85dff0d5bf82",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 1,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.06399516900000002,
+          "states_explored": 101537
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "ac7215d540b324fe7d516d499da9a1c1012b93d332ade3649a047968b5574b38",
+          "size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0024015520000003,
+          "states_explored": 1657920
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "55c24a922f125beb9cc78912b5bba6fc8337ddaa35cf84ebcc1958fd0bc4450c",
+          "size": 7,
+          "input_count": 7,
+          "output_count": 2,
+          "shared_producers": 2,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0022176419999997,
+          "states_explored": 1665280
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "4277dc4b6be2746010be8b4669e29edf1875924f6a92403dab6affe134af1357",
+          "size": 8,
+          "input_count": 7,
+          "output_count": 4,
+          "shared_producers": 2,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.713178557,
+          "states_explored": 1074642
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0786",
+      "puzzle_id": "scored_0786",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 236,
+      "final": 236,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.4313242510000004,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "0c936f90af1246978fe3bbc571a310d3c86e3ae10b3510789c0b6a53f39bd9ab",
+          "size": 5,
+          "input_count": 4,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.006487265000000519,
+          "states_explored": 1261
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "379d15101303f0d95af4d0f20392339427f2e0ddeb67eccf155158382670dcaa",
+          "size": 6,
+          "input_count": 4,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.006758437000000228,
+          "states_explored": 2250
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "11e0da03904fc16f2b9d5acabee356869637796e25cf9e0386cd89bad29b3849",
+          "size": 7,
+          "input_count": 5,
+          "output_count": 3,
+          "shared_producers": 3,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.1655472059999994,
+          "states_explored": 255770
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "255abde4add50ea988c542d97fd4af6e555e8c559138454579b51f3430143e91",
+          "size": 8,
+          "input_count": 5,
+          "output_count": 4,
+          "shared_producers": 3,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.17583943300000016,
+          "states_explored": 255770
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0493",
+      "puzzle_id": "scored_0493",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 216,
+      "final": 216,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 1.8757904530000005,
+      "regional_states": {
+        "UNSAT": 3,
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "751d46e51cd6a64f15a08cd8a980db0c5c57cbe8299426a982e24f77974deeb5",
+          "size": 5,
+          "input_count": 4,
+          "output_count": 3,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.006204022000000364,
+          "states_explored": 42
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "fdad1cad520cc8d4ce8e3dbd7ed2356800a900d0c40e817f0732ff7b6a097f7a",
+          "size": 6,
+          "input_count": 5,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.008478961999999868,
+          "states_explored": 4368
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "26f54e3cd49a78cf8b9f19e0e38638f570947034e4aea4b7a6da323ead48f51f",
+          "size": 7,
+          "input_count": 7,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0029575479999995,
+          "states_explored": 1547072
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "095bdbfecde5d5f012333aa15976adca787103302295879052ee951c2b9a0dd4",
+          "size": 8,
+          "input_count": 6,
+          "output_count": 4,
+          "shared_producers": 3,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.770965691999999,
+          "states_explored": 1203955
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0638",
+      "puzzle_id": "scored_0638",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 262,
+      "final": 262,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.12025892199999966,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "4c606008ebbeb09e0f3f36cde4f0b2db3adbef622bc35505682553b75f514e15",
+          "size": 5,
+          "input_count": 3,
+          "output_count": 4,
+          "shared_producers": 4,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.0059441370000001825,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "6a9fe11c84ecce0dc72031123ed05a02250c154ce30053aa400122dde26ceae1",
+          "size": 6,
+          "input_count": 2,
+          "output_count": 5,
+          "shared_producers": 5,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.006040167000000096,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "9f49c598a6bea29e678bd596c1f60b12017a99907542a2fd61f540f462ec19f0",
+          "size": 7,
+          "input_count": 1,
+          "output_count": 6,
+          "shared_producers": 7,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.005719605999999544,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "374ac62a8abe5af39bfc4f07672251c63a8b53a7dc017cf0863a666c8782547a",
+          "size": 8,
+          "input_count": 1,
+          "output_count": 7,
+          "shared_producers": 7,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.00576723899999898,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0334",
+      "puzzle_id": "scored_0334",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 213,
+      "final": 213,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 3.1526661870000012,
+      "regional_states": {
+        "UNSAT": 1,
+        "TIME_LIMIT": 3
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "8b290d65df494a537e1bea92ca6d5b5a205b4eb8483ef1bcb060ed7570d42c79",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.07123837299999991,
+          "states_explored": 111656
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "43eb3e66f1848eb0eb816e18482a6e28b30c356a9c1cd96decb60a362c28431a",
+          "size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0020859130000002,
+          "states_explored": 1660352
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "63b9d3f7599c34793227eb7e1701655597083441dbb25616a13b98f92dd89ea4",
+          "size": 7,
+          "input_count": 7,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0020609220000019,
+          "states_explored": 1683200
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "778b1740265a4b893f60c12b4e593c8ac60adf90abf22740c9e0118068dc38a5",
+          "size": 8,
+          "input_count": 7,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 7,
+          "search_cpu_seconds": 1.0021063439999995,
+          "states_explored": 1502976
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0057",
+      "puzzle_id": "scored_0057",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 207,
+      "final": 207,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.10007671699999854,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "d52ec9e726ea400ed824b72dcae8d2c4c87f657c54c6279b0a33449f5419470b",
+          "size": 5,
+          "input_count": 2,
+          "output_count": 4,
+          "shared_producers": 5,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.005904164000000378,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "1e42d57bf48f1ed3bc4d31ebc839fcd31a6bacb1b627eb3c93a88dd80913f043",
+          "size": 6,
+          "input_count": 3,
+          "output_count": 5,
+          "shared_producers": 6,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.005622183999999919,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "c5fda7df209b1a19acfbb4849141dfb4555e8fc2acf0b444a99a704a0a28850a",
+          "size": 7,
+          "input_count": 2,
+          "output_count": 6,
+          "shared_producers": 7,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.005734830999998053,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "86da02b07e1a0f20d7a3884164cae13fda1bcf64cffdd6557d8c35c5c36dcbd1",
+          "size": 8,
+          "input_count": 3,
+          "output_count": 7,
+          "shared_producers": 8,
+          "lower_bound": 8,
+          "search_cpu_seconds": 0.005623308000000549,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0952",
+      "puzzle_id": "scored_0952",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 203,
+      "final": 203,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 1.7766920819999985,
+      "regional_states": {
+        "UNSAT": 3,
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "c57e3677387a1168b570a415383fe59b4f9e4a0d9d649d0e7510357102507007",
+          "size": 5,
+          "input_count": 5,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.06258035500000148,
+          "states_explored": 94891
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "319c1260fc1f82e6d8ab5850b3fd179787f62ccb12115d55b33b51110875d621",
+          "size": 6,
+          "input_count": 5,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 0.13033488299999973,
+          "states_explored": 203849
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "a0c81a67146d2da2fba52ffadcc71dad21010819f7ac262a0234cb34b1b35d44",
+          "size": 7,
+          "input_count": 6,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 7,
+          "search_cpu_seconds": 0.507753103999999,
+          "states_explored": 851812
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "4d84b7ed141e8ed531d1ff0f30c18f2ab68cbe226e8da9dd5c541c97ec448b39",
+          "size": 8,
+          "input_count": 7,
+          "output_count": 3,
+          "shared_producers": 1,
+          "lower_bound": 7,
+          "search_cpu_seconds": 1.00253938,
+          "states_explored": 1596480
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0784",
+      "puzzle_id": "scored_0784",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 214,
+      "final": 214,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 3.0932910729999996,
+      "regional_states": {
+        "UNSAT": 1,
+        "TIME_LIMIT": 3
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "8b5b446f36db7030ed36772ae876237b23f546dad05a3aae328d62be6b33c53e",
+          "size": 5,
+          "input_count": 3,
+          "output_count": 4,
+          "shared_producers": 4,
+          "lower_bound": 5,
+          "search_cpu_seconds": 0.005871118000001729,
+          "states_explored": 1
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "0eb6abf85ca6314cc1c6518bdc8555628892dd4d63baf9e703c1276c96990a99",
+          "size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.002360886,
+          "states_explored": 1675456
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "485058001df150c92b49e028dc509f79f744fd6801f0eb34b8a4e7e2f442b9d7",
+          "size": 7,
+          "input_count": 7,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.002907449000002,
+          "states_explored": 1593728
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "00c6fb031fea01a5549c356d5bf4c72b07c55a593ab6f69c773acfd321153e3e",
+          "size": 8,
+          "input_count": 8,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0022077849999995,
+          "states_explored": 1545664
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_r1"
+    },
+    {
+      "id": "scored_0279",
+      "puzzle_id": "scored_0279",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 253,
+      "final": 253,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.08592626300000017,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "4f802eb18e8667a0014f9293cfeedd12d200e1c966456c1ebd1bee5767594710",
+          "size": 9,
+          "input_count": 3,
+          "output_count": 8,
+          "shared_producers": 8,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.005996461000000508,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "33e691df9b42ceb2cd554aba204eeb32351c463d5736c6be6327bc57892524b8",
+          "size": 10,
+          "input_count": 3,
+          "output_count": 9,
+          "shared_producers": 9,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.0057753300000005225,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "ed2c75f40c649139e0ea8c1b96f3af103a5a7721e85cef10b28fd20c34cef129",
+          "size": 11,
+          "input_count": 2,
+          "output_count": 10,
+          "shared_producers": 10,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.005903476000000296,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "d61f6568882cc2a54a7fbbc0302fb90303548969a3c60a8b37e0a2e35bc13d55",
+          "size": 12,
+          "input_count": 3,
+          "output_count": 10,
+          "shared_producers": 11,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.005929096000000023,
+          "states_explored": 105
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0682",
+      "puzzle_id": "scored_0682",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 252,
+      "final": 252,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 1.0736285959999998,
+      "regional_states": {
+        "UNSAT": 3,
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "0d75927cf01fc556d7c0232c180a072c613050592a5cd2d0e3a7af1f8d314d28",
+          "size": 9,
+          "input_count": 3,
+          "output_count": 8,
+          "shared_producers": 8,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.006241720999999423,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "e23c2c110afcd9f99b5b471f41a7133904ec4c32c932b48f9917331968fadcaf",
+          "size": 10,
+          "input_count": 3,
+          "output_count": 9,
+          "shared_producers": 9,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.008246100000000034,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "4ac35ba427aa538ce7dc104aecbb9c66782c0f5f606ef4a6b0d2f2da5ee02aee",
+          "size": 11,
+          "input_count": 3,
+          "output_count": 10,
+          "shared_producers": 10,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.005848540999999763,
+          "states_explored": 1
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "837eb461dfd4425a84deef470acfce2dae430a2b15a3360a4cde09a68b0bbd61",
+          "size": 12,
+          "input_count": 12,
+          "output_count": 2,
+          "shared_producers": 2,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0022426870000007,
+          "states_explored": 1545408
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0636",
+      "puzzle_id": "scored_0636",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 243,
+      "final": 243,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 4.061643501,
+      "regional_states": {
+        "TIME_LIMIT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "fd8f038dd79820443e6bb909beaf718fb618cec701ab0ec0b93b099003731807",
+          "size": 9,
+          "input_count": 7,
+          "output_count": 4,
+          "shared_producers": 4,
+          "lower_bound": 8,
+          "search_cpu_seconds": 1.0023640329999983,
+          "states_explored": 1404864
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "bb41b9015e4132611a11d8883e76b8415d9b65e79c5a6b7adf131bc664310b49",
+          "size": 10,
+          "input_count": 9,
+          "output_count": 3,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0021346130000008,
+          "states_explored": 1560064
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "13f85c0f846278ed59810b8532330eedd0925f2235ea1f0077eaad0ca67de6bb",
+          "size": 11,
+          "input_count": 10,
+          "output_count": 3,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0020517099999982,
+          "states_explored": 1546944
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "d1191b016b0fe716fcde8a8196fc23528d3823d3149dd3ba25994a8d52c4973c",
+          "size": 12,
+          "input_count": 11,
+          "output_count": 3,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0021114090000012,
+          "states_explored": 1554688
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0002",
+      "puzzle_id": "scored_0002",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 237,
+      "final": 237,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 1.480918324000001,
+      "regional_states": {
+        "UNSAT": 3,
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "c12d6f4bc2207dac51d4194b041a67f378bf95db5f570879004295e08d114182",
+          "size": 9,
+          "input_count": 6,
+          "output_count": 5,
+          "shared_producers": 4,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.41618979899999964,
+          "states_explored": 601393
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "e980718262b2721810e8f939b6e241c12db4326b4f33bd6486f9fea2b50d3620",
+          "size": 10,
+          "input_count": 7,
+          "output_count": 5,
+          "shared_producers": 4,
+          "lower_bound": 9,
+          "search_cpu_seconds": 1.002244094,
+          "states_explored": 1429312
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "c577fce93333b0e81ef5280699971c4ce39c19269365f75390088fb420d92f5b",
+          "size": 11,
+          "input_count": 4,
+          "output_count": 10,
+          "shared_producers": 10,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.006001993000001704,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "bd0ab69af5fd69173e864dae76dec3ce89c4efc3c67b216b3c15bacedc36302a",
+          "size": 12,
+          "input_count": 3,
+          "output_count": 11,
+          "shared_producers": 11,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.005841378999999591,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0946",
+      "puzzle_id": "scored_0946",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 204,
+      "final": 204,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 2.059354061999999,
+      "regional_states": {
+        "TIME_LIMIT": 2,
+        "UNSAT": 2
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "8651a66167998384f76551e18ce45d210de79809314ebd4ec6e8e336c25de078",
+          "size": 9,
+          "input_count": 8,
+          "output_count": 4,
+          "shared_producers": 4,
+          "lower_bound": 7,
+          "search_cpu_seconds": 1.0023136359999985,
+          "states_explored": 1655040
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "5ff9b0c36faff28014caacbbbe3061e51a8149dd38069ad99d2f481d05313e12",
+          "size": 10,
+          "input_count": 10,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0023748369999979,
+          "states_explored": 1569856
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "528ec622c0e771007ea20ed6080c98a7afb5a1bcde98b913152bdbd5f6810c75",
+          "size": 11,
+          "input_count": 3,
+          "output_count": 10,
+          "shared_producers": 9,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.005722092000002732,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "092a9cf4385a4ca7192ecc4eb5fdb711e3ea2bf716b7ccb62f4cbfbeb9452c43",
+          "size": 12,
+          "input_count": 4,
+          "output_count": 11,
+          "shared_producers": 10,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.005428975000002723,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0786",
+      "puzzle_id": "scored_0786",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 236,
+      "final": 236,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 3.059129038,
+      "regional_states": {
+        "TIME_LIMIT": 3,
+        "UNSAT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "9a152263d24ca82ca31bf4d57aebfcbbb6b79f11f9200aca8595557cb71b3bad",
+          "size": 9,
+          "input_count": 6,
+          "output_count": 4,
+          "shared_producers": 3,
+          "lower_bound": 8,
+          "search_cpu_seconds": 1.0024704020000001,
+          "states_explored": 1499648
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "69b4ac6680423d44c8449db8636571ae9456c6f63fb2874e47f012948ec6a1ec",
+          "size": 10,
+          "input_count": 7,
+          "output_count": 5,
+          "shared_producers": 4,
+          "lower_bound": 8,
+          "search_cpu_seconds": 1.0032979490000002,
+          "states_explored": 1476928
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "0649937deeeeebcad4f93230407d7e6732070a276065a6f5484e5e4ddde44dfe",
+          "size": 11,
+          "input_count": 3,
+          "output_count": 10,
+          "shared_producers": 9,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.006128724000003416,
+          "states_explored": 1
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "96ac7ac6ac87f0b2564ad8a133e14079c783a77e846ebc307bd153d69540aa67",
+          "size": 12,
+          "input_count": 9,
+          "output_count": 5,
+          "shared_producers": 3,
+          "lower_bound": 8,
+          "search_cpu_seconds": 1.0021368479999992,
+          "states_explored": 1443264
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0493",
+      "puzzle_id": "scored_0493",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 216,
+      "final": 216,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 4.055890422000001,
+      "regional_states": {
+        "TIME_LIMIT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "8500830bcd3437067f391a07afe3e6ca291bd816266d5f0bc00ea52b08fa6b28",
+          "size": 9,
+          "input_count": 6,
+          "output_count": 4,
+          "shared_producers": 4,
+          "lower_bound": 8,
+          "search_cpu_seconds": 1.0023334249999998,
+          "states_explored": 1382592
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "6654e9e2e00b5986014626537d67761d44ed3b3cbf4994235e3914083a8f690d",
+          "size": 10,
+          "input_count": 7,
+          "output_count": 5,
+          "shared_producers": 5,
+          "lower_bound": 9,
+          "search_cpu_seconds": 1.0022534289999996,
+          "states_explored": 1369600
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "a8afda081a64b397108535c0a260878113b8d72286d5e28cf229e58adb9153cf",
+          "size": 11,
+          "input_count": 8,
+          "output_count": 5,
+          "shared_producers": 5,
+          "lower_bound": 9,
+          "search_cpu_seconds": 1.002290061,
+          "states_explored": 1349696
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "21f1c0565515377e1072f7e125d6d79ba673145b5af68415f0d49b4509596fa1",
+          "size": 12,
+          "input_count": 9,
+          "output_count": 4,
+          "shared_producers": 4,
+          "lower_bound": 7,
+          "search_cpu_seconds": 1.0025322610000025,
+          "states_explored": 1313984
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0638",
+      "puzzle_id": "scored_0638",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 262,
+      "final": 262,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.0813251669999957,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "b18a83fa77506e1aa036ed9b1153e1204a7574e396873cd7e2b2cb50233b8ecf",
+          "size": 9,
+          "input_count": 1,
+          "output_count": 8,
+          "shared_producers": 8,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.005989200999998445,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "aa84bce2bd68fead27b262c3756cb771582ba242a50e92b00d87bea59801744f",
+          "size": 10,
+          "input_count": 1,
+          "output_count": 9,
+          "shared_producers": 10,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.005380613999996342,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "26cbdd6a41f4cf186ae2bce957e5e79ccf966e2f9c3b913da5e9de3c8dd72c23",
+          "size": 11,
+          "input_count": 2,
+          "output_count": 10,
+          "shared_producers": 10,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.007696040999999099,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "0d22aad14fe882562b72e7d2b72e28cd78fc80244e52d71ba144a2791285c767",
+          "size": 12,
+          "input_count": 1,
+          "output_count": 11,
+          "shared_producers": 12,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.006834339000000966,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0334",
+      "puzzle_id": "scored_0334",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 213,
+      "final": 213,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 3.059069146999999,
+      "regional_states": {
+        "TIME_LIMIT": 3,
+        "UNSAT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "238410c8bdc27637a092e53a9172561b075e9ad41a4739f4ca6d41bda48cddf0",
+          "size": 9,
+          "input_count": 8,
+          "output_count": 2,
+          "shared_producers": 0,
+          "lower_bound": 6,
+          "search_cpu_seconds": 1.0023938920000006,
+          "states_explored": 1580416
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "072215bd371f944637142113ca48544568eb46cb7f1eb98c4fa27d2d60e81309",
+          "size": 10,
+          "input_count": 9,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0022708330000043,
+          "states_explored": 1588864
+        },
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "f5da8f66943581022a96171ed91aa9ceae70ae55f3e2f7da74f9c7156065ea85",
+          "size": 11,
+          "input_count": 10,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 1.0022658300000025,
+          "states_explored": 1576128
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "42380d0fa24e2f85c85d49cfa5fdf20dc92f040c0378261e73b1b73c4d04ee0c",
+          "size": 12,
+          "input_count": 3,
+          "output_count": 11,
+          "shared_producers": 11,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.005998931000000596,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0057",
+      "puzzle_id": "scored_0057",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 207,
+      "final": 207,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.074930111999997,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "8785e3bb9a5592f7c004f4aaa67fcbb20057b1acaed00954f722f06adcb12108",
+          "size": 9,
+          "input_count": 3,
+          "output_count": 7,
+          "shared_producers": 8,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.006100060000001406,
+          "states_explored": 18
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "7675cc9f27defb254d29c508a289afa6d99ecb4dc0b84b3d2226a42a3e8759f2",
+          "size": 10,
+          "input_count": 3,
+          "output_count": 9,
+          "shared_producers": 10,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.005917823999997296,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "99198c3d3ee5dfcb8f845907e26018508eee3ff779af01d14c76e5f762f658f3",
+          "size": 11,
+          "input_count": 3,
+          "output_count": 9,
+          "shared_producers": 10,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.0061301549999974725,
+          "states_explored": 18
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "cd323f2b908e092df0bd7ee8d091f450260301d43ee469f8060464646afe3d51",
+          "size": 12,
+          "input_count": 3,
+          "output_count": 10,
+          "shared_producers": 11,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.008795386999999266,
+          "states_explored": 26
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0952",
+      "puzzle_id": "scored_0952",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 203,
+      "final": 203,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 1.0630272279999957,
+      "regional_states": {
+        "TIME_LIMIT": 1,
+        "UNSAT": 3
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "fdd7830f447921f206d1fd80c9dcf9c4ac59d820316669c07471f8844c527cf1",
+          "size": 9,
+          "input_count": 8,
+          "output_count": 3,
+          "shared_producers": 2,
+          "lower_bound": 7,
+          "search_cpu_seconds": 1.004027704000002,
+          "states_explored": 1496256
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "1643bee503826a6548464a73800101d9148debc46aa02af944125949359bc0d2",
+          "size": 10,
+          "input_count": 3,
+          "output_count": 9,
+          "shared_producers": 9,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.006712388000000402,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "fecf531d044253c1896658bbb754a8b03ac2a882d9db64d943c62ad4a1890bf3",
+          "size": 11,
+          "input_count": 2,
+          "output_count": 10,
+          "shared_producers": 10,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.005766600000001176,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "a97fb323ab160257bfc1ac840c24b64a6999cc2e9c4a851084cd57cbae5ea45c",
+          "size": 12,
+          "input_count": 1,
+          "output_count": 11,
+          "shared_producers": 11,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.005767370999997468,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "scored_0784",
+      "puzzle_id": "scored_0784",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 214,
+      "final": 214,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 0.07246266400000323,
+      "regional_states": {
+        "UNSAT": 4
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "UNSAT",
+          "region_id": "9f273150dc048b180ba910067bf5fa82332afcc4daf1158f8ef6a38ca6e789c2",
+          "size": 9,
+          "input_count": 3,
+          "output_count": 8,
+          "shared_producers": 8,
+          "lower_bound": 9,
+          "search_cpu_seconds": 0.005864942000002316,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "7881c8ad13afcd50a2d679b003e892faccff5063781b7ce6bd878b4015884d4a",
+          "size": 10,
+          "input_count": 1,
+          "output_count": 9,
+          "shared_producers": 10,
+          "lower_bound": 10,
+          "search_cpu_seconds": 0.006097478000000933,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "2af8a0e009d6c2be0a43ac80967e566962227dc7a223eb30d649708388deb2d6",
+          "size": 11,
+          "input_count": 1,
+          "output_count": 10,
+          "shared_producers": 11,
+          "lower_bound": 11,
+          "search_cpu_seconds": 0.005973033000000072,
+          "states_explored": 1
+        },
+        {
+          "status": "UNSAT",
+          "region_id": "7e0490b552b80b708fd2a3015c334bb32e947c468cfa3cd8fda412457cd7d77e",
+          "size": 12,
+          "input_count": 1,
+          "output_count": 11,
+          "shared_producers": 12,
+          "lower_bound": 12,
+          "search_cpu_seconds": 0.005812925000000746,
+          "states_explored": 1
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 1,
+      "run": "scored_large_r1"
+    },
+    {
+      "id": "practice_0066",
+      "puzzle_id": "practice_0066",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 98,
+      "final": 98,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 5.003829217,
+      "regional_states": {
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "b7c681d58e83f78ada458c01545330ebd5c1d0da8e919bf53011e15ec8c928d7",
+          "size": 8,
+          "input_count": 9,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 5.0029944760000005,
+          "states_explored": 7794880
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0092",
+      "puzzle_id": "practice_0092",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 149,
+      "final": 149,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 5.003048976,
+      "regional_states": {
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "15af554af8ba5b337e9f61d8d2f03bb982e92bd4e0cbfe619aa22ef221ef2935",
+          "size": 7,
+          "input_count": 6,
+          "output_count": 2,
+          "shared_producers": 1,
+          "lower_bound": 6,
+          "search_cpu_seconds": 5.002233350999999,
+          "states_explored": 7627008
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0087",
+      "puzzle_id": "practice_0087",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 220,
+      "final": 220,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.0002017070000004395,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0143",
+      "puzzle_id": "practice_0143",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 136,
+      "final": 136,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.00012975300000128698,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0069",
+      "puzzle_id": "practice_0069",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 189,
+      "final": 189,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.0001619230000002858,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0138",
+      "puzzle_id": "practice_0138",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 303,
+      "final": 303,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 5.003596814000002,
+      "regional_states": {
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "3c0c930cc36b890d633615759d28aab7eb84e0e475a4a013e79418de383c9a81",
+          "size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 5.002159144,
+          "states_explored": 8436544
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0094",
+      "puzzle_id": "practice_0094",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 126,
+      "final": 126,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.00016521899999943912,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0079",
+      "puzzle_id": "practice_0079",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 119,
+      "final": 119,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.00014406899999919176,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0162",
+      "puzzle_id": "practice_0162",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 240,
+      "final": 240,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.0002643100000003784,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0128",
+      "puzzle_id": "practice_0128",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 2,
+      "final": 2,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 1.667099999913546e-05,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0056",
+      "puzzle_id": "practice_0056",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 4,
+      "final": 4,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 1.6762000001335764e-05,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "practice_0174",
+      "puzzle_id": "practice_0174",
+      "split": "practice",
+      "method": "G9",
+      "baseline": 2,
+      "final": 2,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 1.3394999999860602e-05,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/practice"
+    },
+    {
+      "id": "scored_0279",
+      "puzzle_id": "scored_0279",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 253,
+      "final": 253,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.00023840100000072084,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0682",
+      "puzzle_id": "scored_0682",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 252,
+      "final": 252,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.0002224059999988981,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0636",
+      "puzzle_id": "scored_0636",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 243,
+      "final": 243,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.00021758699999807618,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0002",
+      "puzzle_id": "scored_0002",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 237,
+      "final": 237,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.00022680700000066167,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0946",
+      "puzzle_id": "scored_0946",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 204,
+      "final": 204,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 5.003622634000003,
+      "regional_states": {
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "ac7215d540b324fe7d516d499da9a1c1012b93d332ade3649a047968b5574b38",
+          "size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "shared_producers": 1,
+          "lower_bound": 5,
+          "search_cpu_seconds": 5.002583716,
+          "states_explored": 8424576
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0786",
+      "puzzle_id": "scored_0786",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 236,
+      "final": 236,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.0002843219999988378,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0493",
+      "puzzle_id": "scored_0493",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 216,
+      "final": 216,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.00024945700000245097,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0638",
+      "puzzle_id": "scored_0638",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 262,
+      "final": 262,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.0002927080000034721,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0334",
+      "puzzle_id": "scored_0334",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 213,
+      "final": 213,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 5.003420779999999,
+      "regional_states": {
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "43eb3e66f1848eb0eb816e18482a6e28b30c356a9c1cd96decb60a362c28431a",
+          "size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 5.002325437,
+          "states_explored": 8632128
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0057",
+      "puzzle_id": "scored_0057",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 207,
+      "final": 207,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.0002886399999972866,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0952",
+      "puzzle_id": "scored_0952",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 203,
+      "final": 203,
+      "saved": 0,
+      "program": null,
+      "status": "NOT_SELECTED",
+      "cpu_seconds": 0.00026370599999836486,
+      "regional_states": {},
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    },
+    {
+      "id": "scored_0784",
+      "puzzle_id": "scored_0784",
+      "split": "scored",
+      "method": "G9",
+      "baseline": 214,
+      "final": 214,
+      "saved": 0,
+      "program": null,
+      "status": "COMPLETED",
+      "cpu_seconds": 5.003913963999999,
+      "regional_states": {
+        "TIME_LIMIT": 1
+      },
+      "regional_gains": {},
+      "regional_global_saved": 0,
+      "attempts": [
+        {
+          "status": "TIME_LIMIT",
+          "region_id": "0eb6abf85ca6314cc1c6518bdc8555628892dd4d63baf9e703c1276c96990a99",
+          "size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "shared_producers": 0,
+          "lower_bound": 5,
+          "search_cpu_seconds": 5.002365554000001,
+          "states_explored": 8837888
+        }
+      ],
+      "validation_status": "valid",
+      "time_to_first_improvement_upper_cpu_seconds": null,
+      "budget_nominal_cpu_s": 5.0,
+      "run": "r2_continuation/scored"
+    }
+  ],
+  "portfolios": {
+    "practice": {
+      "ids": 200,
+      "steps": 31323,
+      "savings": 2,
+      "updated": 2,
+      "sha256": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5"
+    },
+    "scored": {
+      "ids": 97,
+      "steps": 12372,
+      "savings": 0,
+      "updated": 0,
+      "sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8"
+    }
+  },
+  "manifest_sha256": "f640b620909c8db46cc01906099f1f6a9c574649e9121de0bcfeb27bcc732622",
+  "source_sha256": {
+    "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/practice.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+    "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "reports/public_frontier_128182/submission.csv": "7267bb038a8866cd311d58bb963a5522ab0c45f0c96cc14c00cf196a959eecfc",
+    "reports/public_frontier_128182/sources.csv": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+    "experiments/research_coordination/runs/cycle_g8_exact01/summary.json": "c2bf455d208c8d2b4cef76373f53cec32883337e6ceb75e4f10d2280f026d57f",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/public.jsonl": "5ef4a187d4367d5c66a6803fe14a68d406176e248f027e863945ee08262a2f2f",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/witnesses.jsonl": "dbfcb121a449f3f8a9766ebd29e6b05b430f1ab80c7c0329543e35837f155e91",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/manifest.json": "2537ccf54083a5cde45d7f69723bf4b60c46b320b72849c65573ddf74062aaa7",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_r1/results.jsonl": "ba36eb9252152a72280c5e0030b348f6cf4e3c8124b45353bd9f168cd9f8f2c9",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_r1/manifest.json": "e4ba4457282cfbd6996614beff74105527a304e168c6e4bf4abfa236a04a1dec",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_large_r1/results.jsonl": "c5f0d69e791fbf002e02dfa9a006a212d1291646057f541a58995d496ba0e52d",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_large_r1/manifest.json": "328765d2caa1ac76bc8868cca16749680795edaaab0f859e629731c30e5b285e",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_r1/results.jsonl": "5c073081d84d5725179e806d125564865d07e1ae1e473a1efaf9a972091db8c5",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_r1/manifest.json": "73393b903b14dfe505b5251d41c4e52bb1d9264df7c8cd4054b7f9729c3f7deb",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_large_r1/results.jsonl": "38ab9c8b29aabd4d46372448e2f4df778be00b3c7ced112c583d1fd60e9c3875",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_large_r1/manifest.json": "ca6a955b22cd26b239c870d331e1b8b18f1f0701600a4489dbc3bc62984072c2",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/r2_continuation/practice/results.jsonl": "069cb306b81e2830585eccf0c70fce320fd85ecf44019e7802e17ffd95c2bc2a",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/r2_continuation/practice/manifest.json": "f7dfabfc992a7fc1c26b18faa9d0e9242d05ff41bae203f4e142d808c56ffc52",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/r2_continuation/scored/results.jsonl": "c922a0e2fe05c2b43356b5c0bb1d433a8f319eb8f7d031db5a9f95ea0d85965e",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/r2_continuation/scored/manifest.json": "f1834ef51984574efa4ce83e392fb364859ada0c9ea9eac9322b34a263e12c00"
+  },
+  "validation_cpu_seconds": 0.662265755,
+  "baseline": {
+    "practice": {
+      "ids": 200,
+      "steps": 31325
+    },
+    "scored": {
+      "ids": 97,
+      "steps": 12372
+    }
+  },
+  "blindness_scope": "public and evaluator-only files separated by protocol; no OS isolation asserted"
+}

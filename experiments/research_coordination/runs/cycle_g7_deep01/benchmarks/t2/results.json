@@ -1,0 +1,50 @@
+[
+  {
+    "puzzle_id": "scored_0989",
+    "engine": "exact",
+    "target": 60,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0630",
+    "engine": "shared",
+    "target": 60,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0014",
+    "engine": "lns",
+    "target": 60,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0630",
+    "engine": "lns",
+    "target": 60,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0696",
+    "engine": "shared",
+    "target": 60,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0630",
+    "engine": "exact",
+    "target": 60,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0221",
+    "engine": "lns",
+    "target": 60,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0769",
+    "engine": "lns",
+    "target": 60,
+    "exit_code": 0
+  }
+]

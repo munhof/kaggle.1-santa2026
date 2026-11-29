@@ -1,0 +1,65 @@
+{
+  "practice": {
+    "puzzles": 20,
+    "regions": 134,
+    "by_size": {
+      "2": 39,
+      "4": 35,
+      "8": 31,
+      "12": 28,
+      "10": 1
+    },
+    "by_strategy": {
+      "connections": 56,
+      "multiplicative": 27,
+      "private": 44,
+      "scaffold": 7
+    },
+    "sums": {
+      "block_size": 812,
+      "output_count": 812,
+      "removed_producers": 4417,
+      "survivor_producers": 16230,
+      "frontier_values": 993,
+      "shared_removed_producers": 647,
+      "multiplicative_removed_producers": 1620
+    },
+    "without_regions": [],
+    "cpu_seconds": 0.16719104299999998,
+    "bank_sha256": "39f40d993485322926e3bb32dd0f3d1131162baeef3e31f7c6de233452487ffc"
+  },
+  "scored": {
+    "puzzles": 97,
+    "regions": 740,
+    "by_size": {
+      "2": 191,
+      "4": 189,
+      "8": 182,
+      "12": 171,
+      "6": 1,
+      "11": 2,
+      "9": 2,
+      "7": 2
+    },
+    "by_strategy": {
+      "private": 195,
+      "connections": 319,
+      "multiplicative": 172,
+      "scaffold": 54
+    },
+    "sums": {
+      "block_size": 4706,
+      "output_count": 4704,
+      "removed_producers": 19262,
+      "survivor_producers": 79152,
+      "frontier_values": 5815,
+      "shared_removed_producers": 3181,
+      "multiplicative_removed_producers": 6399
+    },
+    "without_regions": [
+      "scored_0887"
+    ],
+    "cpu_seconds": 0.7809903819999999,
+    "bank_sha256": "35bd6059ab7b3e6533e7605af2b354a6e18b004071a327b2016c8fa2ac889de8"
+  }
+}

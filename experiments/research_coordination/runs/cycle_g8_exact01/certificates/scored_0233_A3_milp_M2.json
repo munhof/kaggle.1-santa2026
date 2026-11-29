@@ -1,0 +1,46 @@
+{
+  "schema_version": "g8_certificate_v1",
+  "recorded_at_utc": "2026-11-27T14:26:02.407911+00:00",
+  "puzzle_id": "scored_0233",
+  "starting_values": [
+    5,
+    13
+  ],
+  "targets": [
+    93015,
+    93032,
+    196954,
+    197024,
+    197105,
+    417009,
+    417174,
+    417356,
+    6259740,
+    7511688,
+    14884000,
+    31524797
+  ],
+  "value_limit": 78424898,
+  "target_length": 31,
+  "incumbent_length": 32,
+  "method": "A3_milp_M2",
+  "model_type": "finite_producer_bank_milp",
+  "is_globally_complete": false,
+  "optimality_scope": "restricted_model_only",
+  "restrictions": {
+    "type": "finite_producer_bank",
+    "bank": "G6-A C3 frozen pool",
+    "pool_rules_before": 1837,
+    "pool_rules_after": 1826,
+    "pool_sha256": "5ea3ae85b6d98f7a80e4e394fe5c03a6b00c13885c7c5759a1a2e16d0fb3a4b7",
+    "formulation": "M2"
+  },
+  "solver_status": "INFEASIBLE",
+  "solver_message": "",
+  "variables": 3781,
+  "constraints": 8020,
+  "states_explored": 0,
+  "cpu_seconds": 20.248436009999978,
+  "wall_seconds": 20.431728883995675,
+  "independent_verification_note": "NOT independently cross-checked by a second exact method (e.g., A1 direct MILP vs A2 C++ B&B). Caveat: a raw solver UNSAT/INFEASIBLE log alone is not a formal machine-checked proof."
+}

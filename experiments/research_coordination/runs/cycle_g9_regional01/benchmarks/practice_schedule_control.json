@@ -1,0 +1,16 @@
+{
+  "puzzle_id": "practice_0143",
+  "physical_before": 136,
+  "physical_after": 136,
+  "graph_nodes": 136,
+  "stats": {
+    "winner": "original",
+    "candidates": {
+      "original": 136,
+      "S0": 136,
+      "S1": 136,
+      "S3": 136
+    },
+    "errors": {}
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "ids": 20,
+  "regions": 70,
+  "size_counts": {
+    "2": 20,
+    "4": 19,
+    "8": 16,
+    "12": 14,
+    "10": 1
+  },
+  "groups": {
+    "A_seed_only": {
+      "attempts": 140,
+      "emitted": 153,
+      "local_valid": 126,
+      "cpu_seconds": 9.959512063999988,
+      "candidates": 15,
+      "with_frontier": 0,
+      "shorter": 0,
+      "new_producers": 204,
+      "locally_longer": 12,
+      "reject_regional_budget": 15,
+      "duplicates_across_attempts": 3,
+      "reject_cycle": 8,
+      "reject_duplicate": 4
+    },
+    "A_anchored": {
+      "attempts": 140,
+      "emitted": 132,
+      "local_valid": 115,
+      "cpu_seconds": 10.232235819999982,
+      "candidates": 32,
+      "with_frontier": 27,
+      "shorter": 0,
+      "new_producers": 619,
+      "locally_longer": 25,
+      "reject_regional_budget": 11,
+      "duplicates_across_attempts": 4,
+      "reject_cycle": 5,
+      "reject_duplicate": 1
+    },
+    "B_seed_only": {
+      "attempts": 140,
+      "emitted": 240,
+      "local_valid": 182,
+      "cpu_seconds": 1.9524138680000138,
+      "candidates": 28,
+      "with_frontier": 0,
+      "shorter": 0,
+      "new_producers": 704,
+      "locally_longer": 23,
+      "reject_regional_budget": 42,
+      "reject_cycle": 6,
+      "reject_duplicate": 10,
+      "duplicates_across_attempts": 2
+    },
+    "B_anchored": {
+      "attempts": 140,
+      "emitted": 537,
+      "local_valid": 429,
+      "cpu_seconds": 2.2361491570000114,
+      "candidates": 57,
+      "with_frontier": 49,
+      "shorter": 0,
+      "new_producers": 1842,
+      "locally_longer": 49,
+      "reject_regional_budget": 91,
+      "reject_cycle": 5,
+      "reject_duplicate": 12,
+      "duplicates_across_attempts": 2
+    }
+  },
+  "by_id": {
+    "practice_0005": {
+      "cpu_seconds": 1.4851778140000005,
+      "candidates": 4,
+      "shorter": 0
+    },
+    "practice_0116": {
+      "cpu_seconds": 1.1804028389999979,
+      "candidates": 15,
+      "shorter": 0
+    },
+    "practice_0076": {
+      "cpu_seconds": 1.8513390149999998,
+      "candidates": 2,
+      "shorter": 0
+    },
+    "practice_0057": {
+      "cpu_seconds": 1.6981360679999975,
+      "candidates": 2,
+      "shorter": 0
+    },
+    "practice_0118": {
+      "cpu_seconds": 0.8236082460000009,
+      "candidates": 18,
+      "shorter": 0
+    },
+    "practice_0044": {
+      "cpu_seconds": 1.61622382,
+      "candidates": 2,
+      "shorter": 0
+    },
+    "practice_0035": {
+      "cpu_seconds": 1.8446091859999942,
+      "candidates": 1,
+      "shorter": 0
+    },
+    "practice_0078": {
+      "cpu_seconds": 1.8029078850000033,
+      "candidates": 2,
+      "shorter": 0
+    },
+    "practice_0099": {
+      "cpu_seconds": 1.254619812999998,
+      "candidates": 8,
+      "shorter": 0
+    },
+    "practice_0109": {
+      "cpu_seconds": 1.3909033359999992,
+      "candidates": 8,
+      "shorter": 0
+    },
+    "practice_0030": {
+      "cpu_seconds": 1.4457304539999996,
+      "candidates": 4,
+      "shorter": 0
+    },
+    "practice_0066": {
+      "cpu_seconds": 1.2593670120000056,
+      "candidates": 8,
+      "shorter": 0
+    },
+    "practice_0042": {
+      "cpu_seconds": 1.622353662000009,
+      "candidates": 6,
+      "shorter": 0
+    },
+    "practice_0016": {
+      "cpu_seconds": 1.7981012340000113,
+      "candidates": 4,
+      "shorter": 0
+    },
+    "practice_0143": {
+      "cpu_seconds": 1.417032370999987,
+      "candidates": 6,
+      "shorter": 0
+    },
+    "practice_0158": {
+      "cpu_seconds": 1.6694726129999893,
+      "candidates": 3,
+      "shorter": 0
+    },
+    "practice_0039": {
+      "cpu_seconds": 0.06267558800000828,
+      "candidates": 13,
+      "shorter": 0
+    },
+    "practice_0125": {
+      "cpu_seconds": 0.03334860599999345,
+      "candidates": 8,
+      "shorter": 0
+    },
+    "practice_0051": {
+      "cpu_seconds": 0.060129082999992534,
+      "candidates": 5,
+      "shorter": 0
+    },
+    "practice_0072": {
+      "cpu_seconds": 0.06417226400000686,
+      "candidates": 13,
+      "shorter": 0
+    }
+  },
+  "cpu_seconds": 24.450540656,
+  "rss_self_kib": 33328,
+  "rss_children_kib": 33328,
+  "outputs_sha256": {
+    "practice_bank.jsonl": "b56ea03bf54a2abd8f43628b14875aa583d5bc3087f131f1a6258289a9c0cd78",
+    "practice_events.jsonl": "396caf1be58f7d96bf22f73f1ba4843096af62afe2dd730a5b6bade3442c39fc"
+  }
+}

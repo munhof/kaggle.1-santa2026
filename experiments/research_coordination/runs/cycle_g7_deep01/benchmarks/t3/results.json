@@ -1,0 +1,14 @@
+[
+  {
+    "puzzle_id": "scored_0989",
+    "engine": "exact",
+    "target": 300,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0696",
+    "engine": "shared",
+    "target": 300,
+    "exit_code": 0
+  }
+]

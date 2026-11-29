@@ -1,0 +1,70 @@
+{
+  "run_id": "cycle_g12_gap01",
+  "run_dir": "experiments/research_coordination/runs/cycle_g12_gap01",
+  "title": "G12 \u2014 Frontier-Gap Guided Search",
+  "prior_cycles": [
+    "experiments/research_coordination/runs/cycle_g9_regional01",
+    "experiments/research_coordination/runs/cycle_g10_scaffold01",
+    "experiments/research_coordination/runs/cycle_g11_macro01"
+  ],
+  "resources": {
+    "cores": 16,
+    "available_mib": 6300,
+    "workers_max_parallel_cpu": 1,
+    "global_cpu_cap_s": 600.0,
+    "validation_reserve_s": 60.0,
+    "tiers_s": {
+      "T1": 2.0,
+      "T2": 10.0,
+      "T3": 60.0,
+      "T4": 300.0
+    }
+  },
+  "baselines": {
+    "practice_total": 31323,
+    "practice_count": 200,
+    "scored_total": 12372,
+    "scored_eligible_count": 97,
+    "scored_historical": 128182,
+    "excluded_source": "tkm2261",
+    "excluded_count": 36,
+    "sha256": {
+      "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+      "puzzles.csv": "b0c70d849eca078a0e1cf9a4f7b47fd40b7435663f6f84de6725f84724500428",
+      "experiments/research_coordination/runs/cycle_g11_macro01/portfolios/practice.csv": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+      "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+      "experiments/research_coordination/runs/cycle_g11_macro01/portfolios/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "experiments/research_coordination/runs/cycle_g11_macro01/classification/scored_predictions.csv": "89ea6c87ed278291b31d21f90bc3b2397f3bbcf446098e6c723e9ef1fa48bea7",
+      "reports/public_frontier_128182/sources.csv": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a"
+    }
+  },
+  "status": "COMPLETED",
+  "artifact_sha256": {
+    "protocol.md": "5ea0af7c34426a813c68220df82b0d467e395263269486645f3bf92edaeea037",
+    "recovery_manifest.json": "f8bff3b84741de65b5f56759a958bda847d48e51f5d2454a233c3fbb4238396c",
+    "summary.json": "5f36a2e19c8865b9f98ca1e69ab1e08e5e6141454c37b0f0419bfa6b1384fb11",
+    "report.md": "2e76e341974e0fc90d6eea0d66a412d20b78c7282dd15d562365f676e59c94cc",
+    "gap_analysis/analyze_frontier_gap.py": "c7a2091fcc293ab3bf45dff7dc0ca363369d05dedc5b59bef81ef8b6502b314f",
+    "gap_analysis/gap_summary.json": "87f339c49f49a6d7b636a28a88f6df4ffdea3abc0c1f7916ad16bbe0cfc31177",
+    "gap_analysis/gap_report.md": "3b23f73401e3c0c99a1adb9599097bb01dab72cb475a4c6086820168458abd40",
+    "small_gap_benchmark/build_small_gap_benchmark.py": "571ad4e6ffe6abbd2debaffa89a4481f6ed5a16bcd47f898d6ade76c6880df83",
+    "small_gap_benchmark/small_gap_manifest.json": "afa49a96b41a8dfb312c94cf684a5c62ecb00b8b063fb4c0893d99d475768539",
+    "small_gap_benchmark/small_gap_inputs.json": "eaa6a22f61e52a3287e473a4b18598051cd192d99c76d14eeb2c90f196663082",
+    "small_gap_benchmark/small_gap_witnesses_private.json": "61396816821b12d88c2c6f4078257ebc3912d3dd56a754b0b235bb3c9ef46403",
+    "small_gap_benchmark/small_gap_report.md": "0a528f987360a674812fcdfd2265bff05673585108f00f6e8481175d824e6455",
+    "guided_search/guided_mitm.cpp": "c8b98df0cf7b9bd318cf9c1749529e6968bc7a75e0aa7c1461a8044d8d8b487f",
+    "guided_search/guided_mitm": "2ab4e1a185f1b89113eaa29785ff95b5c847550983a6a865744b61ecc0609663",
+    "guided_search/guided_synthesizer.py": "0f0c16c86fc234a174ac27c7186129b78feb6e0fd4839421b22624c1879b2af0",
+    "guided_search/test_guided_search.py": "c22564a9506e47cd51d2cae173261a5f5b9943a6c4a75fdcc0e8c899c64fce75",
+    "recombination/targeted_recombiner.py": "0c650ead69b4a657c30064b44f321c3aada9bf1064320f2682a2c65c566a88aa",
+    "recombination/test_targeted_recombiner.py": "a97798c61371bf7db38568ec55581dce7ec9befacd9e9323eb61c3b7e05fba87",
+    "validator/validate_g12.py": "b682368f5a095b9d69529a363abf48db899a59c9e960ae1c8315071d8d303eaa",
+    "validator/test_validate_g12.py": "06fb8fa7d37dd1a7251fccea3f445044b7866d7ab361589601b56ee6bbfec99e",
+    "benchmarks/e2_small_gap_summary.json": "d33b744410701016fb41305ece19831e386258da187790daf4060aa171796e64",
+    "benchmarks/e3_scored_summary.json": "870ebfa415c9942ba43a329aebeaf986fdd675b47f9465abce53deb94adc130c",
+    "benchmarks/e4_ablation_summary.json": "b85e669e282609c2108273e05d5d8c77a7a36e8fdf4828c7db0249c8d8d41ecb",
+    "portfolios/practice.csv": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+    "portfolios/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "portfolios/verification.json": "7c3cf7afed5b441f3b868efafd53b0eea6a40675fcc88aed66eb108aed5a247d"
+  }
+}

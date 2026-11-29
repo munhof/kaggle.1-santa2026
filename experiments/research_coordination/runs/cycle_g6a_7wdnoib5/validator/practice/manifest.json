@@ -1,0 +1,63 @@
+{
+  "python": "3.14.10",
+  "datasets": [
+    "practice"
+  ],
+  "inputs_sha256": {
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/manifest.json": "f6c3076efcd6e03c4134a18654958e9f46b71b08086065c976f32bb36a8cf1d1",
+    "reports/dag_lns_multistart_0070ccfc/candidate_bank.jsonl": "59919eb0a407c620c31c33677e5fddb40550858885aa61e93f31c3f322810d99",
+    "reports/dag_lns_multistart_421e4b59/candidate_bank.jsonl": "ee1f4113b11db3f1d6278cc0af1dc79b23dd85fa6f7e94a27b6f612ffe148daf",
+    "reports/dag_lns_multistart_59f25331/candidate_bank.jsonl": "123ad67dbd3fc42c16cc48b245e5130af5b36e52a62e4d6a5e4c61bda58c3b17",
+    "reports/dag_lns_multistart_d26ffd17/candidate_bank.jsonl": "d34bccbbdccd2f2eaf225b9ac157ababffbac1fc2447293cd018a247c0af8fa4",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/out_practice/practice_d4_bank.jsonl": "63c74159f39201d590fd60257f4a53dd976a162c1f36081fa06d96d8ce924402",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/out_practice/practice_arith_bank.jsonl": "02570af08a1fecd9f6e55c759d7d9a447728999a6316cc0ad81c4495173bd358",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/g5a_scaffolds/out_practice/practice_g5a_bank.jsonl": "bb1cf3491fceeb8e0ee75ca070db4e5f6c2407011a2365f2585d148dbb7c87c6",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/g5b_hubs/out_practice/practice_g5b_bank.jsonl": "5390a73df1fa01d81feea32daf7b17c9a8fee0d500eb2b893abc3e4593037d83",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/synthesis/practice_bank.jsonl": "b56ea03bf54a2abd8f43628b14875aa583d5bc3087f131f1a6258289a9c0cd78",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/run_g6_milp.py": "8d28815c9d1b2cf143705588ef2e3436ca011b65019272e466dfa66adf89f675",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/test_g6_milp.py": "8ed8dfa1b8884bdc6b4306366211851db64603559687ca7372c96732cde992db",
+    "experiments/research_coordination/runs/cycle_43zo97pl/recombination/milp_backend.py": "56283a362d2e4a7dff54fb4da637a700cc66ecc055f6b28e0723c89e7552d7e7",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/eval_milp/run_eval_s4_g5.py": "d5ed7470b3f054f63a90b3059889653153fd9fb42c48232d16eeb84de4ee0cc6",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/s4_compiler/s4_beam_compiler.py": "3253de37230a51b7d3e9685a25b28c2c3e37ffdb0012ad7b0b75061433d0aea9",
+    "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/validator/final/combined_practice.csv": "15b80f71c51aba09c266f6379ab691209f8c5107059a93c03b340bb4352ce052",
+    "experiments/research_coordination/runs/cycle_43zo97pl/practice_ids.json": "50970dad0311d8bbf57d18958e3d37b07115e4558b8a643413b60ceae566007b",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/macro/practice_regions.jsonl": "39f40d993485322926e3bb32dd0f3d1131162baeef3e31f7c6de233452487ffc",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C0.csv": "dcf6cbaf6203f046ea8bec92bda3d2a741b99657ec6627cbdc5a5d63fa29b376",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C0_dags.jsonl": "6f45e47dc0ecb40491bbdca0600a0dbda46adcf24d83e84b21d7a8364aca8a6e",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C0_results.jsonl": "7f7a98e7363549fe17bed6f751a6ea3315709acb3ffec654a6683c10ed5e4740",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C1.csv": "dcf6cbaf6203f046ea8bec92bda3d2a741b99657ec6627cbdc5a5d63fa29b376",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C1_dags.jsonl": "8fc60dc617287073ed546dda35d78c8164a8a1ebcf9244a44690c62f76020a8d",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C1_results.jsonl": "95140ec815dcf696e1a4261cd12076fb0c01724519f6e7dea1841336eb13eca5",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C2.csv": "62cf4135c59f5e49cc0d2a1cd166b4cb3b3f02654eccfa7a76ae707cb6e50463",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C2_dags.jsonl": "343e5878222ee12e6e1d9eb26de9e8413d17c044dd64086fa990c9ca5d15f4e6",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C2_results.jsonl": "cecaa5abd44999ae8ce690347e12d7a5676e1854a934b4f917a45e6d4e791a2a",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C3.csv": "62cf4135c59f5e49cc0d2a1cd166b4cb3b3f02654eccfa7a76ae707cb6e50463",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C3_dags.jsonl": "c5ed54767bc73eb792558d69a7344d3ea35022e0f496fd8bf5334afb9021f11c",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/C3_results.jsonl": "e25dfac3bbacfad44378b2c494fbe67f2f2af5f09e9fb6901951751eb76953ba",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/Z.csv": "dcf6cbaf6203f046ea8bec92bda3d2a741b99657ec6627cbdc5a5d63fa29b376",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/Z_dags.jsonl": "fe2d4a76c5a67bd2cf96895e08394b1b8df1f4ebe42a91b021c9a630571b9662",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/Z_results.jsonl": "e1155a88333390bd108f064a1c645e49a4c0da0678cce0b51b0365d458d8f5ea",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/practice/manifest.json": "e710a259fac38e293fbfd5cb4768a97ec719b454b95755d2e0352031f8a1f3b1"
+  },
+  "code_sha256": {
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/validator/validate_g6.py": "a03463463675d527ec694b82fa5285c5ab470e7244c3ce0b4e067309a71ef18a",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/validator/test_validation.py": "b76482aeeb61841b67950fa23c1f409f6a51cf7dcff52980ef9444435b42888a",
+    "experiments/research_coordination/runs/cycle_43zo97pl/validator/validate_cycle.py": "2a4fda56cea1c0c328ff6438faebee70f234cc4239aee17f7804bbfb7c16cf2e",
+    "scripts/validate_submission.py": "9ecf6439925183e5f0a534cf9398d38599b4d3b206e59c87795eff55df219339",
+    "elf_calculator/constructors/elf_baselines.py": "c52bf54f71551574d64be3bbb198217fc87608c3aaa6e1df0cb3d833a1565af4",
+    "elf_calculator/optimizers/elf_partial.py": "cf336e5fb79336356ca8071b7b72d5f51778833c08d4e628c6bf1ef0b875d3c5"
+  },
+  "outputs_sha256": {
+    "audit.jsonl": "de514d75c8a16d0313b833f6b926e04da54a1865cadc13e82936ccabeeddfca0",
+    "practice_C0.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "practice_C1.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "practice_C2.csv": "f4600f3c0f9d4326b8547fd52fea9cadf6109df551ce76e4969a9881989f53d6",
+    "practice_C3.csv": "f4600f3c0f9d4326b8547fd52fea9cadf6109df551ce76e4969a9881989f53d6",
+    "practice_Z.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "practice_best.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "report.md": "5e8af0bc18727ad1f215fabea5ceaec86fa2c0daf8e5faf8e183811cbbcd5e1a",
+    "savings_by_puzzle.csv": "1bff1cfed0ec4bf00e9185c1914af4de962bec3774c4bf2dba225144afca832f",
+    "summary.json": "ced066c0a3ddbf115839f2f8c291a7d51100d4e5dd21f25219380082f4e62cc8"
+  }
+}

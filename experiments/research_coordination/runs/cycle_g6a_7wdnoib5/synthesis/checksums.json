@@ -1,0 +1,17 @@
+{
+  "anchored.py": "dbaea7a28d23387c03b059421f78593d63ae37573bfbf896b4ae242d48363e96",
+  "compare_banks.py": "8df887c328c2753f58c79b1af6a1251940ac2a68a23d7257de2ce00a81dc1238",
+  "practice_bank.jsonl": "b56ea03bf54a2abd8f43628b14875aa583d5bc3087f131f1a6258289a9c0cd78",
+  "practice_comparison.json": "b15ed93db04a0bf0e2ca15c7da7c3a024da9e951ef289173719beadb9406a097",
+  "practice_events.jsonl": "396caf1be58f7d96bf22f73f1ba4843096af62afe2dd730a5b6bade3442c39fc",
+  "practice_manifest.json": "995a122e7d74054bf7718f4ac1341f8c047cffdc85cf2d8e5d963f930deb53e9",
+  "practice_summary.json": "33090ebc4e6b7e1554f04f82a137f22780dd1cce0d276f1d19346b637d9543d7",
+  "report.md": "32eafcf5d474d2e56a49b43920efcc237b96ebec8c247068abf978e38df3a529",
+  "run_anchored.py": "09fe3637dfb3c02b1a7c30979ccaa12efe4d951a36af99f50c9b5500d9f563a4",
+  "scored_bank.jsonl": "52fd527d1ce38f68b0230ff9f0c0878a726531201d542112a676a2a1b30ea975",
+  "scored_comparison.json": "7b8df0b1071407dcc3c4218994268c13d54c333b972723a9e888b41ec4ed8572",
+  "scored_events.jsonl": "c24a1ad33435839b70dc6402d1f5fd6933486a479bc8da619736b05065b4fba1",
+  "scored_manifest.json": "20bef4310407b202836602a4760f9241bb19e28d2c19ab42bbfe88c74b8115aa",
+  "scored_summary.json": "caedc89d317f18513ab2ba7b7296533502d7044e8a1af5fb0975ca99e0c1d3c8",
+  "test_anchored.py": "72d0ce602cd9e4a095f75ab1a9f6868045555cb9da6fe5a58911250b4a016aaa"
+}

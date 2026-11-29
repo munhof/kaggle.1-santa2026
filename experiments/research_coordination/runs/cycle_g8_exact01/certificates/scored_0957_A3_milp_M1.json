@@ -1,0 +1,42 @@
+{
+  "schema_version": "g8_certificate_v1",
+  "recorded_at_utc": "2026-11-27T14:23:35.030482+00:00",
+  "puzzle_id": "scored_0957",
+  "starting_values": [
+    5,
+    7,
+    14
+  ],
+  "targets": [
+    88801,
+    117994,
+    118049,
+    525090,
+    655107,
+    947683,
+    6027392
+  ],
+  "value_limit": 12944559,
+  "target_length": 25,
+  "incumbent_length": 26,
+  "method": "A3_milp_M1",
+  "model_type": "finite_producer_bank_milp",
+  "is_globally_complete": false,
+  "optimality_scope": "restricted_model_only",
+  "restrictions": {
+    "type": "finite_producer_bank",
+    "bank": "G6-A C3 frozen pool",
+    "pool_rules_before": 1775,
+    "pool_rules_after": 1775,
+    "pool_sha256": "ae19f4e314da302a75528721eb2041bb8740201fed71a9b4b30764d8f3f7bdf5",
+    "formulation": "M1"
+  },
+  "solver_status": "INFEASIBLE",
+  "solver_message": "",
+  "variables": 3054,
+  "constraints": 4682,
+  "states_explored": 0,
+  "cpu_seconds": 19.01656002300001,
+  "wall_seconds": 19.329976749999332,
+  "independent_verification_note": "NOT independently cross-checked by a second exact method (e.g., A1 direct MILP vs A2 C++ B&B). Caveat: a raw solver UNSAT/INFEASIBLE log alone is not a formal machine-checked proof."
+}

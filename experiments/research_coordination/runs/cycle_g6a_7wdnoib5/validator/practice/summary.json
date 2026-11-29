@@ -1,0 +1,140 @@
+{
+  "datasets": {
+    "practice": {
+      "regions": {
+        "valid": 134
+      },
+      "bank": {
+        "valid": 132
+      },
+      "regions_by_puzzle": 20,
+      "baseline": 31326,
+      "subset_baseline": 2613,
+      "missing_input_files": [],
+      "C0": {
+        "dags": {
+          "valid": 5
+        },
+        "exported_candidate_outcomes": {
+          "accepted": 1
+        },
+        "rejected_invalid": 0,
+        "audited_solver_statuses": {
+          "INFEASIBLE": 10,
+          "TIME_LIMIT": 8,
+          "OPTIMAL": 2
+        },
+        "solver_rows": {
+          "valid": 20
+        },
+        "solver_missing_ids": [],
+        "valid_ids": 200,
+        "instructions": 31325,
+        "saved": 1,
+        "improved": 1,
+        "sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8"
+      },
+      "C1": {
+        "dags": {
+          "valid": 5
+        },
+        "exported_candidate_outcomes": {
+          "accepted": 1
+        },
+        "rejected_invalid": 0,
+        "audited_solver_statuses": {
+          "INFEASIBLE": 11,
+          "TIME_LIMIT": 7,
+          "OPTIMAL": 2
+        },
+        "solver_rows": {
+          "valid": 20
+        },
+        "solver_missing_ids": [],
+        "valid_ids": 200,
+        "instructions": 31325,
+        "saved": 1,
+        "improved": 1,
+        "sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8"
+      },
+      "C2": {
+        "dags": {
+          "valid": 5
+        },
+        "exported_candidate_outcomes": {
+          "accepted": 1
+        },
+        "rejected_invalid": 0,
+        "audited_solver_statuses": {
+          "INFEASIBLE": 10,
+          "TIME_LIMIT": 9,
+          "OPTIMAL": 1
+        },
+        "solver_rows": {
+          "valid": 20
+        },
+        "solver_missing_ids": [],
+        "valid_ids": 200,
+        "instructions": 31325,
+        "saved": 1,
+        "improved": 1,
+        "sha256": "f4600f3c0f9d4326b8547fd52fea9cadf6109df551ce76e4969a9881989f53d6"
+      },
+      "C3": {
+        "dags": {
+          "valid": 5
+        },
+        "exported_candidate_outcomes": {
+          "accepted": 1
+        },
+        "rejected_invalid": 0,
+        "audited_solver_statuses": {
+          "INFEASIBLE": 11,
+          "TIME_LIMIT": 8,
+          "OPTIMAL": 1
+        },
+        "solver_rows": {
+          "valid": 20
+        },
+        "solver_missing_ids": [],
+        "valid_ids": 200,
+        "instructions": 31325,
+        "saved": 1,
+        "improved": 1,
+        "sha256": "f4600f3c0f9d4326b8547fd52fea9cadf6109df551ce76e4969a9881989f53d6"
+      },
+      "Z": {
+        "dags": {
+          "valid": 5
+        },
+        "exported_candidate_outcomes": {
+          "accepted": 1
+        },
+        "rejected_invalid": 0,
+        "audited_solver_statuses": {
+          "INFEASIBLE": 11,
+          "TIME_LIMIT": 7,
+          "OPTIMAL": 2
+        },
+        "solver_rows": {
+          "valid": 20
+        },
+        "solver_missing_ids": [],
+        "valid_ids": 200,
+        "instructions": 31325,
+        "saved": 1,
+        "improved": 1,
+        "sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8"
+      },
+      "best": {
+        "valid_ids": 200,
+        "instructions": 31325,
+        "saved": 1,
+        "improved": 1,
+        "sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8"
+      }
+    }
+  },
+  "cpu_seconds": 0.6921925680000001,
+  "max_rss_kib": 35928
+}

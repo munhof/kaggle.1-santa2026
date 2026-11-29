@@ -1,0 +1,909 @@
+{
+  "practice": {
+    "competitive": {
+      "valid": true,
+      "puzzle_count": 200,
+      "steps": 31323,
+      "sha256": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+      "puzzles_sha256": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+      "official_replay": true,
+      "independent_replay": true
+    },
+    "independent": {
+      "valid": true,
+      "puzzle_count": 200,
+      "steps": 56581,
+      "sha256": "10168c9c90d1b01e5da18a53ebb5ceedbe0b539b022d971b417cc451b5da1982",
+      "puzzles_sha256": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+      "official_replay": true,
+      "independent_replay": true
+    },
+    "improvements": {},
+    "comparisons": {
+      "practice_0001": {
+        "candidate": 226,
+        "incumbent": 133
+      },
+      "practice_0002": {
+        "candidate": 420,
+        "incumbent": 230
+      },
+      "practice_0003": {
+        "candidate": 445,
+        "incumbent": 245
+      },
+      "practice_0004": {
+        "candidate": 176,
+        "incumbent": 118
+      },
+      "practice_0005": {
+        "candidate": 395,
+        "incumbent": 194
+      },
+      "practice_0006": {
+        "candidate": 31,
+        "incumbent": 27
+      },
+      "practice_0007": {
+        "candidate": 131,
+        "incumbent": 93
+      },
+      "practice_0008": {
+        "candidate": 468,
+        "incumbent": 225
+      },
+      "practice_0009": {
+        "candidate": 207,
+        "incumbent": 133
+      },
+      "practice_0010": {
+        "candidate": 187,
+        "incumbent": 126
+      },
+      "practice_0011": {
+        "candidate": 177,
+        "incumbent": 113
+      },
+      "practice_0012": {
+        "candidate": 409,
+        "incumbent": 220
+      },
+      "practice_0013": {
+        "candidate": 414,
+        "incumbent": 190
+      },
+      "practice_0014": {
+        "candidate": 193,
+        "incumbent": 124
+      },
+      "practice_0015": {
+        "candidate": 323,
+        "incumbent": 181
+      },
+      "practice_0016": {
+        "candidate": 381,
+        "incumbent": 185
+      },
+      "practice_0017": {
+        "candidate": 240,
+        "incumbent": 145
+      },
+      "practice_0018": {
+        "candidate": 538,
+        "incumbent": 297
+      },
+      "practice_0019": {
+        "candidate": 310,
+        "incumbent": 166
+      },
+      "practice_0020": {
+        "candidate": 155,
+        "incumbent": 106
+      },
+      "practice_0021": {
+        "candidate": 193,
+        "incumbent": 127
+      },
+      "practice_0022": {
+        "candidate": 211,
+        "incumbent": 130
+      },
+      "practice_0023": {
+        "candidate": 296,
+        "incumbent": 170
+      },
+      "practice_0024": {
+        "candidate": 39,
+        "incumbent": 29
+      },
+      "practice_0025": {
+        "candidate": 278,
+        "incumbent": 168
+      },
+      "practice_0026": {
+        "candidate": 226,
+        "incumbent": 141
+      },
+      "practice_0027": {
+        "candidate": 306,
+        "incumbent": 170
+      },
+      "practice_0028": {
+        "candidate": 378,
+        "incumbent": 212
+      },
+      "practice_0029": {
+        "candidate": 336,
+        "incumbent": 184
+      },
+      "practice_0030": {
+        "candidate": 205,
+        "incumbent": 128
+      },
+      "practice_0031": {
+        "candidate": 353,
+        "incumbent": 194
+      },
+      "practice_0032": {
+        "candidate": 208,
+        "incumbent": 129
+      },
+      "practice_0033": {
+        "candidate": 36,
+        "incumbent": 31
+      },
+      "practice_0034": {
+        "candidate": 501,
+        "incumbent": 279
+      },
+      "practice_0035": {
+        "candidate": 424,
+        "incumbent": 232
+      },
+      "practice_0036": {
+        "candidate": 196,
+        "incumbent": 115
+      },
+      "practice_0037": {
+        "candidate": 567,
+        "incumbent": 246
+      },
+      "practice_0038": {
+        "candidate": 51,
+        "incumbent": 35
+      },
+      "practice_0039": {
+        "candidate": 6,
+        "incumbent": 6
+      },
+      "practice_0040": {
+        "candidate": 295,
+        "incumbent": 171
+      },
+      "practice_0041": {
+        "candidate": 286,
+        "incumbent": 163
+      },
+      "practice_0042": {
+        "candidate": 278,
+        "incumbent": 149
+      },
+      "practice_0043": {
+        "candidate": 172,
+        "incumbent": 116
+      },
+      "practice_0044": {
+        "candidate": 356,
+        "incumbent": 193
+      },
+      "practice_0045": {
+        "candidate": 212,
+        "incumbent": 136
+      },
+      "practice_0046": {
+        "candidate": 507,
+        "incumbent": 237
+      },
+      "practice_0047": {
+        "candidate": 2,
+        "incumbent": 2
+      },
+      "practice_0048": {
+        "candidate": 167,
+        "incumbent": 113
+      },
+      "practice_0049": {
+        "candidate": 185,
+        "incumbent": 122
+      },
+      "practice_0050": {
+        "candidate": 3,
+        "incumbent": 3
+      },
+      "practice_0051": {
+        "candidate": 5,
+        "incumbent": 5
+      },
+      "practice_0052": {
+        "candidate": 381,
+        "incumbent": 184
+      },
+      "practice_0053": {
+        "candidate": 412,
+        "incumbent": 228
+      },
+      "practice_0054": {
+        "candidate": 545,
+        "incumbent": 301
+      },
+      "practice_0055": {
+        "candidate": 552,
+        "incumbent": 311
+      },
+      "practice_0056": {
+        "candidate": 4,
+        "incumbent": 4
+      },
+      "practice_0057": {
+        "candidate": 524,
+        "incumbent": 223
+      },
+      "practice_0058": {
+        "candidate": 536,
+        "incumbent": 235
+      },
+      "practice_0059": {
+        "candidate": 214,
+        "incumbent": 125
+      },
+      "practice_0060": {
+        "candidate": 427,
+        "incumbent": 227
+      },
+      "practice_0061": {
+        "candidate": 444,
+        "incumbent": 242
+      },
+      "practice_0062": {
+        "candidate": 662,
+        "incumbent": 277
+      },
+      "practice_0063": {
+        "candidate": 193,
+        "incumbent": 118
+      },
+      "practice_0064": {
+        "candidate": 407,
+        "incumbent": 223
+      },
+      "practice_0065": {
+        "candidate": 375,
+        "incumbent": 205
+      },
+      "practice_0066": {
+        "candidate": 159,
+        "incumbent": 98
+      },
+      "practice_0067": {
+        "candidate": 227,
+        "incumbent": 144
+      },
+      "practice_0068": {
+        "candidate": 315,
+        "incumbent": 179
+      },
+      "practice_0069": {
+        "candidate": 399,
+        "incumbent": 189
+      },
+      "practice_0070": {
+        "candidate": 490,
+        "incumbent": 235
+      },
+      "practice_0071": {
+        "candidate": 256,
+        "incumbent": 154
+      },
+      "practice_0072": {
+        "candidate": 5,
+        "incumbent": 5
+      },
+      "practice_0073": {
+        "candidate": 243,
+        "incumbent": 141
+      },
+      "practice_0074": {
+        "candidate": 343,
+        "incumbent": 171
+      },
+      "practice_0075": {
+        "candidate": 297,
+        "incumbent": 179
+      },
+      "practice_0076": {
+        "candidate": 530,
+        "incumbent": 289
+      },
+      "practice_0077": {
+        "candidate": 149,
+        "incumbent": 101
+      },
+      "practice_0078": {
+        "candidate": 455,
+        "incumbent": 237
+      },
+      "practice_0079": {
+        "candidate": 197,
+        "incumbent": 119
+      },
+      "practice_0080": {
+        "candidate": 170,
+        "incumbent": 105
+      },
+      "practice_0081": {
+        "candidate": 271,
+        "incumbent": 158
+      },
+      "practice_0082": {
+        "candidate": 367,
+        "incumbent": 204
+      },
+      "practice_0083": {
+        "candidate": 204,
+        "incumbent": 134
+      },
+      "practice_0084": {
+        "candidate": 225,
+        "incumbent": 140
+      },
+      "practice_0085": {
+        "candidate": 469,
+        "incumbent": 252
+      },
+      "practice_0086": {
+        "candidate": 226,
+        "incumbent": 134
+      },
+      "practice_0087": {
+        "candidate": 401,
+        "incumbent": 219
+      },
+      "practice_0088": {
+        "candidate": 344,
+        "incumbent": 193
+      },
+      "practice_0089": {
+        "candidate": 278,
+        "incumbent": 141
+      },
+      "practice_0090": {
+        "candidate": 251,
+        "incumbent": 139
+      },
+      "practice_0091": {
+        "candidate": 338,
+        "incumbent": 192
+      },
+      "practice_0092": {
+        "candidate": 273,
+        "incumbent": 149
+      },
+      "practice_0093": {
+        "candidate": 365,
+        "incumbent": 210
+      },
+      "practice_0094": {
+        "candidate": 206,
+        "incumbent": 126
+      },
+      "practice_0095": {
+        "candidate": 398,
+        "incumbent": 219
+      },
+      "practice_0096": {
+        "candidate": 329,
+        "incumbent": 187
+      },
+      "practice_0097": {
+        "candidate": 185,
+        "incumbent": 117
+      },
+      "practice_0098": {
+        "candidate": 1,
+        "incumbent": 1
+      },
+      "practice_0099": {
+        "candidate": 195,
+        "incumbent": 116
+      },
+      "practice_0100": {
+        "candidate": 522,
+        "incumbent": 296
+      },
+      "practice_0101": {
+        "candidate": 238,
+        "incumbent": 145
+      },
+      "practice_0102": {
+        "candidate": 624,
+        "incumbent": 266
+      },
+      "practice_0103": {
+        "candidate": 5,
+        "incumbent": 5
+      },
+      "practice_0104": {
+        "candidate": 377,
+        "incumbent": 201
+      },
+      "practice_0105": {
+        "candidate": 293,
+        "incumbent": 170
+      },
+      "practice_0106": {
+        "candidate": 265,
+        "incumbent": 156
+      },
+      "practice_0107": {
+        "candidate": 158,
+        "incumbent": 108
+      },
+      "practice_0108": {
+        "candidate": 150,
+        "incumbent": 104
+      },
+      "practice_0109": {
+        "candidate": 198,
+        "incumbent": 127
+      },
+      "practice_0110": {
+        "candidate": 412,
+        "incumbent": 232
+      },
+      "practice_0111": {
+        "candidate": 266,
+        "incumbent": 157
+      },
+      "practice_0112": {
+        "candidate": 173,
+        "incumbent": 111
+      },
+      "practice_0113": {
+        "candidate": 470,
+        "incumbent": 266
+      },
+      "practice_0114": {
+        "candidate": 58,
+        "incumbent": 46
+      },
+      "practice_0115": {
+        "candidate": 289,
+        "incumbent": 174
+      },
+      "practice_0116": {
+        "candidate": 93,
+        "incumbent": 57
+      },
+      "practice_0117": {
+        "candidate": 224,
+        "incumbent": 137
+      },
+      "practice_0118": {
+        "candidate": 45,
+        "incumbent": 33
+      },
+      "practice_0119": {
+        "candidate": 449,
+        "incumbent": 231
+      },
+      "practice_0120": {
+        "candidate": 240,
+        "incumbent": 139
+      },
+      "practice_0121": {
+        "candidate": 566,
+        "incumbent": 244
+      },
+      "practice_0122": {
+        "candidate": 493,
+        "incumbent": 271
+      },
+      "practice_0123": {
+        "candidate": 2,
+        "incumbent": 2
+      },
+      "practice_0124": {
+        "candidate": 352,
+        "incumbent": 194
+      },
+      "practice_0125": {
+        "candidate": 3,
+        "incumbent": 3
+      },
+      "practice_0126": {
+        "candidate": 224,
+        "incumbent": 141
+      },
+      "practice_0127": {
+        "candidate": 300,
+        "incumbent": 174
+      },
+      "practice_0128": {
+        "candidate": 2,
+        "incumbent": 2
+      },
+      "practice_0129": {
+        "candidate": 191,
+        "incumbent": 116
+      },
+      "practice_0130": {
+        "candidate": 156,
+        "incumbent": 102
+      },
+      "practice_0131": {
+        "candidate": 339,
+        "incumbent": 200
+      },
+      "practice_0132": {
+        "candidate": 272,
+        "incumbent": 160
+      },
+      "practice_0133": {
+        "candidate": 263,
+        "incumbent": 162
+      },
+      "practice_0134": {
+        "candidate": 386,
+        "incumbent": 186
+      },
+      "practice_0135": {
+        "candidate": 535,
+        "incumbent": 306
+      },
+      "practice_0136": {
+        "candidate": 56,
+        "incumbent": 47
+      },
+      "practice_0137": {
+        "candidate": 146,
+        "incumbent": 96
+      },
+      "practice_0138": {
+        "candidate": 540,
+        "incumbent": 303
+      },
+      "practice_0139": {
+        "candidate": 344,
+        "incumbent": 190
+      },
+      "practice_0140": {
+        "candidate": 1,
+        "incumbent": 1
+      },
+      "practice_0141": {
+        "candidate": 248,
+        "incumbent": 145
+      },
+      "practice_0142": {
+        "candidate": 506,
+        "incumbent": 242
+      },
+      "practice_0143": {
+        "candidate": 227,
+        "incumbent": 135
+      },
+      "practice_0144": {
+        "candidate": 151,
+        "incumbent": 107
+      },
+      "practice_0145": {
+        "candidate": 309,
+        "incumbent": 165
+      },
+      "practice_0146": {
+        "candidate": 49,
+        "incumbent": 36
+      },
+      "practice_0147": {
+        "candidate": 291,
+        "incumbent": 163
+      },
+      "practice_0148": {
+        "candidate": 258,
+        "incumbent": 154
+      },
+      "practice_0149": {
+        "candidate": 295,
+        "incumbent": 166
+      },
+      "practice_0150": {
+        "candidate": 329,
+        "incumbent": 183
+      },
+      "practice_0151": {
+        "candidate": 634,
+        "incumbent": 291
+      },
+      "practice_0152": {
+        "candidate": 235,
+        "incumbent": 140
+      },
+      "practice_0153": {
+        "candidate": 205,
+        "incumbent": 127
+      },
+      "practice_0154": {
+        "candidate": 529,
+        "incumbent": 286
+      },
+      "practice_0155": {
+        "candidate": 246,
+        "incumbent": 148
+      },
+      "practice_0156": {
+        "candidate": 147,
+        "incumbent": 95
+      },
+      "practice_0157": {
+        "candidate": 204,
+        "incumbent": 117
+      },
+      "practice_0158": {
+        "candidate": 360,
+        "incumbent": 196
+      },
+      "practice_0159": {
+        "candidate": 37,
+        "incumbent": 28
+      },
+      "practice_0160": {
+        "candidate": 278,
+        "incumbent": 159
+      },
+      "practice_0161": {
+        "candidate": 425,
+        "incumbent": 234
+      },
+      "practice_0162": {
+        "candidate": 439,
+        "incumbent": 240
+      },
+      "practice_0163": {
+        "candidate": 520,
+        "incumbent": 230
+      },
+      "practice_0164": {
+        "candidate": 427,
+        "incumbent": 219
+      },
+      "practice_0165": {
+        "candidate": 381,
+        "incumbent": 203
+      },
+      "practice_0166": {
+        "candidate": 57,
+        "incumbent": 39
+      },
+      "practice_0167": {
+        "candidate": 460,
+        "incumbent": 262
+      },
+      "practice_0168": {
+        "candidate": 168,
+        "incumbent": 114
+      },
+      "practice_0169": {
+        "candidate": 3,
+        "incumbent": 3
+      },
+      "practice_0170": {
+        "candidate": 33,
+        "incumbent": 27
+      },
+      "practice_0171": {
+        "candidate": 442,
+        "incumbent": 243
+      },
+      "practice_0172": {
+        "candidate": 2,
+        "incumbent": 2
+      },
+      "practice_0173": {
+        "candidate": 224,
+        "incumbent": 127
+      },
+      "practice_0174": {
+        "candidate": 2,
+        "incumbent": 2
+      },
+      "practice_0175": {
+        "candidate": 4,
+        "incumbent": 4
+      },
+      "practice_0176": {
+        "candidate": 510,
+        "incumbent": 273
+      },
+      "practice_0177": {
+        "candidate": 285,
+        "incumbent": 162
+      },
+      "practice_0178": {
+        "candidate": 109,
+        "incumbent": 87
+      },
+      "practice_0179": {
+        "candidate": 545,
+        "incumbent": 292
+      },
+      "practice_0180": {
+        "candidate": 236,
+        "incumbent": 136
+      },
+      "practice_0181": {
+        "candidate": 556,
+        "incumbent": 239
+      },
+      "practice_0182": {
+        "candidate": 354,
+        "incumbent": 194
+      },
+      "practice_0183": {
+        "candidate": 448,
+        "incumbent": 242
+      },
+      "practice_0184": {
+        "candidate": 390,
+        "incumbent": 217
+      },
+      "practice_0185": {
+        "candidate": 261,
+        "incumbent": 159
+      },
+      "practice_0186": {
+        "candidate": 196,
+        "incumbent": 100
+      },
+      "practice_0187": {
+        "candidate": 334,
+        "incumbent": 186
+      },
+      "practice_0188": {
+        "candidate": 435,
+        "incumbent": 192
+      },
+      "practice_0189": {
+        "candidate": 288,
+        "incumbent": 167
+      },
+      "practice_0190": {
+        "candidate": 467,
+        "incumbent": 264
+      },
+      "practice_0191": {
+        "candidate": 486,
+        "incumbent": 264
+      },
+      "practice_0192": {
+        "candidate": 163,
+        "incumbent": 111
+      },
+      "practice_0193": {
+        "candidate": 184,
+        "incumbent": 120
+      },
+      "practice_0194": {
+        "candidate": 393,
+        "incumbent": 214
+      },
+      "practice_0195": {
+        "candidate": 449,
+        "incumbent": 228
+      },
+      "practice_0196": {
+        "candidate": 200,
+        "incumbent": 124
+      },
+      "practice_0197": {
+        "candidate": 305,
+        "incumbent": 180
+      },
+      "practice_0198": {
+        "candidate": 42,
+        "incumbent": 34
+      },
+      "practice_0199": {
+        "candidate": 554,
+        "incumbent": 256
+      },
+      "practice_0200": {
+        "candidate": 205,
+        "incumbent": 122
+      }
+    }
+  },
+  "scored": {
+    "competitive": {
+      "valid": true,
+      "puzzle_count": 97,
+      "steps": 12372,
+      "sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "puzzles_sha256": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+      "official_replay": true,
+      "independent_replay": true
+    },
+    "independent": {
+      "valid": true,
+      "puzzle_count": 15,
+      "steps": 3645,
+      "sha256": "dc927a9f8984afb4020b4c32ee920dba9646eada312180d5768453c46bea9886",
+      "puzzles_sha256": "f31b57916aa701e3a38d878e3c1260e094f8e29879b186405e6f1b47dff9dd93",
+      "official_replay": true,
+      "independent_replay": true
+    },
+    "improvements": {},
+    "comparisons": {
+      "scored_0002": {
+        "candidate": 638,
+        "incumbent": 237
+      },
+      "scored_0100": {
+        "candidate": 286,
+        "incumbent": 116
+      },
+      "scored_0148": {
+        "candidate": 342,
+        "incumbent": 163
+      },
+      "scored_0159": {
+        "candidate": 462,
+        "incumbent": 208
+      },
+      "scored_0221": {
+        "candidate": 55,
+        "incumbent": 34
+      },
+      "scored_0248": {
+        "candidate": 415,
+        "incumbent": 166
+      },
+      "scored_0256": {
+        "candidate": 149,
+        "incumbent": 79
+      },
+      "scored_0479": {
+        "candidate": 216,
+        "incumbent": 111
+      },
+      "scored_0514": {
+        "candidate": 437,
+        "incumbent": 202
+      },
+      "scored_0550": {
+        "candidate": 182,
+        "incumbent": 87
+      },
+      "scored_0798": {
+        "candidate": 2,
+        "incumbent": 2
+      },
+      "scored_0883": {
+        "candidate": 7,
+        "incumbent": 7
+      },
+      "scored_0884": {
+        "candidate": 197,
+        "incumbent": 102
+      },
+      "scored_0887": {
+        "candidate": 3,
+        "incumbent": 3
+      },
+      "scored_0996": {
+        "candidate": 254,
+        "incumbent": 104
+      }
+    }
+  },
+  "cpu_seconds": 0.529044499
+}

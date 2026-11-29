@@ -1,0 +1,85 @@
+{
+  "run_id": "cycle_g10_scaffold01",
+  "run_dir": "experiments/research_coordination/runs/cycle_g10_scaffold01",
+  "title": "G10 \u2014 Exhaustive Internal Scaffold Mining",
+  "prior_cycle": "experiments/research_coordination/runs/cycle_g9_regional01",
+  "resources": {
+    "cores": 16,
+    "available_mib": 6292,
+    "workers": 1,
+    "global_cpu_cap_s": 600.0,
+    "validation_reserve_s": 60.0
+  },
+  "baselines": {
+    "practice_puzzles": "practice_puzzles.csv",
+    "practice_portfolio": "experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/practice.csv",
+    "practice_pre_g9_portfolio": "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/practice.csv",
+    "practice_total": 31323,
+    "practice_count": 200,
+    "scored_puzzles": "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv",
+    "scored_portfolio": "experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/scored.csv",
+    "scored_total": 12372,
+    "scored_eligible_count": 97,
+    "scored_historical": 128182,
+    "sources_csv": "reports/public_frontier_128182/sources.csv",
+    "excluded_source": "tkm2261",
+    "excluded_count": 36,
+    "sha256": {
+      "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+      "experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/practice.csv": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+      "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/practice.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+      "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+      "experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "reports/public_frontier_128182/sources.csv": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a"
+    }
+  },
+  "reused_engines": {
+    "g9_solver": "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/solver.py",
+    "g9_solver_sha256": "74f4fcb9970bdb13b65fa538f55fbffcc3315c6a30415927047ab67f9d95eb19",
+    "g9_integration": "experiments/research_coordination/runs/cycle_g9_regional01/integration/region_integration.py",
+    "g9_integration_sha256": "f5cefa6c47d36191604176afdb430003c97ef93a308ec7507762c92e22f5253b"
+  },
+  "scaffold_filters": {
+    "min_region_size": 5,
+    "max_region_size": 12,
+    "max_input_count": 3,
+    "min_slack": 0,
+    "max_slack": 3,
+    "target_count": 0,
+    "slack_definition": "region_size - 1 - output_count"
+  },
+  "budgets": {
+    "R1_s": 0.25,
+    "R2_s": 1.0,
+    "R3_s": 5.0,
+    "R4_s": 0.0,
+    "seed": 42
+  },
+  "p0_controls": [
+    "practice_0143",
+    "practice_0087"
+  ],
+  "status": "COMPLETED",
+  "artifact_sha256": {
+    "protocol.md": "386a1cad6b588a7b41d134c280edfca617ff033a375b12a7589f9f6475ca4011",
+    "summary.json": "5ac5dacdf0a0fe0b6d2be5d6f3e68ac813a2be24551b8d393fe4fda6a7851e71",
+    "report.md": "054d3a826fcf9603aebb4c838fb6ff284d6a1289404c17e98a6b4c798a7a842f",
+    "miner/scaffold_miner.py": "3e087b39ce55dbc7eb459888f6823381dee29b62ee1837c8897c352d9fe5664d",
+    "miner/test_scaffold_miner.py": "77a627254871b980721cbc1ac50d4806b7038ff52e98a06491b84f36c234f5d9",
+    "synthesis/regional_adapter.py": "308af1443428533cc918d1da269b7b902789ba315989b1c3c35914c57f743ae7",
+    "synthesis/test_regional_adapter.py": "f36945826a0487102ff869a68d2b3fad9c9d12a2d4312e73a7523a63d3f1c43a",
+    "integration/global_integrator.py": "645ac33878326f14bea0b9c1cecdf922379b63675899cda42aaa5261d9f235e0",
+    "integration/test_global_integrator.py": "cde81db31cf00722678d4d0d8a24f1347bbdaf38130aa517baec3ef9cd0153ea",
+    "validator/validate_g10.py": "7ce46e8f161ea69062df50ee1a9796bbba98d5b5156b1c358c962f7e5702a029",
+    "validator/test_validate_g10.py": "3c439a80792fa9dd54aa44ff5949cc21e8ae63136105c1858d34d4443177e3d7",
+    "contracts/scored_contracts.jsonl": "4c35425008f5a7aaff2efb619e78fbf1cf626cc724328e37e81308ee042f1346",
+    "contracts/scored_contracts_manifest.json": "2d3bd165505730e47c2a18131c20273f77226b6baccc5699359a9ee387e218e8",
+    "benchmarks/run_g10_pipeline.py": "be7001424ef2144bad18ead6a0a3eba3524998ae01c8a6f362cc29e27f8ad4cc",
+    "benchmarks/p0_controls.json": "ad60d5b2aa6f52faf12255ad2f5a66d28b8683584af14701d66e77a85e2a8529",
+    "benchmarks/p2_r1_results.jsonl": "6bea0e26d71e65a5299d9cd7cb0e5da8dd4631225b3cac48ae2fb5e273594e70",
+    "benchmarks/p3_widened_targets/summary.json": "8f8e59626de472b860e898202b7f4d529b70740fa0d468dc82ac1641945d0284",
+    "portfolios/practice.csv": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+    "portfolios/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "portfolios/verification.json": "f03ec2ba888cfa5d6e441c1c257276f4259757c73d1eac67646b5a280e78859f"
+  }
+}

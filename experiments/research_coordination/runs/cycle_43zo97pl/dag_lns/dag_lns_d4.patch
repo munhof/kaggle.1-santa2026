@@ -1,0 +1,129 @@
+--- cpp/dag_lns.cpp
++++ cpp/dag_lns.cpp
+@@ -5,6 +5,7 @@
+ #include <algorithm>
+ #include <array>
+ #include <chrono>
++#include <ctime>
+ #include <cmath>
+ #include <cstdint>
+ #include <cstdlib>
+@@ -52,6 +53,7 @@
+     bool enable_d1 = true;
+     bool enable_d2 = true;
+     bool enable_d3 = true;
++    bool enable_d4 = false;
+     bool enable_hubs = true;
+     bool enable_division = true;
+     bool enable_plateau = false;
+@@ -63,6 +65,7 @@
+     uint64_t d1_tries = 0;
+     uint64_t d2_tries = 0;
+     uint64_t d3_tries = 0;
++    uint64_t d4_tries = 0;
+     uint64_t candidates_generated = 0;
+     uint64_t invalid_arithmetic = 0;
+     uint64_t invalid_cycle = 0;
+@@ -756,6 +759,7 @@
+     std::vector<Int> affected_targets;
+     std::unordered_set<Int> dead_nodes;
+     double priority = 0.0;
++    std::unordered_set<Int> downstream;
+ };
+ 
+ struct DAGState {
+@@ -967,6 +971,40 @@
+                 int sz = 2 + (int)(rng() % std::min(cfg.max_cluster_size - 1, m - 1));
+                 add_cluster("D3", std::vector<Int>(perm.begin(), perm.begin() + sz));
+             }
++        }
++    }
++
++    if (cfg.enable_d4) {
++        std::unordered_map<Int, size_t> consumers;
++        for (Int value : dag.live_order) {
++            const auto &recipe = dag.recipes.at(value);
++            consumers[recipe.a]++;
++            if (recipe.b != recipe.a) consumers[recipe.b]++;
++        }
++        for (Int root : dag.live_order) {
++            if (dag.target_set.count(root) || consumers[root] < 2) continue;
++            // Pin the root only to measure which producers disappear.
++            // Every real target and every remaining producer stays fixed.
++            auto pinned_seeds = dag.seeds;
++            pinned_seeds.insert(root);
++            auto kept = live_closure(pinned_seeds, dag.targets, dag.recipes, dag.limit);
++            if (kept.order.size() + 1 >= dag.live_order.size()) continue;
++
++            DestroyCluster cluster;
++            cluster.kind = "D4";
++            cluster.affected_targets = {root};
++            std::unordered_set<Int> kept_values(kept.order.begin(), kept.order.end());
++            cluster.downstream.insert(root);
++            for (Int value : dag.live_order) {
++                if (!kept_values.count(value)) cluster.dead_nodes.insert(value);
++                const auto &recipe = dag.recipes.at(value);
++                if (cluster.downstream.count(recipe.a) || cluster.downstream.count(recipe.b)) {
++                    cluster.downstream.insert(value);
++                }
++            }
++            cluster.priority = (double)cluster.dead_nodes.size()
++                             + cfg.lambda_targets * (double)consumers[root];
++            clusters.push_back(std::move(cluster));
+         }
+     }
+ 
+@@ -1130,6 +1168,8 @@
+             int v; iss >> v; cfg.enable_d2 = (v != 0);
+         } else if (tag == "ENABLE_D3") {
+             int v; iss >> v; cfg.enable_d3 = (v != 0);
++        } else if (tag == "ENABLE_D4") {
++            int v; iss >> v; cfg.enable_d4 = (v != 0);
+         } else if (tag == "ENABLE_HUBS") {
+             int v; iss >> v; cfg.enable_hubs = (v != 0);
+         } else if (tag == "ENABLE_DIVISION") {
+@@ -1158,7 +1198,7 @@
+         }
+     }
+ 
+-    auto t_start = std::chrono::steady_clock::now();
++    auto t_start = std::clock();
+     Stats stats;
+ 
+     ClosureResult init_cl = live_closure(dag.seeds, dag.targets, dag.recipes, dag.limit);
+@@ -1210,8 +1250,7 @@
+     int non_improving_moves = 0;
+ 
+     auto elapsed_sec = [&]() -> double {
+-        auto now = std::chrono::steady_clock::now();
+-        return std::chrono::duration<double>(now - t_start).count();
++        return (double)(std::clock() - t_start) / CLOCKS_PER_SEC;
+     };
+ 
+     while (elapsed_sec() < cfg.seconds && emitted < cfg.max_candidates_emit) {
+@@ -1234,14 +1273,15 @@
+             stats.clusters_evaluated++;
+             if (cl.kind == "D1") stats.d1_tries++;
+             else if (cl.kind == "D2") stats.d2_tries++;
+-            else stats.d3_tries++;
++            else if (cl.kind == "D3") stats.d3_tries++;
++            else stats.d4_tries++;
+ 
+             std::unordered_map<Int, Recipe> base_recs;
+             std::vector<Int> survivor_vals = dag.seeds_vec;
+             for (Int v : dag.live_order) {
+                 if (!cl.dead_nodes.count(v)) {
+                     base_recs[v] = dag.recipes.at(v);
+-                    survivor_vals.push_back(v);
++                    if (!cl.downstream.count(v)) survivor_vals.push_back(v);
+                 }
+             }
+ 
+@@ -1521,6 +1561,7 @@
+               << ",\"d1_tries\":" << stats.d1_tries
+               << ",\"d2_tries\":" << stats.d2_tries
+               << ",\"d3_tries\":" << stats.d3_tries
++              << ",\"d4_tries\":" << stats.d4_tries
+               << ",\"candidates_generated\":" << stats.candidates_generated
+               << ",\"invalid_arithmetic\":" << stats.invalid_arithmetic
+               << ",\"invalid_cycle\":" << stats.invalid_cycle

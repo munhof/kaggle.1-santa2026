@@ -1,0 +1,130 @@
+{
+  "method": "Canonicalize +/* operands for both incumbent and synthesized DAG. Analyze exported non-identity DAGs; archived raw metrics unmodified.",
+  "descriptive_only": true,
+  "datasets": {
+    "practice": {
+      "groups": {
+        "A_anchored": {
+          "n_raw": 32,
+          "n": 30,
+          "identity": 2,
+          "mean_jaccard": 0.3194635869258085,
+          "median_excess": 3.5,
+          "spearman": 0.06299909409643865
+        },
+        "A_seed_only": {
+          "n_raw": 15,
+          "n": 14,
+          "identity": 1,
+          "mean_jaccard": 0.49386812763168947,
+          "median_excess": 1.5,
+          "spearman": -0.5141227684027725
+        },
+        "B_anchored": {
+          "n_raw": 57,
+          "n": 55,
+          "identity": 2,
+          "mean_jaccard": 0.3528844060658922,
+          "median_excess": 8,
+          "spearman": -0.12114852384490252
+        },
+        "B_seed_only": {
+          "n_raw": 28,
+          "n": 26,
+          "identity": 2,
+          "mean_jaccard": 0.4952460085207583,
+          "median_excess": 9.0,
+          "spearman": -0.3806203679348557
+        }
+      },
+      "paired_outcomes": {
+        "anchored_only": 26,
+        "anchored_shorter": 12,
+        "same_cost": 13,
+        "neither": 89
+      },
+      "paired_median_savings": 0,
+      "paired_max_savings": 10,
+      "by_size": {
+        "anchored": {
+          "2": 60,
+          "4": 21,
+          "8": 3,
+          "10": 1
+        },
+        "seed_only": {
+          "2": 28,
+          "4": 9,
+          "10": 1,
+          "8": 2
+        }
+      }
+    },
+    "scored": {
+      "groups": {
+        "A_anchored": {
+          "n_raw": 128,
+          "n": 116,
+          "identity": 12,
+          "mean_jaccard": 0.26478315495777266,
+          "median_excess": 7.0,
+          "spearman": 0.4428047298612919
+        },
+        "A_seed_only": {
+          "n_raw": 40,
+          "n": 40,
+          "identity": 0,
+          "mean_jaccard": 0.45710890906953205,
+          "median_excess": 11.0,
+          "spearman": -0.4956896096137648
+        },
+        "B_anchored": {
+          "n_raw": 240,
+          "n": 235,
+          "identity": 5,
+          "mean_jaccard": 0.29897876934242945,
+          "median_excess": 10,
+          "spearman": 0.24302437588970674
+        },
+        "B_seed_only": {
+          "n_raw": 82,
+          "n": 82,
+          "identity": 0,
+          "mean_jaccard": 0.4911588695135258,
+          "median_excess": 13.0,
+          "spearman": -0.28758808347222264
+        }
+      },
+      "paired_outcomes": {
+        "anchored_shorter": 61,
+        "same_cost": 15,
+        "anchored_only": 139,
+        "neither": 537
+      },
+      "paired_median_savings": 6.0,
+      "paired_max_savings": 15,
+      "by_size": {
+        "anchored": {
+          "2": 237,
+          "4": 85,
+          "6": 2,
+          "8": 16,
+          "11": 2,
+          "12": 3,
+          "9": 2,
+          "7": 4
+        },
+        "seed_only": {
+          "2": 87,
+          "4": 21,
+          "6": 2,
+          "8": 1,
+          "11": 2,
+          "12": 3,
+          "9": 2,
+          "7": 4
+        }
+      }
+    }
+  }
+}

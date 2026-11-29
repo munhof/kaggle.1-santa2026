@@ -1,0 +1,299 @@
+{
+  "rows": [
+    {
+      "id": "known_A01",
+      "split": "development",
+      "class_name": "A",
+      "before": 5,
+      "witness": 3,
+      "known": 2,
+      "dag_incumbent": 5,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 3
+      }
+    },
+    {
+      "id": "known_A02",
+      "split": "calibration",
+      "class_name": "A",
+      "before": 6,
+      "witness": 3,
+      "known": 3,
+      "dag_incumbent": 6,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 4
+      }
+    },
+    {
+      "id": "known_A03",
+      "split": "holdout",
+      "class_name": "A",
+      "before": 7,
+      "witness": 4,
+      "known": 3,
+      "dag_incumbent": 7,
+      "dag_witness": 4,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 8
+      }
+    },
+    {
+      "id": "known_A04",
+      "split": "holdout",
+      "class_name": "A",
+      "before": 7,
+      "witness": 2,
+      "known": 5,
+      "dag_incumbent": 7,
+      "dag_witness": 2,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 1
+      }
+    },
+    {
+      "id": "known_A05",
+      "split": "calibration",
+      "class_name": "A",
+      "before": 8,
+      "witness": 3,
+      "known": 5,
+      "dag_incumbent": 8,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 3
+      }
+    },
+    {
+      "id": "known_A06",
+      "split": "development",
+      "class_name": "A",
+      "before": 9,
+      "witness": 3,
+      "known": 6,
+      "dag_incumbent": 9,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 4
+      }
+    },
+    {
+      "id": "known_B01",
+      "split": "development",
+      "class_name": "B",
+      "before": 138,
+      "witness": 134,
+      "known": 4,
+      "dag_incumbent": 138,
+      "dag_witness": 134,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B02",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 51,
+      "witness": 46,
+      "known": 5,
+      "dag_incumbent": 51,
+      "dag_witness": 46,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B03",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 178,
+      "witness": 174,
+      "known": 4,
+      "dag_incumbent": 178,
+      "dag_witness": 174,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B04",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 176,
+      "witness": 170,
+      "known": 6,
+      "dag_incumbent": 176,
+      "dag_witness": 170,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B05",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 166,
+      "witness": 159,
+      "known": 7,
+      "dag_incumbent": 166,
+      "dag_witness": 159,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B06",
+      "split": "development",
+      "class_name": "B",
+      "before": 104,
+      "witness": 98,
+      "known": 6,
+      "dag_incumbent": 104,
+      "dag_witness": 98,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B07",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 117,
+      "witness": 108,
+      "known": 9,
+      "dag_incumbent": 117,
+      "dag_witness": 108,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B08",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 142,
+      "witness": 133,
+      "known": 9,
+      "dag_incumbent": 142,
+      "dag_witness": 133,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B09",
+      "split": "development",
+      "class_name": "B",
+      "before": 149,
+      "witness": 141,
+      "known": 8,
+      "dag_incumbent": 149,
+      "dag_witness": 141,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B10",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 112,
+      "witness": 102,
+      "known": 10,
+      "dag_incumbent": 112,
+      "dag_witness": 102,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B11",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 254,
+      "witness": 243,
+      "known": 11,
+      "dag_incumbent": 254,
+      "dag_witness": 243,
+      "exact_reference": null
+    },
+    {
+      "id": "known_B12",
+      "split": "development",
+      "class_name": "B",
+      "before": 124,
+      "witness": 113,
+      "known": 11,
+      "dag_incumbent": 124,
+      "dag_witness": 113,
+      "exact_reference": null
+    },
+    {
+      "id": "known_C01",
+      "split": "holdout",
+      "class_name": "C",
+      "before": 35,
+      "witness": 33,
+      "known": 2,
+      "dag_incumbent": 35,
+      "dag_witness": 33,
+      "exact_reference": null
+    },
+    {
+      "id": "known_C02",
+      "split": "calibration",
+      "class_name": "C",
+      "before": 118,
+      "witness": 116,
+      "known": 2,
+      "dag_incumbent": 118,
+      "dag_witness": 116,
+      "exact_reference": null
+    },
+    {
+      "id": "known_C03",
+      "split": "development",
+      "class_name": "C",
+      "before": 138,
+      "witness": 136,
+      "known": 2,
+      "dag_incumbent": 138,
+      "dag_witness": 136,
+      "exact_reference": null
+    },
+    {
+      "id": "known_C04",
+      "split": "calibration",
+      "class_name": "C",
+      "before": 196,
+      "witness": 185,
+      "known": 11,
+      "dag_incumbent": 196,
+      "dag_witness": 185,
+      "exact_reference": null
+    },
+    {
+      "id": "known_C05",
+      "split": "development",
+      "class_name": "C",
+      "before": 225,
+      "witness": 223,
+      "known": 2,
+      "dag_incumbent": 225,
+      "dag_witness": 223,
+      "exact_reference": null
+    },
+    {
+      "id": "known_C06",
+      "split": "holdout",
+      "class_name": "C",
+      "before": 290,
+      "witness": 289,
+      "known": 1,
+      "dag_incumbent": 290,
+      "dag_witness": 289,
+      "exact_reference": null
+    }
+  ],
+  "classes": {
+    "A": 6,
+    "B": 12,
+    "C": 6
+  },
+  "public_sha256": "5ef4a187d4367d5c66a6803fe14a68d406176e248f027e863945ee08262a2f2f",
+  "witnesses_sha256": "dbfcb121a449f3f8a9766ebd29e6b05b430f1ab80c7c0329543e35837f155e91"
+}

@@ -1,0 +1,118 @@
+{
+  "practice": {
+    "evaluated": 20,
+    "saved": 0,
+    "improved": 0,
+    "candidates": 26,
+    "by_puzzle": {},
+    "arms": {
+      "control": {
+        "cpu_seconds": 0.06010594800000024,
+        "improved": 0,
+        "saved": 0,
+        "candidates": 0,
+        "checkpoints": 0,
+        "reachable_checkpoints": 0,
+        "cyclic": 0,
+        "intrinsic_cycle_filtered": 0,
+        "lower_bound": 0,
+        "compiled": 0,
+        "expired": 0,
+        "accepted_moves": 0,
+        "timeout": 0,
+        "error": 0
+      },
+      "shared": {
+        "cpu_seconds": 0.5312680659999999,
+        "improved": 0,
+        "saved": 0,
+        "candidates": 26,
+        "checkpoints": 11601,
+        "reachable_checkpoints": 75,
+        "cyclic": 60,
+        "intrinsic_cycle_filtered": 3398,
+        "lower_bound": 26,
+        "compiled": 0,
+        "expired": 0,
+        "accepted_moves": 0,
+        "timeout": 0,
+        "error": 0
+      }
+    },
+    "strata": {
+      "large": {
+        "puzzles": 7,
+        "saved": 0
+      },
+      "other": {
+        "puzzles": 13,
+        "saved": 0
+      }
+    },
+    "valid": 200,
+    "subset_before": 2653,
+    "subset_after": 2653,
+    "full_final": 31366,
+    "cpu_seconds": 0.6857909090000001,
+    "max_rss_kib": 39248,
+    "output_sha256": "09b2cc0ce65a90aad9e01a83b91545429cdf97afc6521ea8c0c8b7a6b8a2d04c"
+  },
+  "scored": {
+    "evaluated": 97,
+    "saved": 0,
+    "improved": 0,
+    "candidates": 124,
+    "by_puzzle": {},
+    "arms": {
+      "control": {
+        "cpu_seconds": 0.3124038700000017,
+        "improved": 0,
+        "saved": 0,
+        "candidates": 0,
+        "checkpoints": 0,
+        "reachable_checkpoints": 0,
+        "cyclic": 0,
+        "intrinsic_cycle_filtered": 0,
+        "lower_bound": 0,
+        "compiled": 0,
+        "expired": 0,
+        "accepted_moves": 0,
+        "timeout": 0,
+        "error": 0
+      },
+      "shared": {
+        "cpu_seconds": 2.839913895000001,
+        "improved": 0,
+        "saved": 0,
+        "candidates": 124,
+        "checkpoints": 70510,
+        "reachable_checkpoints": 610,
+        "cyclic": 534,
+        "intrinsic_cycle_filtered": 10557,
+        "lower_bound": 124,
+        "compiled": 0,
+        "expired": 0,
+        "accepted_moves": 0,
+        "timeout": 0,
+        "error": 0
+      }
+    },
+    "strata": {
+      "large": {
+        "puzzles": 30,
+        "saved": 0
+      },
+      "other": {
+        "puzzles": 67,
+        "saved": 0
+      }
+    },
+    "valid": 97,
+    "subset_before": 12372,
+    "subset_after": 12372,
+    "full_final": 12372,
+    "cpu_seconds": 3.219803602,
+    "max_rss_kib": 39248,
+    "output_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8"
+  }
+}

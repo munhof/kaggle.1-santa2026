@@ -1,0 +1,23 @@
+{
+  "sealed_manifest_sha256": "e710a259fac38e293fbfd5cb4768a97ec719b454b95755d2e0352031f8a1f3b1",
+  "verified_input_count": 18,
+  "outputs_sha256": {
+    "C0.csv": "dcf6cbaf6203f046ea8bec92bda3d2a741b99657ec6627cbdc5a5d63fa29b376",
+    "C0_dags.jsonl": "6f45e47dc0ecb40491bbdca0600a0dbda46adcf24d83e84b21d7a8364aca8a6e",
+    "C0_results.jsonl": "7f7a98e7363549fe17bed6f751a6ea3315709acb3ffec654a6683c10ed5e4740",
+    "C1.csv": "dcf6cbaf6203f046ea8bec92bda3d2a741b99657ec6627cbdc5a5d63fa29b376",
+    "C1_dags.jsonl": "8fc60dc617287073ed546dda35d78c8164a8a1ebcf9244a44690c62f76020a8d",
+    "C1_results.jsonl": "95140ec815dcf696e1a4261cd12076fb0c01724519f6e7dea1841336eb13eca5",
+    "C2.csv": "62cf4135c59f5e49cc0d2a1cd166b4cb3b3f02654eccfa7a76ae707cb6e50463",
+    "C2_dags.jsonl": "343e5878222ee12e6e1d9eb26de9e8413d17c044dd64086fa990c9ca5d15f4e6",
+    "C2_results.jsonl": "cecaa5abd44999ae8ce690347e12d7a5676e1854a934b4f917a45e6d4e791a2a",
+    "C3.csv": "62cf4135c59f5e49cc0d2a1cd166b4cb3b3f02654eccfa7a76ae707cb6e50463",
+    "C3_dags.jsonl": "c5ed54767bc73eb792558d69a7344d3ea35022e0f496fd8bf5334afb9021f11c",
+    "C3_results.jsonl": "e25dfac3bbacfad44378b2c494fbe67f2f2af5f09e9fb6901951751eb76953ba",
+    "Z.csv": "dcf6cbaf6203f046ea8bec92bda3d2a741b99657ec6627cbdc5a5d63fa29b376",
+    "Z_dags.jsonl": "fe2d4a76c5a67bd2cf96895e08394b1b8df1f4ebe42a91b021c9a630571b9662",
+    "Z_results.jsonl": "e1155a88333390bd108f064a1c645e49a4c0da0678cce0b51b0365d458d8f5ea",
+    "summary.json": "a1aed343112200656131d7abe28b9393c818889d2b09cd79d7c51b510d85d3d2"
+  },
+  "note": "The original run recorded the empty manifest before writing JSON. This sidecar seals the final manifest without modifying it."
+}

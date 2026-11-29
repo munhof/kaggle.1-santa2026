@@ -1,0 +1,574 @@
+{
+  "known_cases": [
+    {
+      "id": "known_A01",
+      "split": "development",
+      "class_name": "A",
+      "before": 5,
+      "witness": 3,
+      "known": 2,
+      "dag_incumbent": 5,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 3
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 5,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 5
+        },
+        "shared_producers": 0,
+        "destination_registers": 5
+      }
+    },
+    {
+      "id": "known_A02",
+      "split": "calibration",
+      "class_name": "A",
+      "before": 6,
+      "witness": 3,
+      "known": 3,
+      "dag_incumbent": 6,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 4
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 6
+      }
+    },
+    {
+      "id": "known_A03",
+      "split": "holdout",
+      "class_name": "A",
+      "before": 7,
+      "witness": 4,
+      "known": 3,
+      "dag_incumbent": 7,
+      "dag_witness": 4,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 8
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 7
+      }
+    },
+    {
+      "id": "known_A04",
+      "split": "holdout",
+      "class_name": "A",
+      "before": 7,
+      "witness": 2,
+      "known": 5,
+      "dag_incumbent": 7,
+      "dag_witness": 2,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 1
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 7
+      }
+    },
+    {
+      "id": "known_A05",
+      "split": "calibration",
+      "class_name": "A",
+      "before": 8,
+      "witness": 3,
+      "known": 5,
+      "dag_incumbent": 8,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 3
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 8,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 8
+        },
+        "shared_producers": 0,
+        "destination_registers": 8
+      }
+    },
+    {
+      "id": "known_A06",
+      "split": "development",
+      "class_name": "A",
+      "before": 9,
+      "witness": 3,
+      "known": 6,
+      "dag_incumbent": 9,
+      "dag_witness": 3,
+      "exact_reference": {
+        "found": false,
+        "exhaustive": true,
+        "expanded": 4
+      },
+      "degradation": null,
+      "difficulty": {
+        "region_size": 9,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 9
+        },
+        "shared_producers": 0,
+        "destination_registers": 9
+      }
+    },
+    {
+      "id": "known_B01",
+      "split": "development",
+      "class_name": "B",
+      "before": 138,
+      "witness": 134,
+      "known": 4,
+      "dag_incumbent": 138,
+      "dag_witness": 134,
+      "exact_reference": null,
+      "degradation": "paired_multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 2,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 47
+      }
+    },
+    {
+      "id": "known_B02",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 51,
+      "witness": 46,
+      "known": 5,
+      "dag_incumbent": 51,
+      "dag_witness": 46,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 43
+      }
+    },
+    {
+      "id": "known_B03",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 178,
+      "witness": 174,
+      "known": 4,
+      "dag_incumbent": 178,
+      "dag_witness": 174,
+      "exact_reference": null,
+      "degradation": "paired_multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 2,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_B04",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 176,
+      "witness": 170,
+      "known": 6,
+      "dag_incumbent": 176,
+      "dag_witness": 170,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 45
+      }
+    },
+    {
+      "id": "known_B05",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 166,
+      "witness": 159,
+      "known": 7,
+      "dag_incumbent": 166,
+      "dag_witness": 159,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 8,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 8
+        },
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_B06",
+      "split": "development",
+      "class_name": "B",
+      "before": 104,
+      "witness": 98,
+      "known": 6,
+      "dag_incumbent": 104,
+      "dag_witness": 98,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B07",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 117,
+      "witness": 108,
+      "known": 9,
+      "dag_incumbent": 117,
+      "dag_witness": 108,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 10,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 10
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B08",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 142,
+      "witness": 133,
+      "known": 9,
+      "dag_incumbent": 142,
+      "dag_witness": 133,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 10,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 10
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B09",
+      "split": "development",
+      "class_name": "B",
+      "before": 149,
+      "witness": 141,
+      "known": 8,
+      "dag_incumbent": 149,
+      "dag_witness": 141,
+      "exact_reference": null,
+      "degradation": "paired_multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 10,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 10
+        },
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_B10",
+      "split": "holdout",
+      "class_name": "B",
+      "before": 112,
+      "witness": 102,
+      "known": 10,
+      "dag_incumbent": 112,
+      "dag_witness": 102,
+      "exact_reference": null,
+      "degradation": "paired_multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 12,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 12
+        },
+        "shared_producers": 0,
+        "destination_registers": 44
+      }
+    },
+    {
+      "id": "known_B11",
+      "split": "calibration",
+      "class_name": "B",
+      "before": 254,
+      "witness": 243,
+      "known": 11,
+      "dag_incumbent": 254,
+      "dag_witness": 243,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 12,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 12
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B12",
+      "split": "development",
+      "class_name": "B",
+      "before": 124,
+      "witness": 113,
+      "known": 11,
+      "dag_incumbent": 124,
+      "dag_witness": 113,
+      "exact_reference": null,
+      "degradation": "multiplicative_to_additive",
+      "difficulty": {
+        "region_size": 12,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 12
+        },
+        "shared_producers": 0,
+        "destination_registers": 45
+      }
+    },
+    {
+      "id": "known_C01",
+      "split": "holdout",
+      "class_name": "C",
+      "before": 35,
+      "witness": 33,
+      "known": 2,
+      "dag_incumbent": 35,
+      "dag_witness": 33,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 35
+      }
+    },
+    {
+      "id": "known_C02",
+      "split": "calibration",
+      "class_name": "C",
+      "before": 118,
+      "witness": 116,
+      "known": 2,
+      "dag_incumbent": 118,
+      "dag_witness": 116,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_C03",
+      "split": "development",
+      "class_name": "C",
+      "before": 138,
+      "witness": 136,
+      "known": 2,
+      "dag_incumbent": 138,
+      "dag_witness": 136,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 47
+      }
+    },
+    {
+      "id": "known_C04",
+      "split": "calibration",
+      "class_name": "C",
+      "before": 196,
+      "witness": 185,
+      "known": 11,
+      "dag_incumbent": 196,
+      "dag_witness": 185,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_C05",
+      "split": "development",
+      "class_name": "C",
+      "before": 225,
+      "witness": 223,
+      "known": 2,
+      "dag_incumbent": 225,
+      "dag_witness": 223,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_C06",
+      "split": "holdout",
+      "class_name": "C",
+      "before": 290,
+      "witness": 289,
+      "known": 1,
+      "dag_incumbent": 290,
+      "dag_witness": 289,
+      "exact_reference": null,
+      "degradation": null,
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    }
+  ],
+  "classes": {
+    "A": 6,
+    "B": 12,
+    "C": 6
+  },
+  "manifest_sha256": "f640b620909c8db46cc01906099f1f6a9c574649e9121de0bcfeb27bcc732622",
+  "source_sha256": {
+    "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/practice.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+    "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "reports/public_frontier_128182/submission.csv": "7267bb038a8866cd311d58bb963a5522ab0c45f0c96cc14c00cf196a959eecfc",
+    "reports/public_frontier_128182/sources.csv": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+    "experiments/research_coordination/runs/cycle_g8_exact01/summary.json": "c2bf455d208c8d2b4cef76373f53cec32883337e6ceb75e4f10d2280f026d57f",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/public.jsonl": "5ef4a187d4367d5c66a6803fe14a68d406176e248f027e863945ee08262a2f2f",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/witnesses.jsonl": "dbfcb121a449f3f8a9766ebd29e6b05b430f1ab80c7c0329543e35837f155e91",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/manifest.json": "2537ccf54083a5cde45d7f69723bf4b60c46b320b72849c65573ddf74062aaa7"
+  },
+  "validation_cpu_seconds": 0.24739294499999998,
+  "baseline": {
+    "practice": {
+      "ids": 200,
+      "steps": 31325
+    },
+    "scored": {
+      "ids": 97,
+      "steps": 12372
+    }
+  },
+  "blindness_scope": "public and evaluator-only files separated by protocol; no OS isolation asserted"
+}

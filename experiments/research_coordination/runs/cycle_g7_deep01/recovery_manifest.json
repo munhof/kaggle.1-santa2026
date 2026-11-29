@@ -1,0 +1,113 @@
+{
+  "run_id": "cycle_g7_deep01",
+  "recovery_dir": "experiments/research_coordination/runs/cycle_g7_deep01/recovery_gemini",
+  "recovered_by": "Gemini CLI / Antigravity Principal Research Coordinator",
+  "active_processes_at_audit": [],
+  "baselines_verified": {
+    "practice_total": 31325,
+    "scored_eligible_total": 12372,
+    "scored_eligible_count": 97,
+    "scored_historical": 128182,
+    "g7_sample_count": 12,
+    "excluded_tkm2261_count": 36,
+    "all_manifest_sha256_match": true
+  },
+  "cpu_audit_before_recovery": {
+    "t1_search_cpu_s": 270.52,
+    "t1_overhead_cpu_s": 0.881,
+    "t2_incremental_search_cpu_s": 378.345,
+    "t3_incremental_search_cpu_s": 248.897,
+    "final_48_checkpoints_search_cpu_s": 897.762,
+    "final_48_checkpoints_overhead_cpu_s": 1.338,
+    "deep_t1_binding_replay_cpu_s": 9.989,
+    "exact_continuous_control_cpu_s": 18.61,
+    "online_pilot_p0_p1_cpu_s": 40.075,
+    "total_measured_cpu_s": 967.774,
+    "nominal_budget_cpu_s": 1600.0
+  },
+  "checkpoint_audit": {
+    "total_expected": 48,
+    "total_found": 48,
+    "final_binding_mismatches": 0,
+    "t1_snapshot_binding_mismatches": 12,
+    "t2_snapshot_binding_mismatches": 12,
+    "deep_mismatch_root_cause": "checkpoint_binding() hashes all .py/.cpp files in engines/<engine>/ including test_engine.py; engines/deep/test_engine.py was modified after original T1 run. Codex archived original 12 deep checkpoints in benchmarks/t1_deep_binding_replay/ and replayed them under frozen code, achieving 12/12 binding match and byte-identical states/DAGs/best programs (validation/deep_t1_verification.json)."
+  },
+  "tasks": {
+    "T1_48_pairs": {
+      "status": "COMPLETE",
+      "evidence": "benchmarks/t1_snapshot/ (48/48) + validation/deep_t1_verification.json (12/12 binding replay verified)",
+      "notes": "270.520s search CPU, 0 physical improvements, 6,001 unique DAGs. Deep exhausted all 12/12."
+    },
+    "T2_8_promoted_pairs": {
+      "status": "COMPLETE",
+      "evidence": "benchmarks/t2/ + benchmarks/t2_snapshot/ + scheduler/policy_t2_allocations.json",
+      "notes": "+378.345s incremental CPU (648.865s cumulative), +4,717 unique DAGs, 0 physical improvements."
+    },
+    "T3_2_promoted_pairs": {
+      "status": "COMPLETE",
+      "evidence": "benchmarks/t3/results.json (exit_code=0 for both scored_0989/exact and scored_0696/shared) + checkpoints/",
+      "notes": "scored_0696/shared exhausted at 68.609s (670 unique DAGs); scored_0989/exact hit TIME_LIMIT at 300.006s (77 states, 0 DAGs). Both finished at 09:28 right before Codex stopped. Needs independent validation."
+    },
+    "exact_continuous_control_scored_0989": {
+      "status": "COMPLETE",
+      "evidence": "engines/exact/continuous/metrics.json + report.md + verification.json",
+      "notes": "Single HiGHS call proved INFEASIBLE in 18.610s CPU (vs 60s/300s partitioned TIME_LIMIT)."
+    },
+    "scheduler_p0_p1_offline_and_online": {
+      "status": "COMPLETE",
+      "evidence": "scheduler/policy_t1.json + scheduler/policy_report.md + benchmarks/online_pilot/summary.json",
+      "notes": "Offline P0 vs P1 (240s virtual each): 2,498 vs 2,876 DAGs, 0 physical gain. Online P0 vs P1 (20s each): 404 vs 667 new DAGs, 0 physical gain."
+    },
+    "unit_test_suite_verification": {
+      "status": "COMPLETE",
+      "evidence": "41/41 tests passed (38 G7 + 3 checkpoint binding regression tests)"
+    },
+    "consolidated_curves_and_events": {
+      "status": "COMPLETE",
+      "evidence": "events.jsonl, benchmarks/curves.csv, benchmarks/curves.png, summary.json"
+    },
+    "selective_inter_engine_merge": {
+      "status": "COMPLETE",
+      "evidence": "benchmarks/merge/metrics.jsonl (10 INFEASIBLE, 2 no_complementary_pair, 0.287s CPU)"
+    },
+    "independent_validation_and_portfolios": {
+      "status": "COMPLETE",
+      "evidence": "validation/recovery_final/summary.json (48/48 accepted, 10,821 DAGs validated) + portfolios/recovery_final/{scored,practice}.csv"
+    },
+    "final_g7_report": {
+      "status": "COMPLETE",
+      "evidence": "recovery_gemini/report.md"
+    }
+  },
+  "status": "COMPLETED",
+  "cpu_audit_final": {
+    "t1_search_cpu_s": 270.52,
+    "t1_overhead_cpu_s": 0.881,
+    "t2_incremental_search_cpu_s": 378.345,
+    "t3_incremental_search_cpu_s": 248.897,
+    "final_48_checkpoints_search_cpu_s": 897.762,
+    "final_48_checkpoints_overhead_cpu_s": 1.338,
+    "deep_t1_binding_replay_cpu_s": 9.989,
+    "exact_continuous_control_cpu_s": 18.61,
+    "online_pilot_p0_p1_cpu_s": 40.075,
+    "total_measured_cpu_s": 971.761,
+    "nominal_budget_cpu_s": 1600.0,
+    "selective_merge_cpu_s": 0.2874,
+    "independent_validation_cpu_s": 3.6991
+  },
+  "recovery_output_sha256": {
+    "events.jsonl": "3a520fa81ddcb8094cdf3c15e5bce68043e9774fdece7ded533d421db3d4874d",
+    "summary.json": "b3c8a50f34520d463a5a2ccb6a6140a4a38f2f24082e736a6b691abd96ae1f1a",
+    "benchmarks/curves.csv": "3b4463030cbd33fa84098831f26e8a4b1e45eb0fa8a0d4797ff4875bde6abf3e",
+    "benchmarks/curves.png": "562553c8219f9cabf3512bde0f593dc676c953bab8b13b13ecb0714593e36b5e",
+    "benchmarks/merge/metrics.jsonl": "df7c5f7f005fb1b25b78f9b59fddbb8f7e0353d99b1a7d27595773cd460fe754",
+    "benchmarks/merge/scored.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "validation/recovery_final/summary.json": "400f7fda7a2a7ab807459f1798b6748b09112f7df31ff7540f49b6acab1e190f",
+    "validation/recovery_final/report.md": "5e06f28827542678fa184a47c7722ed477479d97983065c5f1cf7b060c3cc232",
+    "portfolios/recovery_final/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "portfolios/recovery_final/practice.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "recovery_gemini/test_checkpoint_binding_regression.py": "dd9f5ccdd79cec9f05eb1f37658b823b6f5d221a6d1b73bee8db2d95e791a99b",
+    "recovery_gemini/report.md": "13e80446086da9c7a1df67dda0fbbedea524ba2aed03b711925517b0abecf276"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "practice/incremental": {
+    "valid": 16,
+    "attempted": 200,
+    "median_gap": 6.5,
+    "cpu": 0.3550023470000034,
+    "errors": {
+      "Exceeded 4096 instructions": 184
+    }
+  },
+  "practice/rings": {
+    "valid": 159,
+    "attempted": 200,
+    "median_gap": 1414,
+    "cpu": 0.6673417650000014,
+    "errors": {
+      "Exceeded 4096 instructions": 41
+    }
+  },
+  "practice/bisection": {
+    "valid": 142,
+    "attempted": 200,
+    "median_gap": 2481.5,
+    "cpu": 1.5773513120000475,
+    "errors": {
+      "Exceeded 4096 instructions": 58
+    }
+  },
+  "practice/multirings": {
+    "valid": 163,
+    "attempted": 200,
+    "median_gap": 2016,
+    "cpu": 5.6072446730000065,
+    "errors": {
+      "No valid ring candidate for target 950508132901030667: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 916885071705446: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 729010110497677120: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 816120026090166881: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 797665454552205: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 873237992325777: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 745893417771910205: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 674935494893795113: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 971089861636539: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 925786502367773: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 811750177002917517: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 958751607276494: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 844221743074733635: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 947560085575417942: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 636051366888137282: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 837390662652426593: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 870354465043280: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 758446830291087755: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 929879459475737: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 844327414118912: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 780594478705187334: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 778135972479139480: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 792898340269867212: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 923295789969061: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 759049211465592702: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 777811218416055790: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 757832546422507: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 965576132639075: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 965731400585228879: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 807851174824112213: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 881709564646682383: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 777879507677340677: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 750734232377981013: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 925922011323929: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 898172804753715088: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 937627741577359: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 807893927797484: Exceeded 4096 instructions": 1
+    }
+  },
+  "practice/bisection_reuse": {
+    "valid": 200,
+    "attempted": 200,
+    "median_gap": 1223.5,
+    "cpu": 1.465719545000034,
+    "errors": {}
+  },
+  "practice/multirings_reuse": {
+    "valid": 200,
+    "attempted": 200,
+    "median_gap": 1165.0,
+    "cpu": 3.8221474959999293,
+    "errors": {}
+  },
+  "practice/G11_macro": {
+    "valid": 200,
+    "attempted": 200,
+    "median_gap": 114.0,
+    "cpu": 19.40819560600003,
+    "errors": {}
+  },
+  "practice/G11_bidir": {
+    "valid": 200,
+    "attempted": 200,
+    "median_gap": 203.5,
+    "cpu": 11.832700179000037,
+    "errors": {}
+  },
+  "scored/incremental": {
+    "valid": 3,
+    "attempted": 15,
+    "median_gap": 7,
+    "cpu": 0.02301660399999861,
+    "errors": {
+      "Exceeded 4096 instructions": 12
+    }
+  },
+  "scored/rings": {
+    "valid": 12,
+    "attempted": 15,
+    "median_gap": 1161.5,
+    "cpu": 0.039060120999991454,
+    "errors": {
+      "Exceeded 4096 instructions": 3
+    }
+  },
+  "scored/bisection": {
+    "valid": 12,
+    "attempted": 15,
+    "median_gap": 2174.0,
+    "cpu": 0.10596875400000272,
+    "errors": {
+      "Exceeded 4096 instructions": 3
+    }
+  },
+  "scored/multirings": {
+    "valid": 13,
+    "attempted": 15,
+    "median_gap": 1478,
+    "cpu": 0.4093234339999938,
+    "errors": {
+      "No valid ring candidate for target 943722301847967826: Exceeded 4096 instructions": 1,
+      "No valid ring candidate for target 915393542641785: Exceeded 4096 instructions": 1
+    }
+  },
+  "scored/bisection_reuse": {
+    "valid": 15,
+    "attempted": 15,
+    "median_gap": 1052,
+    "cpu": 0.0961888400000106,
+    "errors": {}
+  },
+  "scored/multirings_reuse": {
+    "valid": 15,
+    "attempted": 15,
+    "median_gap": 1010,
+    "cpu": 0.2709079609999918,
+    "errors": {}
+  },
+  "scored/G11_macro": {
+    "valid": 15,
+    "attempted": 15,
+    "median_gap": 105,
+    "cpu": 1.234304112000011,
+    "errors": {}
+  },
+  "scored/G11_bidir": {
+    "valid": 15,
+    "attempted": 15,
+    "median_gap": 189,
+    "cpu": 0.7544694559999883,
+    "errors": {}
+  },
+  "cpu_seconds": 47.746342885
+}

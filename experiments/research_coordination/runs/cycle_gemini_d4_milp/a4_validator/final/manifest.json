@@ -1,0 +1,39 @@
+{
+  "python": "3.14.10",
+  "platform": "Linux-7.3.4-zen2-2-zen-x86_64-with-glibc2.44",
+  "tie_break": "minimum physical length, then lexicographic agent name",
+  "inputs_sha256": {
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_baseline.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+    "experiments/research_coordination/runs/cycle_43zo97pl/validator/expanded/combined_practice.csv": "093d414377b92f94446d434875162ebaea27a4ff6609d2cc48aead74c2f39259",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/out_practice/practice_d4_improved.csv": "bec8c244b3347f4667815f6d75db69ed2abca57bfd74c33cb9bb08ba26c5d7a9",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/out_scored/scored_d4_improved.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/arith/arith_improved.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/combined/combined_improved.csv": "9fd03252f1227029ac4c9df96fe8fa3702ff9a6001820dd1abd69bed698141c1",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/d4/d4_improved.csv": "43bf39fc70a447e73e0601c2f84dc301c3cb337b3680ab6241c0aa542f294ecc",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/prev/prev_improved.csv": "5cb4b8ed747b8b8efc05e586970f8d238e7b9dcb449018459aef4e011b3758ae",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/arith/arith_improved.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/combined/combined_improved.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/d4/d4_improved.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/prev/prev_improved.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/out_practice/practice_arith_improved.csv": "093d414377b92f94446d434875162ebaea27a4ff6609d2cc48aead74c2f39259",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/out_scored/scored_arith_improved.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "reports/public_frontier_128182/sources.csv": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a"
+  },
+  "code_sha256": {
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a4_validator/validate_gemini_cycle.py": "9cd0b6446083431e9ea6d5fa5553338b735edb5925ce73dfbd5c10fe6e2dad9a",
+    "validate_submission.py": "abda9239698722c40313898bf75ff204f292a4dff0ef79dad74b1eccbd7e4931",
+    "scripts/validate_submission.py": "9ecf6439925183e5f0a534cf9398d38599b4d3b206e59c87795eff55df219339",
+    "elf_calculator/constructors/elf_baselines.py": "c52bf54f71551574d64be3bbb198217fc87608c3aaa6e1df0cb3d833a1565af4",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a4_validator/test_validator.py": "b4a9ff2081f00a26ab92d15ce02d068eb69fbf83624ccfe3c4ec18706123e878"
+  },
+  "outputs_sha256": {
+    "combined_practice.csv": "09a902a443e5faa5e39e08119e6116a46a0ad936d19b2c55eddba8cafa6faff1",
+    "combined_scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "savings_by_id.csv": "e836fb14f89c445f55d82af3b36eeca95a448d7a648d6d17a3931bf34ab296d0",
+    "validation_summary.json": "8ce253068cb158b208cf36fc4e577ef4d6de209f09e01d51afe3d2b9a4ebf307",
+    "replay_events.jsonl": "938f52c076c3969f17980d9e99fa4ae6e1813cfede94a28079c4b2b8b391615d",
+    "validation_report.md": "92742a4fdffc76de6811f282f736afac34210f506a06bdb0434bed28a7900371"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manifest_sha256": "8a56b1868a21bfb0b3e93f762b91d07e94a0d98d8710da056f46e83cd952bc8b",
+  "replica_manifest_sha256": "6c799b8c0ada610f5fe2103efffd8cb346fdf138784924561d03c0b40f57855b",
+  "checked_input_hashes": 66,
+  "checked_code_hashes": 7,
+  "checked_outputs_hashes": 18,
+  "byte_identical": [
+    "practice_C0.csv",
+    "practice_C1.csv",
+    "practice_C2.csv",
+    "practice_C3.csv",
+    "practice_Z.csv",
+    "practice_best.csv",
+    "savings_by_puzzle.csv",
+    "scored_C0.csv",
+    "scored_C1.csv",
+    "scored_C2.csv",
+    "scored_C3.csv",
+    "scored_Z.csv",
+    "scored_best.csv",
+    "audit.jsonl",
+    "practice_certified_dags.jsonl",
+    "scored_certified_dags.jsonl"
+  ],
+  "scoped_tests_passed": 12,
+  "practice_replay": [
+    200,
+    31325
+  ],
+  "scored_replay": [
+    97,
+    12372
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "dataset": "scored",
+  "puzzles_csv": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv",
+  "puzzles_sha256": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+  "baseline_csv": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_baseline.csv",
+  "baseline_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+  "provenance": {
+    "verified": true,
+    "manifest_path": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/manifest.json",
+    "excluded_source": "tkm2261",
+    "excluded_count": 36,
+    "excluded_ids_found_in_cohorts": 0,
+    "sha256": {
+      "reports/public_frontier_128182/sources.csv": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+      "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+      "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/validator/final/practice_best.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+      "experiments/research_coordination/runs/cycle_43zo97pl/practice_ids.json": "50970dad0311d8bbf57d18958e3d37b07115e4558b8a643413b60ceae566007b",
+      "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+      "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_baseline.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_ids.json": "55507e665c8e57f1b866eb468c105b979794fefa13f679680a7d9c6018029c07"
+    },
+    "cohorts": {
+      "practice": {
+        "puzzles_count": 200,
+        "baseline_count": 200,
+        "selected_count": 20,
+        "excluded_found": 0
+      },
+      "scored": {
+        "puzzles_count": 97,
+        "baseline_count": 97,
+        "selected_count": 97,
+        "excluded_found": 0
+      }
+    }
+  },
+  "baseline_total_instructions": 12372,
+  "best_total_instructions": 12372,
+  "total_saved": 0,
+  "improved_count": 0,
+  "arms": {
+    "B0": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/scored/B0.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/scored/scored_B0.csv",
+      "output_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "total_instructions": 12372,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    },
+    "B1": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/scored/B1.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/scored/scored_B1.csv",
+      "output_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "total_instructions": 12372,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    },
+    "B2": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/scored/B2.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/scored/scored_B2.csv",
+      "output_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "total_instructions": 12372,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    },
+    "B3": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/scored/B3.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/scored/scored_B3.csv",
+      "output_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "total_instructions": 12372,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    },
+    "B4": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/scored/B4.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/scored/scored_B4.csv",
+      "output_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "total_instructions": 12372,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    }
+  },
+  "best": {
+    "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/scored/scored_best.csv",
+    "output_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "total_instructions": 12372,
+    "saved": 0,
+    "improved": 0,
+    "external_replay": {
+      "command": [
+        "/usr/bin/python3",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/validate_submission.py",
+        "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/scored/scored_best.csv",
+        "--puzzles",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv"
+      ],
+      "returncode": 0,
+      "stdout": "97 programas válidos, 12372 instrucciones",
+      "stderr": ""
+    }
+  },
+  "output_sha256": {
+    "scored_B0.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "scored_B1.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "scored_B2.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "scored_B3.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "scored_B4.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "scored_best.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8"
+  },
+  "improved_puzzles": {},
+  "savings_by_puzzle": {
+    "scored_0002": {
+      "baseline_steps": 237,
+      "final_steps": 237,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0014": {
+      "baseline_steps": 24,
+      "final_steps": 24,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0057": {
+      "baseline_steps": 207,
+      "final_steps": 207,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0068": {
+      "baseline_steps": 115,
+      "final_steps": 115,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0073": {
+      "baseline_steps": 111,
+      "final_steps": 111,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0080": {
+      "baseline_steps": 140,
+      "final_steps": 140,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0100": {
+      "baseline_steps": 116,
+      "final_steps": 116,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0115": {
+      "baseline_steps": 198,
+      "final_steps": 198,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0116": {
+      "baseline_steps": 81,
+      "final_steps": 81,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0118": {
+      "baseline_steps": 101,
+      "final_steps": 101,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0131": {
+      "baseline_steps": 89,
+      "final_steps": 89,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0137": {
+      "baseline_steps": 49,
+      "final_steps": 49,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0148": {
+      "baseline_steps": 163,
+      "final_steps": 163,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0156": {
+      "baseline_steps": 109,
+      "final_steps": 109,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0159": {
+      "baseline_steps": 208,
+      "final_steps": 208,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0169": {
+      "baseline_steps": 94,
+      "final_steps": 94,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0175": {
+      "baseline_steps": 89,
+      "final_steps": 89,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0177": {
+      "baseline_steps": 103,
+      "final_steps": 103,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0205": {
+      "baseline_steps": 126,
+      "final_steps": 126,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0214": {
+      "baseline_steps": 124,
+      "final_steps": 124,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0215": {
+      "baseline_steps": 157,
+      "final_steps": 157,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0221": {
+      "baseline_steps": 34,
+      "final_steps": 34,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0229": {
+      "baseline_steps": 138,
+      "final_steps": 138,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0233": {
+      "baseline_steps": 32,
+      "final_steps": 32,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0236": {
+      "baseline_steps": 102,
+      "final_steps": 102,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0248": {
+      "baseline_steps": 166,
+      "final_steps": 166,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0256": {
+      "baseline_steps": 79,
+      "final_steps": 79,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0263": {
+      "baseline_steps": 208,
+      "final_steps": 208,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0264": {
+      "baseline_steps": 193,
+      "final_steps": 193,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0279": {
+      "baseline_steps": 253,
+      "final_steps": 253,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0281": {
+      "baseline_steps": 173,
+      "final_steps": 173,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0286": {
+      "baseline_steps": 108,
+      "final_steps": 108,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0313": {
+      "baseline_steps": 166,
+      "final_steps": 166,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0332": {
+      "baseline_steps": 136,
+      "final_steps": 136,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0334": {
+      "baseline_steps": 213,
+      "final_steps": 213,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0338": {
+      "baseline_steps": 173,
+      "final_steps": 173,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0349": {
+      "baseline_steps": 164,
+      "final_steps": 164,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0359": {
+      "baseline_steps": 104,
+      "final_steps": 104,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0410": {
+      "baseline_steps": 174,
+      "final_steps": 174,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0427": {
+      "baseline_steps": 114,
+      "final_steps": 114,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0441": {
+      "baseline_steps": 167,
+      "final_steps": 167,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0445": {
+      "baseline_steps": 227,
+      "final_steps": 227,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0451": {
+      "baseline_steps": 110,
+      "final_steps": 110,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0479": {
+      "baseline_steps": 111,
+      "final_steps": 111,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0481": {
+      "baseline_steps": 173,
+      "final_steps": 173,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0493": {
+      "baseline_steps": 216,
+      "final_steps": 216,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0496": {
+      "baseline_steps": 104,
+      "final_steps": 104,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0501": {
+      "baseline_steps": 107,
+      "final_steps": 107,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0514": {
+      "baseline_steps": 202,
+      "final_steps": 202,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0532": {
+      "baseline_steps": 73,
+      "final_steps": 73,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0534": {
+      "baseline_steps": 104,
+      "final_steps": 104,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0540": {
+      "baseline_steps": 163,
+      "final_steps": 163,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0545": {
+      "baseline_steps": 103,
+      "final_steps": 103,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0550": {
+      "baseline_steps": 87,
+      "final_steps": 87,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0551": {
+      "baseline_steps": 166,
+      "final_steps": 166,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0558": {
+      "baseline_steps": 107,
+      "final_steps": 107,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0569": {
+      "baseline_steps": 110,
+      "final_steps": 110,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0587": {
+      "baseline_steps": 142,
+      "final_steps": 142,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0630": {
+      "baseline_steps": 25,
+      "final_steps": 25,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0636": {
+      "baseline_steps": 243,
+      "final_steps": 243,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0638": {
+      "baseline_steps": 262,
+      "final_steps": 262,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0654": {
+      "baseline_steps": 30,
+      "final_steps": 30,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0663": {
+      "baseline_steps": 174,
+      "final_steps": 174,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0664": {
+      "baseline_steps": 202,
+      "final_steps": 202,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0666": {
+      "baseline_steps": 145,
+      "final_steps": 145,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0679": {
+      "baseline_steps": 105,
+      "final_steps": 105,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0682": {
+      "baseline_steps": 252,
+      "final_steps": 252,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0696": {
+      "baseline_steps": 73,
+      "final_steps": 73,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0716": {
+      "baseline_steps": 110,
+      "final_steps": 110,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0731": {
+      "baseline_steps": 119,
+      "final_steps": 119,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0740": {
+      "baseline_steps": 125,
+      "final_steps": 125,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0755": {
+      "baseline_steps": 91,
+      "final_steps": 91,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0767": {
+      "baseline_steps": 100,
+      "final_steps": 100,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0769": {
+      "baseline_steps": 95,
+      "final_steps": 95,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0777": {
+      "baseline_steps": 34,
+      "final_steps": 34,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0782": {
+      "baseline_steps": 146,
+      "final_steps": 146,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0784": {
+      "baseline_steps": 214,
+      "final_steps": 214,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0786": {
+      "baseline_steps": 236,
+      "final_steps": 236,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0798": {
+      "baseline_steps": 2,
+      "final_steps": 2,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0812": {
+      "baseline_steps": 98,
+      "final_steps": 98,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0843": {
+      "baseline_steps": 137,
+      "final_steps": 137,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0871": {
+      "baseline_steps": 104,
+      "final_steps": 104,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0876": {
+      "baseline_steps": 193,
+      "final_steps": 193,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0880": {
+      "baseline_steps": 32,
+      "final_steps": 32,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0883": {
+      "baseline_steps": 7,
+      "final_steps": 7,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0884": {
+      "baseline_steps": 102,
+      "final_steps": 102,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0887": {
+      "baseline_steps": 3,
+      "final_steps": 3,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0927": {
+      "baseline_steps": 118,
+      "final_steps": 118,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0938": {
+      "baseline_steps": 99,
+      "final_steps": 99,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0940": {
+      "baseline_steps": 114,
+      "final_steps": 114,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0946": {
+      "baseline_steps": 204,
+      "final_steps": 204,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0952": {
+      "baseline_steps": 203,
+      "final_steps": 203,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0957": {
+      "baseline_steps": 26,
+      "final_steps": 26,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0973": {
+      "baseline_steps": 100,
+      "final_steps": 100,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0981": {
+      "baseline_steps": 25,
+      "final_steps": 25,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0989": {
+      "baseline_steps": 77,
+      "final_steps": 77,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "scored_0996": {
+      "baseline_steps": 104,
+      "final_steps": 104,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    }
+  }
+}

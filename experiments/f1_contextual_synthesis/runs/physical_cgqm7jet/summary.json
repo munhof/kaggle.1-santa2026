@@ -1,0 +1,227 @@
+{
+  "recovered": 317,
+  "missing": [],
+  "physical": 311,
+  "noncontiguous": 159,
+  "noncontiguous_proved": 153,
+  "with_external": 295,
+  "external_occurrences": 6721,
+  "contracts_unique": 2163,
+  "improved_unique": 0,
+  "improved_regions": 0,
+  "converted_unique": 0,
+  "compile_cpu": 0,
+  "valid_schedules": 0,
+  "ranking_cpu": {
+    "Random": 0.004200972999999997,
+    "Guided": 0.04577990600000126
+  },
+  "arms": {
+    "Random": {
+      "contracts": 1344,
+      "outcomes": {
+        "OPTIMAL": 1344
+      },
+      "expanded": 6057,
+      "bfs_cpu": 0.12988798299999965,
+      "converted": 0,
+      "compilation_cpu_standalone": 0,
+      "total": 31656,
+      "saved": 0,
+      "improved": 0,
+      "replay_ids": 200,
+      "sha256": "2e4fdf307811b2e0441a2a7c2a6d8cc0da13b125bb2b47c3f74d5ddc339e776d"
+    },
+    "Guided": {
+      "contracts": 1344,
+      "outcomes": {
+        "OPTIMAL": 1344
+      },
+      "expanded": 6035,
+      "bfs_cpu": 0.13413342800000205,
+      "converted": 0,
+      "compilation_cpu_standalone": 0,
+      "total": 31656,
+      "saved": 0,
+      "improved": 0,
+      "replay_ids": 200,
+      "sha256": "2e4fdf307811b2e0441a2a7c2a6d8cc0da13b125bb2b47c3f74d5ddc339e776d"
+    },
+    "combined": {
+      "total": 31656,
+      "saved": 0,
+      "improved": 0,
+      "replay_ids": 200,
+      "sha256": "2e4fdf307811b2e0441a2a7c2a6d8cc0da13b125bb2b47c3f74d5ddc339e776d"
+    }
+  },
+  "by_size": {
+    "3": {
+      "regions": 272,
+      "Random": {
+        "OPTIMAL": 1169
+      },
+      "Guided": {
+        "OPTIMAL": 1169
+      }
+    },
+    "4\u20135": {
+      "regions": 45,
+      "Random": {
+        "OPTIMAL": 175
+      },
+      "Guided": {
+        "OPTIMAL": 175
+      }
+    },
+    "6\u20138": {
+      "regions": 0,
+      "Random": {},
+      "Guided": {}
+    }
+  },
+  "per_puzzle": [
+    {
+      "puzzle": "practice_0005",
+      "original": 199,
+      "Random": 199,
+      "Guided": 199,
+      "combined": 199
+    },
+    {
+      "puzzle": "practice_0116",
+      "original": 60,
+      "Random": 60,
+      "Guided": 60,
+      "combined": 60
+    },
+    {
+      "puzzle": "practice_0076",
+      "original": 291,
+      "Random": 291,
+      "Guided": 291,
+      "combined": 291
+    },
+    {
+      "puzzle": "practice_0057",
+      "original": 226,
+      "Random": 226,
+      "Guided": 226,
+      "combined": 226
+    },
+    {
+      "puzzle": "practice_0118",
+      "original": 35,
+      "Random": 35,
+      "Guided": 35,
+      "combined": 35
+    },
+    {
+      "puzzle": "practice_0044",
+      "original": 195,
+      "Random": 195,
+      "Guided": 195,
+      "combined": 195
+    },
+    {
+      "puzzle": "practice_0035",
+      "original": 235,
+      "Random": 235,
+      "Guided": 235,
+      "combined": 235
+    },
+    {
+      "puzzle": "practice_0078",
+      "original": 241,
+      "Random": 241,
+      "Guided": 241,
+      "combined": 241
+    },
+    {
+      "puzzle": "practice_0099",
+      "original": 123,
+      "Random": 123,
+      "Guided": 123,
+      "combined": 123
+    },
+    {
+      "puzzle": "practice_0109",
+      "original": 130,
+      "Random": 130,
+      "Guided": 130,
+      "combined": 130
+    },
+    {
+      "puzzle": "practice_0030",
+      "original": 131,
+      "Random": 131,
+      "Guided": 131,
+      "combined": 131
+    },
+    {
+      "puzzle": "practice_0066",
+      "original": 101,
+      "Random": 101,
+      "Guided": 101,
+      "combined": 101
+    },
+    {
+      "puzzle": "practice_0042",
+      "original": 154,
+      "Random": 154,
+      "Guided": 154,
+      "combined": 154
+    },
+    {
+      "puzzle": "practice_0016",
+      "original": 204,
+      "Random": 204,
+      "Guided": 204,
+      "combined": 204
+    },
+    {
+      "puzzle": "practice_0143",
+      "original": 138,
+      "Random": 138,
+      "Guided": 138,
+      "combined": 138
+    },
+    {
+      "puzzle": "practice_0158",
+      "original": 203,
+      "Random": 203,
+      "Guided": 203,
+      "combined": 203
+    },
+    {
+      "puzzle": "practice_0039",
+      "original": 6,
+      "Random": 6,
+      "Guided": 6,
+      "combined": 6
+    },
+    {
+      "puzzle": "practice_0125",
+      "original": 3,
+      "Random": 3,
+      "Guided": 3,
+      "combined": 3
+    },
+    {
+      "puzzle": "practice_0051",
+      "original": 5,
+      "Random": 5,
+      "Guided": 5,
+      "combined": 5
+    },
+    {
+      "puzzle": "practice_0072",
+      "original": 5,
+      "Random": 5,
+      "Guided": 5,
+      "combined": 5
+    }
+  ],
+  "cpu_total": 0.8480378879999999,
+  "top_values": []
+}

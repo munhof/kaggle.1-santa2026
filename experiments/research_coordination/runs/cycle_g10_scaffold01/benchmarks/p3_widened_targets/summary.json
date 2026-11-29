@@ -1,0 +1,12 @@
+{
+  "total_widened_contracts": 364,
+  "evaluated": 364,
+  "statuses": {
+    "UNSAT": 364
+  },
+  "cpu_seconds": 2.094,
+  "structural_hits": 0,
+  "structural_hit_details": [],
+  "physical_hits": 0,
+  "physical_hit_ids": []
+}

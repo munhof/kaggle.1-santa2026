@@ -1,0 +1,806 @@
+{
+  "campaign": "Competitive Solver v2.1 \u2014 Contract Selection & Budget Scaling",
+  "scope": {
+    "eligible_scored_puzzles": 97,
+    "tkm2261_excluded": 36,
+    "historical_scored_reference": 128182
+  },
+  "cpu_accounting": {
+    "global_cap_seconds": 1200.0,
+    "stage_caps_seconds": {
+      "E0": 100.0,
+      "E1": 150.0,
+      "E2": 550.0,
+      "E3": 300.0,
+      "E4": 100.0
+    },
+    "by_stage_seconds": {
+      "E0": 43.0707,
+      "E1": 29.3186,
+      "E2": 236.4793,
+      "E3": 37.3278,
+      "E4": 0.0042
+    },
+    "total_cpu_seconds": 346.2006,
+    "synthesis_eval_cpu_seconds": 301.125,
+    "cpu_per_unique_contract_s": 0.03011,
+    "cpu_per_physical_improvement_s": null,
+    "physical_saved_per_cpu_hour": 0.0
+  },
+  "aggregate_metrics": {
+    "contracts_enumerated_unions": 2666566,
+    "contracts_unique_in_bank": 10585,
+    "total_evaluation_runs": 10056,
+    "unique_contracts_evaluated": 10000,
+    "coverage_pct_of_bank": 94.47,
+    "puzzles_covered": 96,
+    "structural_improvements_total": 0,
+    "physical_improvements_total": 0,
+    "m2_integration": {
+      "puzzles_attempted": 0,
+      "total_m2_physical_saved": 0,
+      "cpu_seconds": 0.0,
+      "details": []
+    },
+    "status_by_engine": {
+      "bound": {
+        "UNSAT": 1261
+      },
+      "v2_cached_exact": {
+        "UNSAT": 405
+      },
+      "mitm+exact": {
+        "UNSAT": 3515
+      },
+      "mitm+exact+beam": {
+        "TIME_LIMIT": 1389
+      },
+      "mitm": {
+        "UNSAT": 800
+      },
+      "mitm+beam": {
+        "UNKNOWN": 2686
+      }
+    },
+    "by_boundary_type": {
+      "flex_anchors": {
+        "evaluations": 2459,
+        "SAT": 0,
+        "UNSAT": 1243,
+        "UNKNOWN": 1174,
+        "TIME_LIMIT": 42
+      },
+      "flex_backward_pull": {
+        "evaluations": 1299,
+        "SAT": 0,
+        "UNSAT": 701,
+        "UNKNOWN": 243,
+        "TIME_LIMIT": 355
+      },
+      "flex_forward_pull": {
+        "evaluations": 1384,
+        "SAT": 0,
+        "UNSAT": 521,
+        "UNKNOWN": 469,
+        "TIME_LIMIT": 394
+      },
+      "fixed": {
+        "evaluations": 4087,
+        "SAT": 0,
+        "UNSAT": 3378,
+        "UNKNOWN": 124,
+        "TIME_LIMIT": 585
+      },
+      "flex_combined": {
+        "evaluations": 827,
+        "SAT": 0,
+        "UNSAT": 138,
+        "UNKNOWN": 676,
+        "TIME_LIMIT": 13
+      }
+    },
+    "by_family": {
+      "independent": {
+        "unique_contracts_evaluated": 2467,
+        "SAT": 0,
+        "UNSAT": 2002,
+        "UNKNOWN": 350,
+        "TIME_LIMIT": 115,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 31.7481,
+        "unique_puzzles": 25
+      },
+      "mixed": {
+        "unique_contracts_evaluated": 2150,
+        "SAT": 0,
+        "UNSAT": 1358,
+        "UNKNOWN": 537,
+        "TIME_LIMIT": 255,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 66.2608,
+        "unique_puzzles": 20
+      },
+      "multiplicative": {
+        "unique_contracts_evaluated": 2465,
+        "SAT": 0,
+        "UNSAT": 1303,
+        "UNKNOWN": 764,
+        "TIME_LIMIT": 398,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 78.8707,
+        "unique_puzzles": 23
+      },
+      "shared": {
+        "unique_contracts_evaluated": 2869,
+        "SAT": 0,
+        "UNSAT": 1269,
+        "UNKNOWN": 1031,
+        "TIME_LIMIT": 569,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 126.9009,
+        "unique_puzzles": 26
+      },
+      "tiny": {
+        "unique_contracts_evaluated": 49,
+        "SAT": 0,
+        "UNSAT": 49,
+        "UNKNOWN": 0,
+        "TIME_LIMIT": 0,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 0.1198,
+        "unique_puzzles": 2
+      }
+    }
+  },
+  "e1_ranking_pilot": {
+    "stage": "E1_pilot",
+    "budget_tier": "T0",
+    "per_ranking_quota": 240,
+    "unique_contracts_in_pilot_union": 1111,
+    "unique_contracts_evaluated": 1111,
+    "stage_cpu_seconds": 29.3186,
+    "by_ranking": {
+      "R0": {
+        "cohort_evaluated": 240,
+        "unique_only_contracts": 212,
+        "unique_puzzles": 96,
+        "cached_v2_unsat": 7,
+        "status_counts": {
+          "UNSAT": 149,
+          "UNKNOWN": 66,
+          "TIME_LIMIT": 25
+        },
+        "proof_scope_counts": {
+          "regional_exact_bound": 38,
+          "regional_exact_g9": 88,
+          "heuristic_exhausted": 66,
+          "regional_exact_forced_closure": 23,
+          "incomplete_time_limit": 25
+        },
+        "lb_tightened_count": 136,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "new_producers_selected": 0,
+        "attributed_cpu_seconds": 5.5501
+      },
+      "R1": {
+        "cohort_evaluated": 240,
+        "unique_only_contracts": 175,
+        "unique_puzzles": 96,
+        "cached_v2_unsat": 13,
+        "status_counts": {
+          "UNSAT": 191,
+          "TIME_LIMIT": 26,
+          "UNKNOWN": 23
+        },
+        "proof_scope_counts": {
+          "regional_exact_forced_closure": 64,
+          "regional_exact_bound": 67,
+          "incomplete_time_limit": 26,
+          "regional_exact_g9": 60,
+          "heuristic_exhausted": 23
+        },
+        "lb_tightened_count": 150,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "new_producers_selected": 0,
+        "attributed_cpu_seconds": 4.6376
+      },
+      "R2": {
+        "cohort_evaluated": 240,
+        "unique_only_contracts": 188,
+        "unique_puzzles": 96,
+        "cached_v2_unsat": 8,
+        "status_counts": {
+          "UNSAT": 205,
+          "UNKNOWN": 18,
+          "TIME_LIMIT": 17
+        },
+        "proof_scope_counts": {
+          "regional_exact_g9": 61,
+          "regional_exact_forced_closure": 49,
+          "regional_exact_bound": 95,
+          "heuristic_exhausted": 18,
+          "incomplete_time_limit": 17
+        },
+        "lb_tightened_count": 127,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "new_producers_selected": 0,
+        "attributed_cpu_seconds": 3.3451
+      },
+      "R3": {
+        "cohort_evaluated": 240,
+        "unique_only_contracts": 225,
+        "unique_puzzles": 96,
+        "cached_v2_unsat": 3,
+        "status_counts": {
+          "TIME_LIMIT": 67,
+          "UNKNOWN": 122,
+          "UNSAT": 51
+        },
+        "proof_scope_counts": {
+          "incomplete_time_limit": 67,
+          "heuristic_exhausted": 122,
+          "regional_exact_g9": 50,
+          "regional_exact_forced_closure": 1
+        },
+        "lb_tightened_count": 118,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "new_producers_selected": 0,
+        "attributed_cpu_seconds": 14.4514
+      },
+      "R4": {
+        "cohort_evaluated": 240,
+        "unique_only_contracts": 230,
+        "unique_puzzles": 96,
+        "cached_v2_unsat": 8,
+        "status_counts": {
+          "UNSAT": 83,
+          "UNKNOWN": 156,
+          "TIME_LIMIT": 1
+        },
+        "proof_scope_counts": {
+          "regional_exact_g9": 72,
+          "heuristic_exhausted": 156,
+          "regional_exact_forced_closure": 8,
+          "regional_exact_bound": 3,
+          "incomplete_time_limit": 1
+        },
+        "lb_tightened_count": 81,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "new_producers_selected": 0,
+        "attributed_cpu_seconds": 2.7933
+      }
+    }
+  },
+  "e2_coverage_scaling": {
+    "stage": "E2_coverage",
+    "budget_tier": "T0",
+    "e2_new_unique_evaluated": 8889,
+    "total_unique_evaluated": 10000,
+    "coverage_pct": 94.47,
+    "puzzles_covered": 96,
+    "stage_cpu_seconds": 236.4793,
+    "physical_saved": 0,
+    "milestones_reached": [
+      2000,
+      3000,
+      4000,
+      5000,
+      7500,
+      10000
+    ]
+  },
+  "e2_curve": [
+    {
+      "label": "E2_start",
+      "unique_contracts_evaluated": 1111,
+      "coverage_pct": 10.5,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 72.39,
+      "e2_cpu_seconds": 0.001,
+      "status_counts": {
+        "UNSAT": 613,
+        "TIME_LIMIT": 129,
+        "UNKNOWN": 369
+      }
+    },
+    {
+      "label": "step_1611",
+      "unique_contracts_evaluated": 1611,
+      "coverage_pct": 15.22,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 84.342,
+      "e2_cpu_seconds": 11.952,
+      "status_counts": {
+        "UNSAT": 905,
+        "TIME_LIMIT": 181,
+        "UNKNOWN": 525
+      }
+    },
+    {
+      "label": "milestone_2000",
+      "unique_contracts_evaluated": 2000,
+      "coverage_pct": 18.89,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 95.177,
+      "e2_cpu_seconds": 22.788,
+      "status_counts": {
+        "UNSAT": 1116,
+        "TIME_LIMIT": 237,
+        "UNKNOWN": 647
+      }
+    },
+    {
+      "label": "step_2111",
+      "unique_contracts_evaluated": 2111,
+      "coverage_pct": 19.94,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 98.532,
+      "e2_cpu_seconds": 26.143,
+      "status_counts": {
+        "UNSAT": 1177,
+        "TIME_LIMIT": 255,
+        "UNKNOWN": 679
+      }
+    },
+    {
+      "label": "step_2611",
+      "unique_contracts_evaluated": 2611,
+      "coverage_pct": 24.67,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 111.346,
+      "e2_cpu_seconds": 38.956,
+      "status_counts": {
+        "UNSAT": 1468,
+        "TIME_LIMIT": 315,
+        "UNKNOWN": 828
+      }
+    },
+    {
+      "label": "milestone_3000",
+      "unique_contracts_evaluated": 3000,
+      "coverage_pct": 28.34,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 120.669,
+      "e2_cpu_seconds": 48.28,
+      "status_counts": {
+        "UNSAT": 1701,
+        "TIME_LIMIT": 356,
+        "UNKNOWN": 943
+      }
+    },
+    {
+      "label": "step_3111",
+      "unique_contracts_evaluated": 3111,
+      "coverage_pct": 29.39,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 124.011,
+      "e2_cpu_seconds": 51.622,
+      "status_counts": {
+        "UNSAT": 1764,
+        "TIME_LIMIT": 374,
+        "UNKNOWN": 973
+      }
+    },
+    {
+      "label": "step_3611",
+      "unique_contracts_evaluated": 3611,
+      "coverage_pct": 34.11,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 136.932,
+      "e2_cpu_seconds": 64.543,
+      "status_counts": {
+        "UNSAT": 2051,
+        "TIME_LIMIT": 435,
+        "UNKNOWN": 1125
+      }
+    },
+    {
+      "label": "milestone_4000",
+      "unique_contracts_evaluated": 4000,
+      "coverage_pct": 37.79,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 146.662,
+      "e2_cpu_seconds": 74.273,
+      "status_counts": {
+        "UNSAT": 2285,
+        "TIME_LIMIT": 483,
+        "UNKNOWN": 1232
+      }
+    },
+    {
+      "label": "step_4111",
+      "unique_contracts_evaluated": 4111,
+      "coverage_pct": 38.84,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 149.481,
+      "e2_cpu_seconds": 77.092,
+      "status_counts": {
+        "UNSAT": 2353,
+        "TIME_LIMIT": 497,
+        "UNKNOWN": 1261
+      }
+    },
+    {
+      "label": "step_4611",
+      "unique_contracts_evaluated": 4611,
+      "coverage_pct": 43.56,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 162.162,
+      "e2_cpu_seconds": 89.773,
+      "status_counts": {
+        "UNSAT": 2638,
+        "TIME_LIMIT": 561,
+        "UNKNOWN": 1412
+      }
+    },
+    {
+      "label": "milestone_5000",
+      "unique_contracts_evaluated": 5000,
+      "coverage_pct": 47.24,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 172.869,
+      "e2_cpu_seconds": 100.479,
+      "status_counts": {
+        "UNSAT": 2865,
+        "TIME_LIMIT": 621,
+        "UNKNOWN": 1514
+      }
+    },
+    {
+      "label": "step_5111",
+      "unique_contracts_evaluated": 5111,
+      "coverage_pct": 48.29,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 175.723,
+      "e2_cpu_seconds": 103.334,
+      "status_counts": {
+        "UNSAT": 2931,
+        "TIME_LIMIT": 635,
+        "UNKNOWN": 1545
+      }
+    },
+    {
+      "label": "step_5611",
+      "unique_contracts_evaluated": 5611,
+      "coverage_pct": 53.01,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 189.166,
+      "e2_cpu_seconds": 116.776,
+      "status_counts": {
+        "UNSAT": 3216,
+        "TIME_LIMIT": 710,
+        "UNKNOWN": 1685
+      }
+    },
+    {
+      "label": "step_6111",
+      "unique_contracts_evaluated": 6111,
+      "coverage_pct": 57.73,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 201.961,
+      "e2_cpu_seconds": 129.571,
+      "status_counts": {
+        "UNSAT": 3506,
+        "TIME_LIMIT": 771,
+        "UNKNOWN": 1834
+      }
+    },
+    {
+      "label": "step_6611",
+      "unique_contracts_evaluated": 6611,
+      "coverage_pct": 62.46,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 215.269,
+      "e2_cpu_seconds": 142.88,
+      "status_counts": {
+        "UNSAT": 3818,
+        "TIME_LIMIT": 843,
+        "UNKNOWN": 1950
+      }
+    },
+    {
+      "label": "step_7111",
+      "unique_contracts_evaluated": 7111,
+      "coverage_pct": 67.18,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 227.626,
+      "e2_cpu_seconds": 155.236,
+      "status_counts": {
+        "UNSAT": 4129,
+        "TIME_LIMIT": 903,
+        "UNKNOWN": 2079
+      }
+    },
+    {
+      "label": "milestone_7500",
+      "unique_contracts_evaluated": 7500,
+      "coverage_pct": 70.85,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 239.022,
+      "e2_cpu_seconds": 166.633,
+      "status_counts": {
+        "UNSAT": 4353,
+        "TIME_LIMIT": 967,
+        "UNKNOWN": 2180
+      }
+    },
+    {
+      "label": "step_7611",
+      "unique_contracts_evaluated": 7611,
+      "coverage_pct": 71.9,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 241.919,
+      "e2_cpu_seconds": 169.53,
+      "status_counts": {
+        "UNSAT": 4424,
+        "TIME_LIMIT": 983,
+        "UNKNOWN": 2204
+      }
+    },
+    {
+      "label": "step_8111",
+      "unique_contracts_evaluated": 8111,
+      "coverage_pct": 76.63,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 256.186,
+      "e2_cpu_seconds": 183.797,
+      "status_counts": {
+        "UNSAT": 4732,
+        "TIME_LIMIT": 1064,
+        "UNKNOWN": 2315
+      }
+    },
+    {
+      "label": "step_8611",
+      "unique_contracts_evaluated": 8611,
+      "coverage_pct": 81.35,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 268.263,
+      "e2_cpu_seconds": 195.874,
+      "status_counts": {
+        "UNSAT": 5066,
+        "TIME_LIMIT": 1130,
+        "UNKNOWN": 2415
+      }
+    },
+    {
+      "label": "step_9111",
+      "unique_contracts_evaluated": 9111,
+      "coverage_pct": 86.07,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 281.697,
+      "e2_cpu_seconds": 209.308,
+      "status_counts": {
+        "UNSAT": 5395,
+        "TIME_LIMIT": 1205,
+        "UNKNOWN": 2511
+      }
+    },
+    {
+      "label": "step_9611",
+      "unique_contracts_evaluated": 9611,
+      "coverage_pct": 90.8,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 296.577,
+      "e2_cpu_seconds": 224.188,
+      "status_counts": {
+        "UNSAT": 5713,
+        "TIME_LIMIT": 1293,
+        "UNKNOWN": 2605
+      }
+    },
+    {
+      "label": "milestone_10000",
+      "unique_contracts_evaluated": 10000,
+      "coverage_pct": 94.47,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 308.757,
+      "e2_cpu_seconds": 236.368,
+      "status_counts": {
+        "UNSAT": 5949,
+        "TIME_LIMIT": 1369,
+        "UNKNOWN": 2682
+      }
+    },
+    {
+      "label": "E2_end",
+      "unique_contracts_evaluated": 10000,
+      "coverage_pct": 94.47,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 308.869,
+      "e2_cpu_seconds": 236.479,
+      "status_counts": {
+        "UNSAT": 5949,
+        "TIME_LIMIT": 1369,
+        "UNKNOWN": 2682
+      }
+    }
+  ],
+  "e3_budget_scaling": {
+    "stage": "E3_budget_scaling",
+    "cohort_size": 36,
+    "cohort_puzzles": 32,
+    "cohort_random_exploration": 5,
+    "stage_cpu_seconds": 37.3278,
+    "by_tier": {
+      "T0": {
+        "budget_s": 0.25,
+        "planned_limit": 36,
+        "evaluated": 36,
+        "resumed_from_checkpoint": 0,
+        "fresh_or_restarted": 36,
+        "status_counts": {
+          "TIME_LIMIT": 32,
+          "UNKNOWN": 4
+        },
+        "proof_scope_counts": {
+          "incomplete_time_limit": 32,
+          "heuristic_exhausted": 4
+        },
+        "search_method_counts": {
+          "mitm+exact+beam": 32,
+          "mitm+beam": 4
+        },
+        "lb_improved_vs_prev_tier": 0,
+        "new_sat_vs_prev_tier": 0,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "tier_cpu_seconds": 0.0003
+      },
+      "T1": {
+        "budget_s": 1.0,
+        "planned_limit": 30,
+        "evaluated": 30,
+        "resumed_from_checkpoint": 30,
+        "fresh_or_restarted": 0,
+        "status_counts": {
+          "UNSAT": 14,
+          "TIME_LIMIT": 16
+        },
+        "proof_scope_counts": {
+          "regional_exact_g9": 14,
+          "incomplete_time_limit": 16
+        },
+        "search_method_counts": {
+          "mitm+exact": 14,
+          "mitm+exact+beam": 16
+        },
+        "lb_improved_vs_prev_tier": 14,
+        "new_sat_vs_prev_tier": 0,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "tier_cpu_seconds": 8.9251
+      },
+      "T2": {
+        "budget_s": 5.0,
+        "planned_limit": 18,
+        "evaluated": 18,
+        "resumed_from_checkpoint": 18,
+        "fresh_or_restarted": 0,
+        "status_counts": {
+          "TIME_LIMIT": 4,
+          "UNSAT": 14
+        },
+        "proof_scope_counts": {
+          "incomplete_time_limit": 4,
+          "regional_exact_g9": 14
+        },
+        "search_method_counts": {
+          "mitm+exact+beam": 4,
+          "mitm+exact": 14
+        },
+        "lb_improved_vs_prev_tier": 14,
+        "new_sat_vs_prev_tier": 0,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "tier_cpu_seconds": 16.7803
+      },
+      "T3": {
+        "budget_s": 20.0,
+        "planned_limit": 8,
+        "evaluated": 8,
+        "resumed_from_checkpoint": 4,
+        "fresh_or_restarted": 4,
+        "status_counts": {
+          "UNSAT": 4,
+          "UNKNOWN": 4
+        },
+        "proof_scope_counts": {
+          "regional_exact_g9": 4,
+          "heuristic_exhausted": 4
+        },
+        "search_method_counts": {
+          "mitm+exact": 4,
+          "mitm+beam": 4
+        },
+        "lb_improved_vs_prev_tier": 4,
+        "new_sat_vs_prev_tier": 0,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "tier_cpu_seconds": 11.5766
+      }
+    }
+  },
+  "portfolios": {
+    "scored": {
+      "valid": true,
+      "puzzle_count": 97,
+      "steps": 12372,
+      "baseline_steps": 12372,
+      "saved": 0,
+      "regressions": 0,
+      "sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8"
+    },
+    "practice": {
+      "valid": true,
+      "puzzle_count": 200,
+      "steps": 31323,
+      "sha256": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5"
+    }
+  },
+  "a5_independent_audit": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

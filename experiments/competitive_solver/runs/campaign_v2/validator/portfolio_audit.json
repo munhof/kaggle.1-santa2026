@@ -1,0 +1,20 @@
+{
+  "valid": true,
+  "provenance_clean": true,
+  "excluded_source": "tkm2261",
+  "excluded_count": 36,
+  "sources_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/reports/public_frontier_128182/sources.csv",
+  "sources_sha256": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+  "puzzle_count": 97,
+  "baseline_steps": 12372,
+  "candidate_steps": 12372,
+  "net_saved": 0,
+  "improved_count": 0,
+  "improved": [],
+  "regression_count": 0,
+  "puzzles_sha256": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+  "baseline_sha256": "e6a087bd14f8603ce98baab90cd37139b380b77b0477b5f5b029486857dd7520",
+  "candidate_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+  "official_replay": true,
+  "independent_replay": true
+}

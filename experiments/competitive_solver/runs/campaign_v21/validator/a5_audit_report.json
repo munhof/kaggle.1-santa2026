@@ -1,0 +1,1668 @@
+{
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "baselines_verified": {
+    "historical_scored_steps": 128182,
+    "eligible_puzzles": 97,
+    "tkm2261_excluded": 36,
+    "tkm2261_overlap": 0
+  },
+  "contract_bank_audit": {
+    "unique_contracts": 10585,
+    "duplicate_ids": 0,
+    "puzzles_covered": 96
+  },
+  "evaluation_log_audit": {
+    "total_rows": 10056,
+    "unique_contracts_evaluated": 10000,
+    "duplicate_contract_tier_pairs": 0,
+    "invalid_unsat_count": 0,
+    "invalid_tier_count": 0,
+    "status_counts": {
+      "UNSAT": 5981,
+      "TIME_LIMIT": 1389,
+      "UNKNOWN": 2686
+    },
+    "proof_scope_counts": {
+      "regional_exact_bound": 1306,
+      "regional_exact_forced_closure": 877,
+      "regional_exact_g9": 3798,
+      "incomplete_time_limit": 1389,
+      "heuristic_exhausted": 2686
+    },
+    "sum_eval_cpu_seconds": 301.125
+  },
+  "scored_portfolio_audit": {
+    "valid": true,
+    "provenance_clean": true,
+    "excluded_source": "tkm2261",
+    "excluded_count": 36,
+    "sources_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/reports/public_frontier_128182/sources.csv",
+    "sources_sha256": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+    "puzzle_count": 97,
+    "baseline_steps": 12372,
+    "candidate_steps": 12372,
+    "net_saved": 0,
+    "improved_count": 0,
+    "improved": [],
+    "regression_count": 0,
+    "puzzles_sha256": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+    "baseline_sha256": "e6a087bd14f8603ce98baab90cd37139b380b77b0477b5f5b029486857dd7520",
+    "candidate_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "official_replay": true,
+    "independent_replay": true
+  },
+  "practice_portfolio_audit": {
+    "valid": true,
+    "puzzle_count": 200,
+    "steps": 31323,
+    "sha256": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+    "puzzles_sha256": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "official_replay": true,
+    "independent_replay": true,
+    "programs": [
+      {
+        "id": "practice_0001",
+        "steps": 133,
+        "bytes": 1817,
+        "covered": 30,
+        "valid": true,
+        "sha256": "cec63c2cf0a9132a2a6fa6cd8ef43c77e9dddbfa0e738b19401921b609680993"
+      },
+      {
+        "id": "practice_0002",
+        "steps": 230,
+        "bytes": 3300,
+        "covered": 29,
+        "valid": true,
+        "sha256": "4f9badb64db2567cf7c3114732e2c0adc83be0eaf40178c10f3095b647ddb410"
+      },
+      {
+        "id": "practice_0003",
+        "steps": 245,
+        "bytes": 3464,
+        "covered": 31,
+        "valid": true,
+        "sha256": "27da1db7cf5aac60f732aae209b397a73e6e23824b5d666e54f1b0290317d3ef"
+      },
+      {
+        "id": "practice_0004",
+        "steps": 118,
+        "bytes": 1679,
+        "covered": 29,
+        "valid": true,
+        "sha256": "41a63564223a88f78be3f41f6e1240c67fae90547430dd3ebc43828d6ddc21f2"
+      },
+      {
+        "id": "practice_0005",
+        "steps": 194,
+        "bytes": 2791,
+        "covered": 32,
+        "valid": true,
+        "sha256": "a3317ac693a195d3aa83615a89cf1a5ca77de342ab8442589475c03a5b689f74"
+      },
+      {
+        "id": "practice_0006",
+        "steps": 27,
+        "bytes": 371,
+        "covered": 9,
+        "valid": true,
+        "sha256": "d89e4f605d356cf94fa86dfce957eb11c4d9a07dc7a67ce3752d4ef6a31dbf5c"
+      },
+      {
+        "id": "practice_0007",
+        "steps": 93,
+        "bytes": 1327,
+        "covered": 29,
+        "valid": true,
+        "sha256": "e3d4fc23b71291a31e11e63845a469b0e9d60c54e94ac6cb532288fcc8b5d70f"
+      },
+      {
+        "id": "practice_0008",
+        "steps": 225,
+        "bytes": 3250,
+        "covered": 29,
+        "valid": true,
+        "sha256": "9d93e81b3308c08ec0e83da1d9d9005ffb3fdc5a8b6f7082b619b7ed5a859995"
+      },
+      {
+        "id": "practice_0009",
+        "steps": 133,
+        "bytes": 1886,
+        "covered": 28,
+        "valid": true,
+        "sha256": "ce8aee5089e1fa87a4837b97984832adc096904c9813b9b5565a44c4c6d92ab2"
+      },
+      {
+        "id": "practice_0010",
+        "steps": 126,
+        "bytes": 1799,
+        "covered": 32,
+        "valid": true,
+        "sha256": "dd3f33317b7cb58cc38c7712de41bb94c410adf31a98c56406353506f05dc037"
+      },
+      {
+        "id": "practice_0011",
+        "steps": 113,
+        "bytes": 1612,
+        "covered": 30,
+        "valid": true,
+        "sha256": "775fab7cf39c29d9d29c07c08a3768672d7415a3026273a0565da88c64ae081c"
+      },
+      {
+        "id": "practice_0012",
+        "steps": 220,
+        "bytes": 3156,
+        "covered": 29,
+        "valid": true,
+        "sha256": "3ba1a857d3560ba47c905fd2d6723ac66222c2c780c367635c0d4627002c1fe8"
+      },
+      {
+        "id": "practice_0013",
+        "steps": 190,
+        "bytes": 2659,
+        "covered": 31,
+        "valid": true,
+        "sha256": "e3a2c1535aa62e2b3f9df87a59548e42226bcb93fcbe3ffa7c7e7f058f4c6044"
+      },
+      {
+        "id": "practice_0014",
+        "steps": 124,
+        "bytes": 1783,
+        "covered": 32,
+        "valid": true,
+        "sha256": "ae3499115115c8c89e49a57b00f81144542726dd3887df1cc43373a5218054da"
+      },
+      {
+        "id": "practice_0015",
+        "steps": 181,
+        "bytes": 2575,
+        "covered": 31,
+        "valid": true,
+        "sha256": "0a29fdc4675ef5589c7c3d8215e008adf59c4e094a8217c7e4eda1ab06c4be6c"
+      },
+      {
+        "id": "practice_0016",
+        "steps": 185,
+        "bytes": 2674,
+        "covered": 29,
+        "valid": true,
+        "sha256": "63b0708395affe1e0b5916d5fe46d3300e283ca870a247d923eb4c0f5542e27c"
+      },
+      {
+        "id": "practice_0017",
+        "steps": 145,
+        "bytes": 2082,
+        "covered": 29,
+        "valid": true,
+        "sha256": "62167ed2fafe4a0024619571b88fc62a1a75083d2cf820701cd757e3d38f0696"
+      },
+      {
+        "id": "practice_0018",
+        "steps": 297,
+        "bytes": 4259,
+        "covered": 32,
+        "valid": true,
+        "sha256": "10178d23264c24a7949295c1b3eee55733afcfaeb6a1e504875474dfe9443f30"
+      },
+      {
+        "id": "practice_0019",
+        "steps": 166,
+        "bytes": 2376,
+        "covered": 32,
+        "valid": true,
+        "sha256": "7f4323cff94d641c71ea0e9151b7d24bdb906dec1825ab7afcff23b5b5e103a2"
+      },
+      {
+        "id": "practice_0020",
+        "steps": 106,
+        "bytes": 1450,
+        "covered": 28,
+        "valid": true,
+        "sha256": "b13e6fa2d658534f2f661cad044201d3172ef8bd40b8ee078095c0be2bb2d943"
+      },
+      {
+        "id": "practice_0021",
+        "steps": 127,
+        "bytes": 1812,
+        "covered": 29,
+        "valid": true,
+        "sha256": "167d5e6548f33bddea170802b20dcaa02be2be2bdd35e74898c5441dd2817de3"
+      },
+      {
+        "id": "practice_0022",
+        "steps": 130,
+        "bytes": 1868,
+        "covered": 30,
+        "valid": true,
+        "sha256": "ba68d3dea980115fd1bfda8b6a7b66917cd380c5785979482ab0287594bd2899"
+      },
+      {
+        "id": "practice_0023",
+        "steps": 170,
+        "bytes": 2432,
+        "covered": 29,
+        "valid": true,
+        "sha256": "9dd98d19bc0706c29ca72be37110a0bcd912c013614d50d2033762c92599e0c1"
+      },
+      {
+        "id": "practice_0024",
+        "steps": 29,
+        "bytes": 399,
+        "covered": 11,
+        "valid": true,
+        "sha256": "49ea7b731dc7d873be5b533f06c80101b46446e9530cf7cb9a80d63583d76686"
+      },
+      {
+        "id": "practice_0025",
+        "steps": 168,
+        "bytes": 2412,
+        "covered": 29,
+        "valid": true,
+        "sha256": "318beea43ba132a471cff1e8ae11043a951ecf049e27290cb69a85a347ab4791"
+      },
+      {
+        "id": "practice_0026",
+        "steps": 141,
+        "bytes": 2011,
+        "covered": 30,
+        "valid": true,
+        "sha256": "a1f6af15754c717f692848295189eb5df76e16575d2cec6af78d6fa621ac1917"
+      },
+      {
+        "id": "practice_0027",
+        "steps": 170,
+        "bytes": 2430,
+        "covered": 31,
+        "valid": true,
+        "sha256": "01d4a3643d6cb33b05bd2ac1cf81c68ea5760d0719aa3daa03c2830ec2025303"
+      },
+      {
+        "id": "practice_0028",
+        "steps": 212,
+        "bytes": 3052,
+        "covered": 31,
+        "valid": true,
+        "sha256": "5035b9d03538247ef9d869780bc8165d5d1e7817af38bb8446738197a7986b05"
+      },
+      {
+        "id": "practice_0029",
+        "steps": 184,
+        "bytes": 2646,
+        "covered": 30,
+        "valid": true,
+        "sha256": "f258ee0e6c9bdb0fac854fd5fb2b7bb282f638a8cf4102ab21a15955be0600b5"
+      },
+      {
+        "id": "practice_0030",
+        "steps": 128,
+        "bytes": 1832,
+        "covered": 31,
+        "valid": true,
+        "sha256": "8a83276af566f0585f78c048c20aabb97ef48c18189d77343c3dc012739a0fd1"
+      },
+      {
+        "id": "practice_0031",
+        "steps": 194,
+        "bytes": 2772,
+        "covered": 29,
+        "valid": true,
+        "sha256": "36057d94d9f0fde6e7a79259908aaaae27081f55a7b747b1c7d13575a1b71342"
+      },
+      {
+        "id": "practice_0032",
+        "steps": 129,
+        "bytes": 1799,
+        "covered": 31,
+        "valid": true,
+        "sha256": "74e193b051ec85310e7b0aa0c306f60f08dbb2e38c22bda68d3a1b268d14b340"
+      },
+      {
+        "id": "practice_0033",
+        "steps": 31,
+        "bytes": 430,
+        "covered": 12,
+        "valid": true,
+        "sha256": "c59706bf195618fce9943a23c769acd8b5a2c959f60334859bc9a8a5381785ad"
+      },
+      {
+        "id": "practice_0034",
+        "steps": 279,
+        "bytes": 3972,
+        "covered": 29,
+        "valid": true,
+        "sha256": "1538fb35d3aa2de766273f3e711b826e6a822a86badb95fd8a6e901d03261b95"
+      },
+      {
+        "id": "practice_0035",
+        "steps": 232,
+        "bytes": 3289,
+        "covered": 30,
+        "valid": true,
+        "sha256": "263a8c27855d7469cd8e9271f439c996616691e0cc69ff34444f6441ac6ceab7"
+      },
+      {
+        "id": "practice_0036",
+        "steps": 115,
+        "bytes": 1644,
+        "covered": 30,
+        "valid": true,
+        "sha256": "fda05101394e667933e4c961d5cce0b73e9a4f5893b23ad96bdcc236176516af"
+      },
+      {
+        "id": "practice_0037",
+        "steps": 246,
+        "bytes": 3519,
+        "covered": 32,
+        "valid": true,
+        "sha256": "a5885e875aac7ec74536d3c3426e1b37ea013f0355d1f358b1abbb852b49df1a"
+      },
+      {
+        "id": "practice_0038",
+        "steps": 35,
+        "bytes": 485,
+        "covered": 8,
+        "valid": true,
+        "sha256": "915b58a991cc59e48c74c9a3da16ca71f0db3cba49f7e0089d4cba492ef68a6d"
+      },
+      {
+        "id": "practice_0039",
+        "steps": 6,
+        "bytes": 73,
+        "covered": 4,
+        "valid": true,
+        "sha256": "675615b3628c57f9c89dfd57e6080da7cec2aa7922194eecc82d7faa83aa8262"
+      },
+      {
+        "id": "practice_0040",
+        "steps": 171,
+        "bytes": 2455,
+        "covered": 32,
+        "valid": true,
+        "sha256": "eb65c2b22a63164b055bdf36faaeab06e91bae056d50e0da8065bf38383eaa31"
+      },
+      {
+        "id": "practice_0041",
+        "steps": 163,
+        "bytes": 2240,
+        "covered": 31,
+        "valid": true,
+        "sha256": "99388280e9e00f7f501f2df7d1ca738040abaaec7a37239eb8d2e5176c61f61f"
+      },
+      {
+        "id": "practice_0042",
+        "steps": 149,
+        "bytes": 2122,
+        "covered": 29,
+        "valid": true,
+        "sha256": "7c6a1d4cd2ea355398db5692b92cf7951fd8e2a62a7c7fc14f018197d423ff8f"
+      },
+      {
+        "id": "practice_0043",
+        "steps": 116,
+        "bytes": 1618,
+        "covered": 28,
+        "valid": true,
+        "sha256": "4193b5c96b5d7e6402d124f526374ee2cbeb8a8573f6c2a212c75a51d23cd35d"
+      },
+      {
+        "id": "practice_0044",
+        "steps": 193,
+        "bytes": 2773,
+        "covered": 28,
+        "valid": true,
+        "sha256": "4ea7ec18ad18cc0447afccc1f9bf6400f0fecbdb3a222287f8d4e35df907fdcc"
+      },
+      {
+        "id": "practice_0045",
+        "steps": 136,
+        "bytes": 1936,
+        "covered": 32,
+        "valid": true,
+        "sha256": "f99eeaa304a17d696998e892b0b58d6d0366047d19dab997b97ab849b019c37b"
+      },
+      {
+        "id": "practice_0046",
+        "steps": 237,
+        "bytes": 3414,
+        "covered": 30,
+        "valid": true,
+        "sha256": "d506a82c2c7559e8b30e82439e971e92388264b5448223a756f940e5f7423783"
+      },
+      {
+        "id": "practice_0047",
+        "steps": 2,
+        "bytes": 25,
+        "covered": 3,
+        "valid": true,
+        "sha256": "a46a8b310e9c9bb1ceae76de6e3eb8afcaf12c6f659de29c6bb2e3aa120afb9b"
+      },
+      {
+        "id": "practice_0048",
+        "steps": 113,
+        "bytes": 1615,
+        "covered": 32,
+        "valid": true,
+        "sha256": "5a961a0eaa852be5d5c8b2755b2cac35510b8b5c7d638479359b807cc3b188f9"
+      },
+      {
+        "id": "practice_0049",
+        "steps": 122,
+        "bytes": 1709,
+        "covered": 31,
+        "valid": true,
+        "sha256": "4d6eb60ecc7d6bbb00e169e1bf3ec3d2038896d35e55aad9248ec2940a3d78e4"
+      },
+      {
+        "id": "practice_0050",
+        "steps": 3,
+        "bytes": 37,
+        "covered": 2,
+        "valid": true,
+        "sha256": "e2a7f8f9c5622f48b0931f3783c691107ea96e775fef8d4dd7ed6d41b39e7000"
+      },
+      {
+        "id": "practice_0051",
+        "steps": 5,
+        "bytes": 61,
+        "covered": 4,
+        "valid": true,
+        "sha256": "0ea12221e92379b1c6ada1a4bff9ffc98a09d738e47ac4933581edb5ae4fb820"
+      },
+      {
+        "id": "practice_0052",
+        "steps": 184,
+        "bytes": 2633,
+        "covered": 30,
+        "valid": true,
+        "sha256": "3ea5999fc79df0a3efbbbb7b9ad88669e00dc38351beb7526b39777f1f3d0cae"
+      },
+      {
+        "id": "practice_0053",
+        "steps": 228,
+        "bytes": 3244,
+        "covered": 28,
+        "valid": true,
+        "sha256": "aeaad7d655f15fa7412389e55a01efca62719da20aa74869729efb0a4dd2c369"
+      },
+      {
+        "id": "practice_0054",
+        "steps": 301,
+        "bytes": 4253,
+        "covered": 32,
+        "valid": true,
+        "sha256": "8d4c98f18f9d078095e936c05a65c9c7ae3658588eef2501e25f81a918ee1dee"
+      },
+      {
+        "id": "practice_0055",
+        "steps": 311,
+        "bytes": 4394,
+        "covered": 32,
+        "valid": true,
+        "sha256": "8a16405c262f1802c25b1ff61e136ef12e84b857c36a2e10dfabfd34f955622e"
+      },
+      {
+        "id": "practice_0056",
+        "steps": 4,
+        "bytes": 49,
+        "covered": 4,
+        "valid": true,
+        "sha256": "348d2bae123a43b4c958d918a815ee9914e806c64cdec06216eaa55e07ce2850"
+      },
+      {
+        "id": "practice_0057",
+        "steps": 223,
+        "bytes": 3234,
+        "covered": 29,
+        "valid": true,
+        "sha256": "e18a272410071e7721c07589cde71663f169f56eabacfe0e6aafbf4f7e8ee7b1"
+      },
+      {
+        "id": "practice_0058",
+        "steps": 235,
+        "bytes": 3385,
+        "covered": 30,
+        "valid": true,
+        "sha256": "c9c6a4fefdbd0cc5d1cd707b003e6c727a0eabc61a46a21a8f13453d865ec287"
+      },
+      {
+        "id": "practice_0059",
+        "steps": 125,
+        "bytes": 1783,
+        "covered": 32,
+        "valid": true,
+        "sha256": "567a9fa6e6d8db6f109b7237ba54f635c668c0b92f2b3c84c5e7fe74de84f1c2"
+      },
+      {
+        "id": "practice_0060",
+        "steps": 227,
+        "bytes": 3248,
+        "covered": 29,
+        "valid": true,
+        "sha256": "04b7c046a1400112e912e0e2fde8a406012a4e57ad0dde0f8565d9f000650cbc"
+      },
+      {
+        "id": "practice_0061",
+        "steps": 242,
+        "bytes": 3443,
+        "covered": 29,
+        "valid": true,
+        "sha256": "da59dc71e377cee89841eb8debae957ac31d18d2e4ba606d51f5e3fc2234a206"
+      },
+      {
+        "id": "practice_0062",
+        "steps": 277,
+        "bytes": 3981,
+        "covered": 29,
+        "valid": true,
+        "sha256": "da4326c9bfa04c2d821ee09f885ea685d846a175c25ac307719acb9f84b89da4"
+      },
+      {
+        "id": "practice_0063",
+        "steps": 118,
+        "bytes": 1678,
+        "covered": 28,
+        "valid": true,
+        "sha256": "d4ff50c1595df3df3d4929116764302ae965ce8e8dc10d288362a1170ffdfb4b"
+      },
+      {
+        "id": "practice_0064",
+        "steps": 223,
+        "bytes": 3186,
+        "covered": 29,
+        "valid": true,
+        "sha256": "5deb09af6d17032574ed1d24de358eab9c0ec5d80b3f0c5c6b3fae89af5e91b4"
+      },
+      {
+        "id": "practice_0065",
+        "steps": 205,
+        "bytes": 2933,
+        "covered": 32,
+        "valid": true,
+        "sha256": "b3aba74c8468f38727ed6a73ad7c4b59b546f210f1a9e05a8d804c23ece07f28"
+      },
+      {
+        "id": "practice_0066",
+        "steps": 98,
+        "bytes": 1399,
+        "covered": 30,
+        "valid": true,
+        "sha256": "ebbd2e137fa95182bd70fb33a18b2a9b4c56c930c4a323dfa75605d32b9fd58f"
+      },
+      {
+        "id": "practice_0067",
+        "steps": 144,
+        "bytes": 2068,
+        "covered": 32,
+        "valid": true,
+        "sha256": "92d1840c4b9c6ce973f2cabd98de185fb5fb762b49ccd0d27facc17a866152df"
+      },
+      {
+        "id": "practice_0068",
+        "steps": 179,
+        "bytes": 2566,
+        "covered": 30,
+        "valid": true,
+        "sha256": "769597d99c35ddb9574f789c9ef2e6cd127448d9d1fc26458a765566c6f78103"
+      },
+      {
+        "id": "practice_0069",
+        "steps": 189,
+        "bytes": 2700,
+        "covered": 30,
+        "valid": true,
+        "sha256": "d9d87fb8a52e9d5633d1e0e55ec0cfbb2909b7b7bff6906b28c2c458033cb0ed"
+      },
+      {
+        "id": "practice_0070",
+        "steps": 235,
+        "bytes": 3325,
+        "covered": 30,
+        "valid": true,
+        "sha256": "81302be746dd3b5a347731f05186057ffa81c7252340db4181920ed1d4357800"
+      },
+      {
+        "id": "practice_0071",
+        "steps": 154,
+        "bytes": 2191,
+        "covered": 28,
+        "valid": true,
+        "sha256": "9142ffb315cfa991b6d2b6d21be8fc7a77a4710b62f03403e1e814f154e35360"
+      },
+      {
+        "id": "practice_0072",
+        "steps": 5,
+        "bytes": 61,
+        "covered": 4,
+        "valid": true,
+        "sha256": "94e44723418f44f089c3b0ea22a0663bf12f7d06a38814cf57329811be45692f"
+      },
+      {
+        "id": "practice_0073",
+        "steps": 141,
+        "bytes": 1965,
+        "covered": 29,
+        "valid": true,
+        "sha256": "25d0c96c6d6aa827b7167713e02b083a22a6f0715ef5d41c205723d9dca33164"
+      },
+      {
+        "id": "practice_0074",
+        "steps": 171,
+        "bytes": 2452,
+        "covered": 32,
+        "valid": true,
+        "sha256": "38d07561bf64734232d82fa83cd80bdc454a5b4fb32ceae5c2b83b2bb290d51b"
+      },
+      {
+        "id": "practice_0075",
+        "steps": 179,
+        "bytes": 2548,
+        "covered": 32,
+        "valid": true,
+        "sha256": "86008f3a49260192be2c5740c6649bcb22bf8879e20d7bb325543433775d2b8c"
+      },
+      {
+        "id": "practice_0076",
+        "steps": 289,
+        "bytes": 4155,
+        "covered": 31,
+        "valid": true,
+        "sha256": "a27744f710243e53cee008bd310e123cefb8176d8d217c621102c62c2a58f2cd"
+      },
+      {
+        "id": "practice_0077",
+        "steps": 101,
+        "bytes": 1429,
+        "covered": 30,
+        "valid": true,
+        "sha256": "b9d7f3f169ac8bb6caf92a4e10807e1277055feb01307ca5bef7b07ee7314c9d"
+      },
+      {
+        "id": "practice_0078",
+        "steps": 237,
+        "bytes": 3445,
+        "covered": 32,
+        "valid": true,
+        "sha256": "ab753babfd866097a6c4ed7ba7be40b21f21434da48a5199df9b24ea21c80b65"
+      },
+      {
+        "id": "practice_0079",
+        "steps": 119,
+        "bytes": 1651,
+        "covered": 28,
+        "valid": true,
+        "sha256": "cb2a9d9f9de1e33248ba94c16e2fdf50db8bbea961c008f8250313cd170e6fe9"
+      },
+      {
+        "id": "practice_0080",
+        "steps": 105,
+        "bytes": 1507,
+        "covered": 32,
+        "valid": true,
+        "sha256": "7b3cee53d5ef0fe9dc63f592e14ee2b8717d159d46431c0f9c9d98f69e6b4f1c"
+      },
+      {
+        "id": "practice_0081",
+        "steps": 158,
+        "bytes": 2285,
+        "covered": 30,
+        "valid": true,
+        "sha256": "13ddca56c9a4e9047c09a88a91503aa28e77b481ba4dcd0aa47d2ebac95d883b"
+      },
+      {
+        "id": "practice_0082",
+        "steps": 204,
+        "bytes": 2943,
+        "covered": 31,
+        "valid": true,
+        "sha256": "e3afc075ba1a2f74f39df9ac89865c385ef212e82eb12775a475d7c46154a436"
+      },
+      {
+        "id": "practice_0083",
+        "steps": 134,
+        "bytes": 1930,
+        "covered": 31,
+        "valid": true,
+        "sha256": "00b988afcddfb8205f0f040fb7d2aa5f370251b3cd87631a4ba9c8f45760da48"
+      },
+      {
+        "id": "practice_0084",
+        "steps": 140,
+        "bytes": 2002,
+        "covered": 29,
+        "valid": true,
+        "sha256": "cf2faf4789c1eb5e8bcb58147efe7a2fb388fce5c62dd109c707684916bc4c95"
+      },
+      {
+        "id": "practice_0085",
+        "steps": 252,
+        "bytes": 3651,
+        "covered": 32,
+        "valid": true,
+        "sha256": "8a8a9d0311211bd243390a402cf14f2021fee9d28869aa589beed22d6155b11a"
+      },
+      {
+        "id": "practice_0086",
+        "steps": 134,
+        "bytes": 1918,
+        "covered": 29,
+        "valid": true,
+        "sha256": "4f817133c0d364de0c1543bfc609a53ba87b40a9293c5640c650f15b6bf8a546"
+      },
+      {
+        "id": "practice_0087",
+        "steps": 219,
+        "bytes": 3158,
+        "covered": 29,
+        "valid": true,
+        "sha256": "9e76f585cf9fb8c4eab6e26e3bb30aedf59658eef634a5b67b68ae6676dba53c"
+      },
+      {
+        "id": "practice_0088",
+        "steps": 193,
+        "bytes": 2694,
+        "covered": 32,
+        "valid": true,
+        "sha256": "a140fc744fe7e2389f8de5d1ef185c0faf627fc535ea81cf45783c00633f5e7b"
+      },
+      {
+        "id": "practice_0089",
+        "steps": 141,
+        "bytes": 2012,
+        "covered": 29,
+        "valid": true,
+        "sha256": "7ad9db7e145bd953f13232ede8b17fa63b24412a49df870382ce2eae7ea82a7e"
+      },
+      {
+        "id": "practice_0090",
+        "steps": 139,
+        "bytes": 1992,
+        "covered": 30,
+        "valid": true,
+        "sha256": "19669025bdbf0cfbf5b3ccaf0e038f70a5ae979a6f84193f5da2b3604aa411d7"
+      },
+      {
+        "id": "practice_0091",
+        "steps": 192,
+        "bytes": 2756,
+        "covered": 32,
+        "valid": true,
+        "sha256": "946a8f48bd7a01e5c017b092994c5c3624b7a1461145b0d437ed5abdfc3c608f"
+      },
+      {
+        "id": "practice_0092",
+        "steps": 149,
+        "bytes": 2118,
+        "covered": 30,
+        "valid": true,
+        "sha256": "d4d00812a53a622ef55f1018dca695a94e2b4c969cfe23c42057dc4c5182f75b"
+      },
+      {
+        "id": "practice_0093",
+        "steps": 210,
+        "bytes": 3010,
+        "covered": 30,
+        "valid": true,
+        "sha256": "6402870b0b085cf1341e8b97752d5f10b2191c28f60c7a653fb56e1155e71e37"
+      },
+      {
+        "id": "practice_0094",
+        "steps": 126,
+        "bytes": 1790,
+        "covered": 28,
+        "valid": true,
+        "sha256": "1c5780d916e205634ee5838b6f2eccf9595b293d6089c456570d3cf4ca7dc417"
+      },
+      {
+        "id": "practice_0095",
+        "steps": 219,
+        "bytes": 3159,
+        "covered": 31,
+        "valid": true,
+        "sha256": "3f5b4f03fb075e7d462e62ac6836e53542eee5e4bbf53bccea9be4ca68fe0883"
+      },
+      {
+        "id": "practice_0096",
+        "steps": 187,
+        "bytes": 2654,
+        "covered": 30,
+        "valid": true,
+        "sha256": "b4b7f763ad316b938b0938ca89bd0b35ce50c94cf756cad94f56e4d92891a2fa"
+      },
+      {
+        "id": "practice_0097",
+        "steps": 117,
+        "bytes": 1675,
+        "covered": 28,
+        "valid": true,
+        "sha256": "471d8b33e0626a94752b95868e206c61765865b3dc617d7596843d83b1d5e5a8"
+      },
+      {
+        "id": "practice_0098",
+        "steps": 1,
+        "bytes": 13,
+        "covered": 1,
+        "valid": true,
+        "sha256": "5210d303d1bcb65020ab904a18ec939e538018f37aa53eeb579815f2a1ca9fe2"
+      },
+      {
+        "id": "practice_0099",
+        "steps": 116,
+        "bytes": 1658,
+        "covered": 28,
+        "valid": true,
+        "sha256": "a9ee3ca939b0712430a1c2d659d14562e6992e3bd0b08d6ce13cf8882aff88b3"
+      },
+      {
+        "id": "practice_0100",
+        "steps": 296,
+        "bytes": 4172,
+        "covered": 31,
+        "valid": true,
+        "sha256": "bb9762e60ac4c8cf7e55c963c58a5d8c52ceb379ebd3224727dd55ca07119c59"
+      },
+      {
+        "id": "practice_0101",
+        "steps": 145,
+        "bytes": 2067,
+        "covered": 29,
+        "valid": true,
+        "sha256": "6a33440d2532d1225dbf9185107bbd12049f7cf6fdf3185e0919a7156d943769"
+      },
+      {
+        "id": "practice_0102",
+        "steps": 266,
+        "bytes": 3819,
+        "covered": 28,
+        "valid": true,
+        "sha256": "e2a8a088f59f68abed15c14676bb543a2be23c460e7bdf133c4f1673bcd148a8"
+      },
+      {
+        "id": "practice_0103",
+        "steps": 5,
+        "bytes": 61,
+        "covered": 2,
+        "valid": true,
+        "sha256": "5a40103c2272ccd625005eff1f5fdfce50eefdefcf00ba2ba88b2062ab23031e"
+      },
+      {
+        "id": "practice_0104",
+        "steps": 201,
+        "bytes": 2859,
+        "covered": 32,
+        "valid": true,
+        "sha256": "8ee8674eec5171bfcb115c71551d752b86234ab6d0d6b0e1449f8159042a3380"
+      },
+      {
+        "id": "practice_0105",
+        "steps": 170,
+        "bytes": 2415,
+        "covered": 31,
+        "valid": true,
+        "sha256": "57cb5145478dda9c7a9c8911d7cb8488aabf267d6992306a287d72d63e6a5b8e"
+      },
+      {
+        "id": "practice_0106",
+        "steps": 156,
+        "bytes": 2234,
+        "covered": 29,
+        "valid": true,
+        "sha256": "8d29eb8e239fedbf2fa0629c9972e825c3b3d421af774e670b61bd65357d8f05"
+      },
+      {
+        "id": "practice_0107",
+        "steps": 108,
+        "bytes": 1491,
+        "covered": 29,
+        "valid": true,
+        "sha256": "94c754b9b5e2c22e4fd90cc93ed2eef434b3cc29f94ae9707e713a9ef26daaca"
+      },
+      {
+        "id": "practice_0108",
+        "steps": 104,
+        "bytes": 1481,
+        "covered": 30,
+        "valid": true,
+        "sha256": "36fedb3163742febeb9f967eaefd7bc73c24a6d6a0f62a796e4ab64f07774ae0"
+      },
+      {
+        "id": "practice_0109",
+        "steps": 127,
+        "bytes": 1808,
+        "covered": 32,
+        "valid": true,
+        "sha256": "d0af4b220370ec6ddbc9e63c0c5d66f2f960e6384a5dca468766916a6084d647"
+      },
+      {
+        "id": "practice_0110",
+        "steps": 232,
+        "bytes": 3362,
+        "covered": 30,
+        "valid": true,
+        "sha256": "9e753c6bb145a25b437a341c65702b31da1571e51c2c4e892d723122cf945231"
+      },
+      {
+        "id": "practice_0111",
+        "steps": 157,
+        "bytes": 2243,
+        "covered": 29,
+        "valid": true,
+        "sha256": "d5b546d9a65c52ecbb34eb197d960a16b81bd9f1bd5c05ae0e8b02cb236583a8"
+      },
+      {
+        "id": "practice_0112",
+        "steps": 111,
+        "bytes": 1580,
+        "covered": 32,
+        "valid": true,
+        "sha256": "2cebcc5c63b58dfd24c090b05d244f760fadc7f2cbfdaba555535870dce1e736"
+      },
+      {
+        "id": "practice_0113",
+        "steps": 266,
+        "bytes": 3810,
+        "covered": 28,
+        "valid": true,
+        "sha256": "3a04ad9c3ba9c3f46da4a9fd7b8ed7837bb3f5dc409c9d6ab49cb29ca3be368f"
+      },
+      {
+        "id": "practice_0114",
+        "steps": 46,
+        "bytes": 644,
+        "covered": 13,
+        "valid": true,
+        "sha256": "ba968d8cfeb3200a18bcd85c9787141fc8d78a789385695f9df51c80b66bddd6"
+      },
+      {
+        "id": "practice_0115",
+        "steps": 174,
+        "bytes": 2494,
+        "covered": 28,
+        "valid": true,
+        "sha256": "3ee1aa2d8a686ddb41632d53dfe60239011db96cb30a4576e3422956d8363056"
+      },
+      {
+        "id": "practice_0116",
+        "steps": 57,
+        "bytes": 810,
+        "covered": 10,
+        "valid": true,
+        "sha256": "cc9fa752fbacf205f5cddfff894fdcdda50d0fe476be5260cde2085f96fce63c"
+      },
+      {
+        "id": "practice_0117",
+        "steps": 137,
+        "bytes": 1901,
+        "covered": 30,
+        "valid": true,
+        "sha256": "fcea714e5915f539c8a90cb4a6e4221dc34a741a2e9c6fde26eaae734b99a938"
+      },
+      {
+        "id": "practice_0118",
+        "steps": 33,
+        "bytes": 459,
+        "covered": 8,
+        "valid": true,
+        "sha256": "64a072993055292ce838052728cc8c0bd6d1c2c9e9d47bf29508ab5be6a94a5f"
+      },
+      {
+        "id": "practice_0119",
+        "steps": 231,
+        "bytes": 3303,
+        "covered": 29,
+        "valid": true,
+        "sha256": "6cf687697097b9f2563f3ed65d6376faa0646bcf20107484c80874ce83de4ca8"
+      },
+      {
+        "id": "practice_0120",
+        "steps": 139,
+        "bytes": 1989,
+        "covered": 32,
+        "valid": true,
+        "sha256": "e6cb41478fd8154d361e731f1b6d18b39ce9ce22d746a484826f6b04ec18f278"
+      },
+      {
+        "id": "practice_0121",
+        "steps": 244,
+        "bytes": 3491,
+        "covered": 32,
+        "valid": true,
+        "sha256": "0db2b1ae1ce0467466bc918f1ec77eaeae9c4ac4588c497c097c5d2b6ac99604"
+      },
+      {
+        "id": "practice_0122",
+        "steps": 271,
+        "bytes": 3839,
+        "covered": 29,
+        "valid": true,
+        "sha256": "890ad18403969865ed074267cc7184982e189dd51ad1343c4dfd8b2c52e375ee"
+      },
+      {
+        "id": "practice_0123",
+        "steps": 2,
+        "bytes": 25,
+        "covered": 1,
+        "valid": true,
+        "sha256": "f81be7c9f102365b255cc47bf1ecace7f27da806d90ad114d057194921809525"
+      },
+      {
+        "id": "practice_0124",
+        "steps": 194,
+        "bytes": 2799,
+        "covered": 30,
+        "valid": true,
+        "sha256": "854136f8446857a4a4c69b6effbd95164641db576d4b129f7db688103ac98d47"
+      },
+      {
+        "id": "practice_0125",
+        "steps": 3,
+        "bytes": 39,
+        "covered": 3,
+        "valid": true,
+        "sha256": "950162ca45f4a3579955443a75cd45cb89a1bb424f81eb42321037cf394fbff7"
+      },
+      {
+        "id": "practice_0126",
+        "steps": 141,
+        "bytes": 2017,
+        "covered": 31,
+        "valid": true,
+        "sha256": "6208933f53c9fcd99a0fdda215c2bcbf14109007dea69326704a80f07c85f474"
+      },
+      {
+        "id": "practice_0127",
+        "steps": 174,
+        "bytes": 2436,
+        "covered": 31,
+        "valid": true,
+        "sha256": "7e373116fd656e4599ba488f439296de7d96cc636013220e8842fb0405e65102"
+      },
+      {
+        "id": "practice_0128",
+        "steps": 2,
+        "bytes": 25,
+        "covered": 2,
+        "valid": true,
+        "sha256": "a46a8b310e9c9bb1ceae76de6e3eb8afcaf12c6f659de29c6bb2e3aa120afb9b"
+      },
+      {
+        "id": "practice_0129",
+        "steps": 116,
+        "bytes": 1611,
+        "covered": 29,
+        "valid": true,
+        "sha256": "c0c08bf8da2914f811f863209bd31075e4556a91b1b189c56c4514ad215e1bad"
+      },
+      {
+        "id": "practice_0130",
+        "steps": 102,
+        "bytes": 1472,
+        "covered": 28,
+        "valid": true,
+        "sha256": "e582a146d4406d0145d5d9453981cbd94d182409938d6362ac5876e3c406d4d1"
+      },
+      {
+        "id": "practice_0131",
+        "steps": 200,
+        "bytes": 2869,
+        "covered": 28,
+        "valid": true,
+        "sha256": "6b531de139cc84abab22dac0c7d7bf5f02cdf9d4624ede5ec5eecef816eb7368"
+      },
+      {
+        "id": "practice_0132",
+        "steps": 160,
+        "bytes": 2281,
+        "covered": 29,
+        "valid": true,
+        "sha256": "ca851543a7f69775953b35b9d3d08a26c5ec7d3565528b6c57184dc5ca2c2f10"
+      },
+      {
+        "id": "practice_0133",
+        "steps": 162,
+        "bytes": 2250,
+        "covered": 29,
+        "valid": true,
+        "sha256": "929f4537c4ed0ef3b17c5e98a1593bd8f9ce98e09abdf051c25d57a718461ea6"
+      },
+      {
+        "id": "practice_0134",
+        "steps": 186,
+        "bytes": 2671,
+        "covered": 30,
+        "valid": true,
+        "sha256": "ff0a22309835c1d43ba12eabf2266409d3b39471d6d85aa0d793c9d02c3d430f"
+      },
+      {
+        "id": "practice_0135",
+        "steps": 306,
+        "bytes": 4353,
+        "covered": 32,
+        "valid": true,
+        "sha256": "6a505f8c076a299ba4c5496e78dca4a6f5a37fd15adc26ac5b7229e47acb948e"
+      },
+      {
+        "id": "practice_0136",
+        "steps": 47,
+        "bytes": 660,
+        "covered": 12,
+        "valid": true,
+        "sha256": "1f96329947bdefc580341214f5ed65db686c21667e73c44f39e33c1f4e578c75"
+      },
+      {
+        "id": "practice_0137",
+        "steps": 96,
+        "bytes": 1371,
+        "covered": 29,
+        "valid": true,
+        "sha256": "1ab60944fc71137df4be20a0bde977f65a5f0739c1278c8ba47cef11b8209699"
+      },
+      {
+        "id": "practice_0138",
+        "steps": 303,
+        "bytes": 4303,
+        "covered": 32,
+        "valid": true,
+        "sha256": "e62cc5426938326e252b183641a4a4c80ed6ae1f39797a9406c623bf33ca2e0c"
+      },
+      {
+        "id": "practice_0139",
+        "steps": 190,
+        "bytes": 2685,
+        "covered": 29,
+        "valid": true,
+        "sha256": "9a22a0f6372156a8a628ae909e5ddeb340254af5715cf3a3fa6b13a752e93174"
+      },
+      {
+        "id": "practice_0140",
+        "steps": 1,
+        "bytes": 13,
+        "covered": 2,
+        "valid": true,
+        "sha256": "04938682538286d02051fe65c7ba4c3723521318e5bef2ffbd3163a6836365a1"
+      },
+      {
+        "id": "practice_0141",
+        "steps": 145,
+        "bytes": 1996,
+        "covered": 28,
+        "valid": true,
+        "sha256": "69a225c8c0c4599f34488b0a16c2d4e78132b33e1a21c548193e6c7662f2d255"
+      },
+      {
+        "id": "practice_0142",
+        "steps": 242,
+        "bytes": 3460,
+        "covered": 30,
+        "valid": true,
+        "sha256": "33b5d0c4cc4a02929b4e2122c13c5fbd0d016e335403d54b0da607ee8019dee5"
+      },
+      {
+        "id": "practice_0143",
+        "steps": 135,
+        "bytes": 1939,
+        "covered": 32,
+        "valid": true,
+        "sha256": "cd0b4059c6c2e4a2e4387ba7450bb06a0309d1586ca82da162ca4cb4f60e9020"
+      },
+      {
+        "id": "practice_0144",
+        "steps": 107,
+        "bytes": 1529,
+        "covered": 31,
+        "valid": true,
+        "sha256": "41fd70a369d72b3ba4d0bc13cfe45027973b641450bb00bf5b36e9031b28afe4"
+      },
+      {
+        "id": "practice_0145",
+        "steps": 165,
+        "bytes": 2352,
+        "covered": 32,
+        "valid": true,
+        "sha256": "3ac431f3f602ca16a3e0d12200491e81ac03af7bb9085f7982658936e6843a90"
+      },
+      {
+        "id": "practice_0146",
+        "steps": 36,
+        "bytes": 506,
+        "covered": 8,
+        "valid": true,
+        "sha256": "5f724673820bf920063cf6b919addd57059f2e2503665fc8bdb521baaedbdfe9"
+      },
+      {
+        "id": "practice_0147",
+        "steps": 163,
+        "bytes": 2343,
+        "covered": 28,
+        "valid": true,
+        "sha256": "f550464f160be210e87cbbc14366eed4e91ced80264a5eac3110f72dc3e843d2"
+      },
+      {
+        "id": "practice_0148",
+        "steps": 154,
+        "bytes": 2197,
+        "covered": 31,
+        "valid": true,
+        "sha256": "d088fd46042e4e39a9a8ace60b3111ef81656813bd9fa2ca399611de5b3e545b"
+      },
+      {
+        "id": "practice_0149",
+        "steps": 166,
+        "bytes": 2393,
+        "covered": 31,
+        "valid": true,
+        "sha256": "332a13a61e07e17a6d5d7c181dee52559f673de3285e65f9bfe4eda4c36dbb1d"
+      },
+      {
+        "id": "practice_0150",
+        "steps": 183,
+        "bytes": 2639,
+        "covered": 28,
+        "valid": true,
+        "sha256": "b56d6a4dcfd9b59beb9f0eca394fea13ae8c2ffcf0d9341b2f22e78ca1b3399d"
+      },
+      {
+        "id": "practice_0151",
+        "steps": 291,
+        "bytes": 4084,
+        "covered": 30,
+        "valid": true,
+        "sha256": "daba8a62b2aad6db90a30255b57d0750db088a4d7c079bf6bd27395748ff442f"
+      },
+      {
+        "id": "practice_0152",
+        "steps": 140,
+        "bytes": 2004,
+        "covered": 28,
+        "valid": true,
+        "sha256": "23554a2bb02bdf9233df9f7f53580b4098dd61cca93a9bb9bce102cd86c21900"
+      },
+      {
+        "id": "practice_0153",
+        "steps": 127,
+        "bytes": 1815,
+        "covered": 31,
+        "valid": true,
+        "sha256": "728f58c9566694c3c26530b8352c4905aa1f8a296e16010860581d08f232cfe4"
+      },
+      {
+        "id": "practice_0154",
+        "steps": 286,
+        "bytes": 4140,
+        "covered": 31,
+        "valid": true,
+        "sha256": "c57baf11eb6b053be20fac4056aa20ba5b459668f37b2e6bdb7d05ea2202216a"
+      },
+      {
+        "id": "practice_0155",
+        "steps": 148,
+        "bytes": 2114,
+        "covered": 31,
+        "valid": true,
+        "sha256": "9e88a0060a6dd6b3a10a1e35cc95f938237e43f6e5f6ebf197dd12c709350f15"
+      },
+      {
+        "id": "practice_0156",
+        "steps": 95,
+        "bytes": 1343,
+        "covered": 28,
+        "valid": true,
+        "sha256": "89fc026e9aa4e7bd5aaad8066619145e3191c80021abb59a3e71c9cb2e3184a4"
+      },
+      {
+        "id": "practice_0157",
+        "steps": 117,
+        "bytes": 1662,
+        "covered": 32,
+        "valid": true,
+        "sha256": "906641857c2c0173d47add4aae3e9a0390ff61cfd0862e42aef2237a494bdc5c"
+      },
+      {
+        "id": "practice_0158",
+        "steps": 196,
+        "bytes": 2803,
+        "covered": 32,
+        "valid": true,
+        "sha256": "0fb17aa69befb5583ffa7df1816135dac6da8bec33a8407d5884abdc03ddf5af"
+      },
+      {
+        "id": "practice_0159",
+        "steps": 28,
+        "bytes": 389,
+        "covered": 7,
+        "valid": true,
+        "sha256": "5adb3f757fe68f35f9884ac1b79d9fdee2c2f54b887339d5781b55b14634a017"
+      },
+      {
+        "id": "practice_0160",
+        "steps": 159,
+        "bytes": 2279,
+        "covered": 28,
+        "valid": true,
+        "sha256": "7eef3d022b542b89e108fbd4f8e8c359d36185dcdd21b518c62b0d7e5db1572f"
+      },
+      {
+        "id": "practice_0161",
+        "steps": 234,
+        "bytes": 3362,
+        "covered": 28,
+        "valid": true,
+        "sha256": "decc2d7cde4059b093b65abd890ff66c348b4ccd0bd8a72b0496ba8ada3491f0"
+      },
+      {
+        "id": "practice_0162",
+        "steps": 240,
+        "bytes": 3460,
+        "covered": 32,
+        "valid": true,
+        "sha256": "057c32134f373b6dd34c61c99e94e7a2f78b3dbb00c63cae988efd1c0d9505f1"
+      },
+      {
+        "id": "practice_0163",
+        "steps": 230,
+        "bytes": 3312,
+        "covered": 29,
+        "valid": true,
+        "sha256": "6ba2a4b3f86235a7940e10aa7d3382e7568de7dd079d2ee034282e2fa54a3cd2"
+      },
+      {
+        "id": "practice_0164",
+        "steps": 219,
+        "bytes": 3089,
+        "covered": 29,
+        "valid": true,
+        "sha256": "e3b00548e67068ea411b8924d3c92ed4a063ad17f8d3ec798e498b87e9644469"
+      },
+      {
+        "id": "practice_0165",
+        "steps": 203,
+        "bytes": 2907,
+        "covered": 32,
+        "valid": true,
+        "sha256": "9641c308d7d8d27610926e025163419194c623e3c382d120f8f1e2122eda481b"
+      },
+      {
+        "id": "practice_0166",
+        "steps": 39,
+        "bytes": 547,
+        "covered": 11,
+        "valid": true,
+        "sha256": "af727d2f6c7fd4ea3ecd42c85186f1e9e5f4ed62adeb06529bd206d25ca873a9"
+      },
+      {
+        "id": "practice_0167",
+        "steps": 262,
+        "bytes": 3786,
+        "covered": 31,
+        "valid": true,
+        "sha256": "713c0bfee7a00e774735de250231d8a252a17410b242d5e6e897b201eb9b1467"
+      },
+      {
+        "id": "practice_0168",
+        "steps": 114,
+        "bytes": 1627,
+        "covered": 28,
+        "valid": true,
+        "sha256": "4238bd30abdd331c1790a5e0934e9eb2fd1c52df1e2e7e587aef31d1f690621e"
+      },
+      {
+        "id": "practice_0169",
+        "steps": 3,
+        "bytes": 37,
+        "covered": 4,
+        "valid": true,
+        "sha256": "1054edd76ac7802fb535481d1f15cd09fcfcdf484ac169b25d2e317075bb488e"
+      },
+      {
+        "id": "practice_0170",
+        "steps": 27,
+        "bytes": 363,
+        "covered": 11,
+        "valid": true,
+        "sha256": "3e6b70a26843269c9d4bfd1c4046dbc535271a13459d77bee3137fe57a29ca9e"
+      },
+      {
+        "id": "practice_0171",
+        "steps": 243,
+        "bytes": 3425,
+        "covered": 32,
+        "valid": true,
+        "sha256": "5c953da9488eeaa9521ad19534a8f095f4ba30ee5e6e4877b6990d67ab4ef00e"
+      },
+      {
+        "id": "practice_0172",
+        "steps": 2,
+        "bytes": 25,
+        "covered": 1,
+        "valid": true,
+        "sha256": "46a572a4350d2283f9bce104a4d8efbcbf8883c41b4f6c24fb9711f5f17e52bb"
+      },
+      {
+        "id": "practice_0173",
+        "steps": 127,
+        "bytes": 1821,
+        "covered": 30,
+        "valid": true,
+        "sha256": "ffcb2742b17e3797d040308c7423897158924ac5448e5e4208340df33e470891"
+      },
+      {
+        "id": "practice_0174",
+        "steps": 2,
+        "bytes": 25,
+        "covered": 1,
+        "valid": true,
+        "sha256": "46a572a4350d2283f9bce104a4d8efbcbf8883c41b4f6c24fb9711f5f17e52bb"
+      },
+      {
+        "id": "practice_0175",
+        "steps": 4,
+        "bytes": 49,
+        "covered": 4,
+        "valid": true,
+        "sha256": "82eb233bd8410e9ec2dfdab8a51db9ef8e0ab713cec73be7dba818baa3d3ffc6"
+      },
+      {
+        "id": "practice_0176",
+        "steps": 273,
+        "bytes": 3914,
+        "covered": 30,
+        "valid": true,
+        "sha256": "b5a7a56bd874215f8a93cdb50b1e406bae89c5c6e45130d17a911c9447e1a4fd"
+      },
+      {
+        "id": "practice_0177",
+        "steps": 162,
+        "bytes": 2298,
+        "covered": 28,
+        "valid": true,
+        "sha256": "7f179e7f63c85ddaa0aa58c175edce394e629048ac520d029891f76c72243af3"
+      },
+      {
+        "id": "practice_0178",
+        "steps": 87,
+        "bytes": 1238,
+        "covered": 28,
+        "valid": true,
+        "sha256": "aa24927eb989669761404e481c8055d357af775e91c83909b66730c3bf10d38f"
+      },
+      {
+        "id": "practice_0179",
+        "steps": 292,
+        "bytes": 4208,
+        "covered": 32,
+        "valid": true,
+        "sha256": "504dc08c963f0db0261301e41a68cccb5560f82f0be5a2ba0d82dfd1db9881b0"
+      },
+      {
+        "id": "practice_0180",
+        "steps": 136,
+        "bytes": 1952,
+        "covered": 31,
+        "valid": true,
+        "sha256": "9bd50d0645b94dd6176235c81aacdebb72bba1ad71f0cd11ccd77466a5122a1b"
+      },
+      {
+        "id": "practice_0181",
+        "steps": 239,
+        "bytes": 3433,
+        "covered": 31,
+        "valid": true,
+        "sha256": "b09404fa553d3ca9490dcd12134eec6fe083e9c266bb797dba3eca5728b3a164"
+      },
+      {
+        "id": "practice_0182",
+        "steps": 194,
+        "bytes": 2768,
+        "covered": 28,
+        "valid": true,
+        "sha256": "47c91c369c028a54826e213f4be2ce6a2f3ed10235251e4c70de3919e094246a"
+      },
+      {
+        "id": "practice_0183",
+        "steps": 242,
+        "bytes": 3477,
+        "covered": 30,
+        "valid": true,
+        "sha256": "e81c99edf8cdb19a0c393d63b4fef1ac60d1ca49ee40e81eb5f8af4f8ddb844e"
+      },
+      {
+        "id": "practice_0184",
+        "steps": 217,
+        "bytes": 3104,
+        "covered": 32,
+        "valid": true,
+        "sha256": "9df5a036c758c9598d2647f6b46a99178f175f841400d0bff5e8db9c9f6cb579"
+      },
+      {
+        "id": "practice_0185",
+        "steps": 159,
+        "bytes": 2264,
+        "covered": 30,
+        "valid": true,
+        "sha256": "c0137a858646a812773b27158babebe370f6aa5a15c265cbdadd22c4620a0ee9"
+      },
+      {
+        "id": "practice_0186",
+        "steps": 100,
+        "bytes": 1446,
+        "covered": 15,
+        "valid": true,
+        "sha256": "2713581fe70a629f49b1faf94efb0952f2327377bf1abb83121cbe6a0993b930"
+      },
+      {
+        "id": "practice_0187",
+        "steps": 186,
+        "bytes": 2647,
+        "covered": 29,
+        "valid": true,
+        "sha256": "5b5efc07394b40ac47eb83885f651aa2c2bf10f9614ced09d2d0ff25a90ef555"
+      },
+      {
+        "id": "practice_0188",
+        "steps": 192,
+        "bytes": 2723,
+        "covered": 32,
+        "valid": true,
+        "sha256": "3f5e5fb6b8130aef5008ed2fafabb51cb6436898cf18293ec90986f74d3aecff"
+      },
+      {
+        "id": "practice_0189",
+        "steps": 167,
+        "bytes": 2393,
+        "covered": 30,
+        "valid": true,
+        "sha256": "9be3545a8fb712299344d21630c51e8f40c1e412704dabc0baa546ec1cad32ea"
+      },
+      {
+        "id": "practice_0190",
+        "steps": 264,
+        "bytes": 3699,
+        "covered": 31,
+        "valid": true,
+        "sha256": "ffc356b36ed7a38e9638ed681abe13e44463dc262a54241b310b7da10e88c39c"
+      },
+      {
+        "id": "practice_0191",
+        "steps": 264,
+        "bytes": 3762,
+        "covered": 28,
+        "valid": true,
+        "sha256": "cba57fc782048a1e0f910c77ddd322798304e42df8427465636d78a74c42769f"
+      },
+      {
+        "id": "practice_0192",
+        "steps": 111,
+        "bytes": 1581,
+        "covered": 31,
+        "valid": true,
+        "sha256": "806828cfcb4f1f43ac352a9daae6f5e91262c515aed07faec6e7a5b925cfb490"
+      },
+      {
+        "id": "practice_0193",
+        "steps": 120,
+        "bytes": 1695,
+        "covered": 31,
+        "valid": true,
+        "sha256": "0335834c9d5854a023f5f7145141497068b0313064b1b4c544a7b29b24ae309a"
+      },
+      {
+        "id": "practice_0194",
+        "steps": 214,
+        "bytes": 2958,
+        "covered": 28,
+        "valid": true,
+        "sha256": "14b39fb997867654e84bc1126584e2c122154fbf030cd6e9d1d3fdc584ae383b"
+      },
+      {
+        "id": "practice_0195",
+        "steps": 228,
+        "bytes": 3270,
+        "covered": 29,
+        "valid": true,
+        "sha256": "db78f658c99abca8c9389df0693bd9f783019fa79be991b2736c8bf58f718351"
+      },
+      {
+        "id": "practice_0196",
+        "steps": 124,
+        "bytes": 1774,
+        "covered": 28,
+        "valid": true,
+        "sha256": "7b53bc47dc79cd3ac55751d807db1711296db4fa7be8dc175b44b3fcc3c9e27f"
+      },
+      {
+        "id": "practice_0197",
+        "steps": 180,
+        "bytes": 2510,
+        "covered": 28,
+        "valid": true,
+        "sha256": "0709f0b0ee212811b36bebdfe0f714d45521b3d5f8546e4a957a8c7ba52d7403"
+      },
+      {
+        "id": "practice_0198",
+        "steps": 34,
+        "bytes": 468,
+        "covered": 12,
+        "valid": true,
+        "sha256": "a84b752f8675c921904b35e77171ff8ff59259a62c0cdb6a8cf6626ab0072d9e"
+      },
+      {
+        "id": "practice_0199",
+        "steps": 256,
+        "bytes": 3579,
+        "covered": 32,
+        "valid": true,
+        "sha256": "f8b52df11dab6eb882314a778f03e758c184c749f29780d22dcf72df34bf63e9"
+      },
+      {
+        "id": "practice_0200",
+        "steps": 122,
+        "bytes": 1691,
+        "covered": 28,
+        "valid": true,
+        "sha256": "38c87b19c15548e39327f5788f6e1380c89d9ca23ef25dca98d6411ab7369723"
+      }
+    ]
+  },
+  "reported_total_cpu_seconds": 346.2006
+}

@@ -1,0 +1,63 @@
+{
+  "practice": {
+    "candidates": 24,
+    "evaluated": 20,
+    "shortened_dags": 24,
+    "physical_candidates": 24,
+    "saved": 6,
+    "improved": 6,
+    "roots": 1379,
+    "deadlines": 0,
+    "errors": 0,
+    "by_id": {
+      "practice_0005": [
+        197,
+        196
+      ],
+      "practice_0076": [
+        290,
+        289
+      ],
+      "practice_0078": [
+        240,
+        239
+      ],
+      "practice_0030": [
+        130,
+        129
+      ],
+      "practice_0016": [
+        196,
+        195
+      ],
+      "practice_0158": [
+        198,
+        197
+      ]
+    },
+    "cpu_seconds": 8.303393452,
+    "wall_seconds": 8.338549824999063,
+    "max_rss_kib": 28584,
+    "export_sha256": "7b7e0fc4769da43148e3cf5b58c6cf28c93bc027ff77a25b42d844c614b47547",
+    "baseline_subset": 2653,
+    "final_subset": 2647
+  },
+  "scored": {
+    "candidates": 0,
+    "evaluated": 97,
+    "shortened_dags": 0,
+    "physical_candidates": 0,
+    "saved": 0,
+    "improved": 0,
+    "roots": 3766,
+    "deadlines": 0,
+    "errors": 0,
+    "by_id": {},
+    "cpu_seconds": 11.265349918000002,
+    "wall_seconds": 11.309009132000938,
+    "max_rss_kib": 28584,
+    "export_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "baseline_subset": 12372,
+    "final_subset": 12372
+  }
+}

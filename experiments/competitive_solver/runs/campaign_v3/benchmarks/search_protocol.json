@@ -1,0 +1,40 @@
+{
+  "e2e3": [
+    "practice_0005",
+    "practice_0002",
+    "practice_0001",
+    "practice_0004",
+    "practice_0039"
+  ],
+  "e4": [
+    "practice_0039",
+    "practice_0047"
+  ],
+  "e5": [
+    "scored_0248",
+    "scored_0514",
+    "scored_0002",
+    "scored_0221",
+    "scored_0148",
+    "scored_0159",
+    "scored_0256",
+    "scored_0884",
+    "scored_0479",
+    "scored_0550",
+    "scored_0996",
+    "scored_0100",
+    "scored_0798",
+    "scored_0887",
+    "scored_0883"
+  ],
+  "e2_cap": 0.7,
+  "e3_cap": 1,
+  "e4_cap": 2,
+  "e5_cap": 5,
+  "promotion": "see promotion.md",
+  "e4_design": "same CPU ceiling with 1/10/100/100-adaptive starts; compare anytime curves at common consumed CPU",
+  "spill": "count rematerializations of previously produced values absent from all registers",
+  "adaptive_stop": "12 consecutive completed attempts without improvement after 6 exploration attempts",
+  "pressure": "peak live operand registers by reverse liveness",
+  "seed": 20261129
+}

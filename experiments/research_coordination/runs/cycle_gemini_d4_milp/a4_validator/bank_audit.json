@@ -1,0 +1,120 @@
+{
+  "provenance_policy": {
+    "excluded_tkm2261_count": 36,
+    "excluded_s1_ids": [
+      "scored_0223",
+      "scored_0287",
+      "scored_0369"
+    ]
+  },
+  "banks": {
+    "practice_d4": {
+      "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/out_practice/practice_d4_bank.jsonl",
+      "dataset": "practice",
+      "arm": "a1_d4",
+      "sha256": "63c74159f39201d590fd60257f4a53dd976a162c1f36081fa06d96d8ce924402",
+      "size_bytes": 1813667,
+      "cohort_size": 20,
+      "puzzles_covered": 19,
+      "missing_cohort_puzzles": [
+        "practice_0072"
+      ],
+      "total_candidates": 417,
+      "valid_candidates": 417,
+      "invalid_candidates": 0,
+      "tkm2261_violations": [],
+      "out_of_cohort_ids": [],
+      "total_unique_normalized_producers": 3284,
+      "baseline_producers_on_covered": 2616,
+      "new_producers_vs_baseline": 670,
+      "invalid_samples": [],
+      "provenance_pass": true,
+      "all_valid": true,
+      "cpu_seconds": 0.1111
+    },
+    "scored_d4": {
+      "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/out_scored/scored_d4_bank.jsonl",
+      "dataset": "scored",
+      "arm": "a1_d4",
+      "sha256": "1df0b884701492d9de648859b4b50e01905f345fcd508b96777bb7bfb218bd93",
+      "size_bytes": 9006587,
+      "cohort_size": 97,
+      "puzzles_covered": 96,
+      "missing_cohort_puzzles": [
+        "scored_0798"
+      ],
+      "total_candidates": 2283,
+      "valid_candidates": 2283,
+      "invalid_candidates": 0,
+      "tkm2261_violations": [],
+      "out_of_cohort_ids": [],
+      "total_unique_normalized_producers": 16779,
+      "baseline_producers_on_covered": 12370,
+      "new_producers_vs_baseline": 4420,
+      "invalid_samples": [],
+      "provenance_pass": true,
+      "all_valid": true,
+      "cpu_seconds": 0.5061
+    },
+    "practice_arith": {
+      "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/out_practice/practice_arith_bank.jsonl",
+      "dataset": "practice",
+      "arm": "a3_arithmetic",
+      "sha256": "02570af08a1fecd9f6e55c759d7d9a447728999a6316cc0ad81c4495173bd358",
+      "size_bytes": 4487871,
+      "cohort_size": 20,
+      "puzzles_covered": 20,
+      "missing_cohort_puzzles": [],
+      "total_candidates": 1054,
+      "valid_candidates": 1054,
+      "invalid_candidates": 0,
+      "tkm2261_violations": [],
+      "out_of_cohort_ids": [],
+      "total_unique_normalized_producers": 5327,
+      "baseline_producers_on_covered": 2621,
+      "new_producers_vs_baseline": 2706,
+      "invalid_samples": [],
+      "provenance_pass": true,
+      "all_valid": true,
+      "cpu_seconds": 0.26
+    },
+    "scored_arith": {
+      "path": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/out_scored/scored_arith_bank.jsonl",
+      "dataset": "scored",
+      "arm": "a3_arithmetic",
+      "sha256": "54b9a25ec9234176b95eb938fb8131c51df62b8a83da4c687ac0153aa03e2a07",
+      "size_bytes": 20175705,
+      "cohort_size": 97,
+      "puzzles_covered": 97,
+      "missing_cohort_puzzles": [],
+      "total_candidates": 5376,
+      "valid_candidates": 5376,
+      "invalid_candidates": 0,
+      "tkm2261_violations": [],
+      "out_of_cohort_ids": [],
+      "total_unique_normalized_producers": 27216,
+      "baseline_producers_on_covered": 12372,
+      "new_producers_vs_baseline": 14846,
+      "invalid_samples": [],
+      "provenance_pass": true,
+      "all_valid": true,
+      "cpu_seconds": 1.1255
+    }
+  },
+  "combined_union_by_dataset": {
+    "practice": {
+      "puzzles_covered": 20,
+      "cohort_size": 20,
+      "total_unique_normalized_producers": 5927,
+      "new_producers_vs_baseline": 3306
+    },
+    "scored": {
+      "puzzles_covered": 97,
+      "cohort_size": 97,
+      "total_unique_normalized_producers": 31160,
+      "new_producers_vs_baseline": 18789
+    }
+  },
+  "all_banks_clean": true,
+  "total_cpu_seconds": 2.0352
+}

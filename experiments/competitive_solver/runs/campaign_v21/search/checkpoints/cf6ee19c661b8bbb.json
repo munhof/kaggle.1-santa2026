@@ -1,0 +1,10 @@
+{
+  "checkpoint_id": "cf6ee19c661b8bbb",
+  "contract_id": "7d9b877717766572c3195cf7bc3cdcdcbe26e613e5f33140ced197faf308263d",
+  "budget_tier": "T0",
+  "code_hash": "2f8265a9044deef6bc45ea061d98d85aa3ab0140d06b0cc49b26f9f5ff8ea6e8",
+  "checkpoint": {
+    "contract_sha256": "1918a0275a1b356702abd2cc5c150ff52ca3aef2b11c42515e6cf231c000c28d",
+    "min_steps": 5
+  }
+}

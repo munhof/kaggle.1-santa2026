@@ -1,0 +1,218 @@
+{
+  "cpu": 49.663495321,
+  "rss_kib": 362068,
+  "rows": [
+    {
+      "puzzle_id": "scored_0014",
+      "status": "TIME_LIMIT",
+      "mode": "finite_producer_bank",
+      "cpu": 10.011483826,
+      "peak_rss_kib": 229112,
+      "states": 2,
+      "unique_dags": 0,
+      "physical": 24,
+      "subproblems": {
+        "TIME_LIMIT": 2
+      },
+      "pending": 3,
+      "vars": 1696,
+      "constraints": 4014,
+      "size_initial": 1638,
+      "size_last": 1530
+    },
+    {
+      "puzzle_id": "scored_0131",
+      "status": "INFEASIBLE",
+      "mode": "finite_producer_bank",
+      "cpu": 1.20416576,
+      "peak_rss_kib": 116504,
+      "states": 1,
+      "unique_dags": 0,
+      "physical": 89,
+      "subproblems": {
+        "INFEASIBLE": 1
+      },
+      "pending": 0,
+      "vars": 567,
+      "constraints": 1300,
+      "size_initial": 511,
+      "size_last": 511
+    },
+    {
+      "puzzle_id": "scored_0221",
+      "status": "TIME_LIMIT",
+      "mode": "finite_producer_bank",
+      "cpu": 10.016464952,
+      "peak_rss_kib": 362068,
+      "states": 2,
+      "unique_dags": 0,
+      "physical": 34,
+      "subproblems": {
+        "TIME_LIMIT": 2
+      },
+      "pending": 3,
+      "vars": 3124,
+      "constraints": 7242,
+      "size_initial": 2319,
+      "size_last": 2268
+    },
+    {
+      "puzzle_id": "scored_0445",
+      "status": "INFEASIBLE",
+      "mode": "finite_producer_bank",
+      "cpu": 1.119749782,
+      "peak_rss_kib": 116888,
+      "states": 1,
+      "unique_dags": 0,
+      "physical": 227,
+      "subproblems": {
+        "INFEASIBLE": 1
+      },
+      "pending": 0,
+      "vars": 493,
+      "constraints": 1296,
+      "size_initial": 477,
+      "size_last": 477
+    },
+    {
+      "puzzle_id": "scored_0545",
+      "status": "INFEASIBLE",
+      "mode": "finite_producer_bank",
+      "cpu": 1.1491020520000002,
+      "peak_rss_kib": 116648,
+      "states": 1,
+      "unique_dags": 0,
+      "physical": 103,
+      "subproblems": {
+        "INFEASIBLE": 1
+      },
+      "pending": 0,
+      "vars": 614,
+      "constraints": 1428,
+      "size_initial": 521,
+      "size_last": 521
+    },
+    {
+      "puzzle_id": "scored_0630",
+      "status": "TIME_LIMIT",
+      "mode": "finite_producer_bank",
+      "cpu": 10.00086347,
+      "peak_rss_kib": 211388,
+      "states": 2,
+      "unique_dags": 0,
+      "physical": 25,
+      "subproblems": {
+        "TIME_LIMIT": 2
+      },
+      "pending": 3,
+      "vars": 1818,
+      "constraints": 4192,
+      "size_initial": 1397,
+      "size_last": 1333
+    },
+    {
+      "puzzle_id": "scored_0696",
+      "status": "INFEASIBLE",
+      "mode": "finite_producer_bank",
+      "cpu": 3.140736446,
+      "peak_rss_kib": 138792,
+      "states": 1,
+      "unique_dags": 0,
+      "physical": 73,
+      "subproblems": {
+        "INFEASIBLE": 1
+      },
+      "pending": 0,
+      "vars": 1512,
+      "constraints": 3705,
+      "size_initial": 1155,
+      "size_last": 1155
+    },
+    {
+      "puzzle_id": "scored_0769",
+      "status": "INFEASIBLE",
+      "mode": "finite_producer_bank",
+      "cpu": 1.091717132,
+      "peak_rss_kib": 116816,
+      "states": 1,
+      "unique_dags": 0,
+      "physical": 95,
+      "subproblems": {
+        "INFEASIBLE": 1
+      },
+      "pending": 0,
+      "vars": 609,
+      "constraints": 1416,
+      "size_initial": 541,
+      "size_last": 541
+    },
+    {
+      "puzzle_id": "scored_0798",
+      "status": "INFEASIBLE",
+      "mode": "full_arithmetic",
+      "cpu": 3.596699999999786e-05,
+      "peak_rss_kib": 26416,
+      "states": 1,
+      "unique_dags": 0,
+      "physical": 2,
+      "subproblems": {},
+      "pending": 0,
+      "vars": null,
+      "constraints": null,
+      "size_initial": null,
+      "size_last": null
+    },
+    {
+      "puzzle_id": "scored_0883",
+      "status": "INFEASIBLE",
+      "mode": "finite_producer_bank",
+      "cpu": 1.9257289389999999,
+      "peak_rss_kib": 117068,
+      "states": 1,
+      "unique_dags": 0,
+      "physical": 7,
+      "subproblems": {
+        "INFEASIBLE": 1
+      },
+      "pending": 0,
+      "vars": 71,
+      "constraints": 164,
+      "size_initial": 60,
+      "size_last": 60
+    },
+    {
+      "puzzle_id": "scored_0887",
+      "status": "INFEASIBLE",
+      "mode": "full_arithmetic",
+      "cpu": 6.802699999999828e-05,
+      "peak_rss_kib": 26216,
+      "states": 3,
+      "unique_dags": 0,
+      "physical": 3,
+      "subproblems": {},
+      "pending": 0,
+      "vars": null,
+      "constraints": null,
+      "size_initial": null,
+      "size_last": null
+    },
+    {
+      "puzzle_id": "scored_0989",
+      "status": "TIME_LIMIT",
+      "mode": "finite_producer_bank",
+      "cpu": 10.003378968,
+      "peak_rss_kib": 185304,
+      "states": 2,
+      "unique_dags": 0,
+      "physical": 77,
+      "subproblems": {
+        "TIME_LIMIT": 2
+      },
+      "pending": 3,
+      "vars": 2280,
+      "constraints": 5687,
+      "size_initial": 2183,
+      "size_last": 2143
+    }
+  ]
+}

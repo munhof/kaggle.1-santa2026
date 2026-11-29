@@ -1,0 +1,9 @@
+{
+  "cpu_seconds": 15.786334,
+  "cpu_python_seconds": 0.459422,
+  "cpu_children_seconds": 15.326912,
+  "max_rss_kib": 32772,
+  "max_rss_python_kib": 32772,
+  "max_rss_child_kib": 32644,
+  "wall_seconds": 15.748809859000175
+}

@@ -1,0 +1,39 @@
+{
+  "replay": {
+    "practice": {
+      "accepted": {
+        "practice_0005": 3,
+        "practice_0116": 2,
+        "practice_0076": 1,
+        "practice_0057": 1,
+        "practice_0118": 2,
+        "practice_0078": 1,
+        "practice_0099": 1,
+        "practice_0109": 1,
+        "practice_0030": 1,
+        "practice_0066": 1,
+        "practice_0042": 3,
+        "practice_0016": 11,
+        "practice_0143": 2,
+        "practice_0158": 2
+      },
+      "saved": 32
+    },
+    "scored": {
+      "accepted": {},
+      "saved": 0
+    }
+  },
+  "sha256": {
+    "test_joint.py": "d301d60c9fd7b024bfd226f76f1755e66d1c42a543adef6ceabd6c418b73f608",
+    "joint.py": "cdfc849f021757c259768b7e155e56b0054a01961cfe30fa43f96e87c93ed571",
+    "practice.csv": "77dafb8f4aa26cf2687fb629a8ce04daa865cad12fe413f54038a2e4b5f6d1e7",
+    "practice_results.jsonl": "2ade7dc7c615dd37bc08127c9e9450a9c12b1998649da2ee2944e7666c011303",
+    "scored.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "scored_results.jsonl": "55f08dffa6d35335f408103a3cc80b8ebfa387d154480004108d9cbd8893b337",
+    "manifest.json": "7c257c06b798c76cedda9442ac2358d0284c3553a61a3b2af5da27d4f9450eea",
+    "summary.json": "905842840da8143a97cd72f3ba74c79416d55d224fd247205f3614b7fd9950ed",
+    "report.md": "cf3cb1d8d40c0ede2eccfdbdbad254895414c4b3f5c89833f24b0747518313c2"
+  },
+  "tests_passed": 3
+}

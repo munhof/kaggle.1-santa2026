@@ -1,0 +1,8 @@
+{
+  "experiments/competitive_solver/runs/campaign_v1/audit/reconstruct.py": "9c609f88bf7227810adcb610ce9123681fab25a6b4cb8865bae2b8d7a99dfa7f",
+  "experiments/competitive_solver/runs/campaign_v1/audit/historical_slots.jsonl": "3cd355a664fb187e73f063ea41058f67341bc05fc5923b44b69f1d0a91fd82f0",
+  "experiments/competitive_solver/runs/campaign_v1/audit/reconstructed_candidates.jsonl": "39a06a79e0114efea2f7c1326c52d238aff25a8dd4c188f9a599e393ada7e583",
+  "experiments/competitive_solver/runs/campaign_v1/audit/count_comparison.jsonl": "1a2912f2ebed07e9dabc4cf6209d1287dec6114d237c5569d9af2152f24f8911",
+  "experiments/competitive_solver/runs/campaign_v1/audit/summary.json": "d7356c28932d708fb152871f76641a948ce1845854617a49cd9bac408654b59d",
+  "experiments/competitive_solver/runs/campaign_v1/audit/report.md": "179d2f72f7fbf2ea955b07c8b84997a472b7b969d377575f5d5c62189d57aa75"
+}

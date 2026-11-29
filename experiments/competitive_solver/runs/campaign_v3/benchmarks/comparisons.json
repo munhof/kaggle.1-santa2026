@@ -1,0 +1,729 @@
+{
+  "multi_target": {
+    "('hybrid', True, 100)": [
+      {
+        "id": "practice_0005",
+        "completed": 22,
+        "attempts": 23,
+        "cpu": 0.700579075,
+        "best": 519,
+        "private": 468,
+        "recomputations": 18,
+        "matched_horizon_cpu": 0.021709002999999782,
+        "matched_best": null
+      },
+      {
+        "id": "practice_0002",
+        "completed": 16,
+        "attempts": 17,
+        "cpu": 0.7002469979999999,
+        "best": 660,
+        "private": 604,
+        "recomputations": 28,
+        "matched_horizon_cpu": 0.026781712000000013,
+        "matched_best": null
+      },
+      {
+        "id": "practice_0001",
+        "completed": 26,
+        "attempts": 27,
+        "cpu": 0.7003380959999994,
+        "best": 316,
+        "private": 282,
+        "recomputations": 5,
+        "matched_horizon_cpu": 0.01294539599999922,
+        "matched_best": null
+      },
+      {
+        "id": "practice_0004",
+        "completed": 28,
+        "attempts": 28,
+        "cpu": 0.6993867139999992,
+        "best": 295,
+        "private": 255,
+        "recomputations": 7,
+        "matched_horizon_cpu": 0.011806319000001508,
+        "matched_best": null
+      },
+      {
+        "id": "practice_0039",
+        "completed": 100,
+        "attempts": 100,
+        "cpu": 0.028986081999999413,
+        "best": 6,
+        "private": 5,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": null
+      }
+    ],
+    "('ordering', True, 100)": [
+      {
+        "id": "practice_0005",
+        "completed": 53,
+        "attempts": 53,
+        "cpu": 0.699514121,
+        "best": 574,
+        "private": 525,
+        "recomputations": 22,
+        "matched_horizon_cpu": 0.021709002999999782,
+        "matched_best": 986
+      },
+      {
+        "id": "practice_0002",
+        "completed": 48,
+        "attempts": 49,
+        "cpu": 0.7006128590000005,
+        "best": 686,
+        "private": 641,
+        "recomputations": 20,
+        "matched_horizon_cpu": 0.026781712000000013,
+        "matched_best": 873
+      },
+      {
+        "id": "practice_0001",
+        "completed": 72,
+        "attempts": 73,
+        "cpu": 0.7006404590000006,
+        "best": 360,
+        "private": 338,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.01294539599999922,
+        "matched_best": 448
+      },
+      {
+        "id": "practice_0004",
+        "completed": 76,
+        "attempts": 77,
+        "cpu": 0.7001778260000009,
+        "best": 338,
+        "private": 312,
+        "recomputations": 4,
+        "matched_horizon_cpu": 0.011806319000001508,
+        "matched_best": 429
+      },
+      {
+        "id": "practice_0039",
+        "completed": 100,
+        "attempts": 100,
+        "cpu": 0.018881196999998906,
+        "best": 8,
+        "private": 7,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": 8
+      }
+    ],
+    "('shared', True, 100)": [
+      {
+        "id": "practice_0005",
+        "completed": 49,
+        "attempts": 49,
+        "cpu": 0.6998209659999999,
+        "best": 573,
+        "private": 525,
+        "recomputations": 21,
+        "matched_horizon_cpu": 0.021709002999999782,
+        "matched_best": 988
+      },
+      {
+        "id": "practice_0002",
+        "completed": 44,
+        "attempts": 44,
+        "cpu": 0.6965306169999996,
+        "best": 686,
+        "private": 641,
+        "recomputations": 20,
+        "matched_horizon_cpu": 0.026781712000000013,
+        "matched_best": 873
+      },
+      {
+        "id": "practice_0001",
+        "completed": 63,
+        "attempts": 64,
+        "cpu": 0.7005617919999985,
+        "best": 360,
+        "private": 338,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.01294539599999922,
+        "matched_best": 448
+      },
+      {
+        "id": "practice_0004",
+        "completed": 72,
+        "attempts": 73,
+        "cpu": 0.7006207509999989,
+        "best": 337,
+        "private": 312,
+        "recomputations": 3,
+        "matched_horizon_cpu": 0.011806319000001508,
+        "matched_best": 429
+      },
+      {
+        "id": "practice_0039",
+        "completed": 100,
+        "attempts": 100,
+        "cpu": 0.02099290099999962,
+        "best": 8,
+        "private": 7,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": null
+      }
+    ],
+    "('residual', True, 100)": [
+      {
+        "id": "practice_0005",
+        "completed": 29,
+        "attempts": 30,
+        "cpu": 0.7008296660000002,
+        "best": 530,
+        "private": 479,
+        "recomputations": 19,
+        "matched_horizon_cpu": 0.021709002999999782,
+        "matched_best": null
+      },
+      {
+        "id": "practice_0002",
+        "completed": 24,
+        "attempts": 25,
+        "cpu": 0.700762447999999,
+        "best": 665,
+        "private": 609,
+        "recomputations": 24,
+        "matched_horizon_cpu": 0.026781712000000013,
+        "matched_best": null
+      },
+      {
+        "id": "practice_0001",
+        "completed": 39,
+        "attempts": 40,
+        "cpu": 0.7005285269999995,
+        "best": 343,
+        "private": 312,
+        "recomputations": 4,
+        "matched_horizon_cpu": 0.01294539599999922,
+        "matched_best": null
+      },
+      {
+        "id": "practice_0004",
+        "completed": 42,
+        "attempts": 43,
+        "cpu": 0.7004288100000018,
+        "best": 320,
+        "private": 288,
+        "recomputations": 5,
+        "matched_horizon_cpu": 0.011806319000001508,
+        "matched_best": null
+      },
+      {
+        "id": "practice_0039",
+        "completed": 100,
+        "attempts": 100,
+        "cpu": 0.022054347000000973,
+        "best": 6,
+        "private": 5,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": null
+      }
+    ],
+    "('multiplicative', True, 100)": [
+      {
+        "id": "practice_0005",
+        "completed": 45,
+        "attempts": 46,
+        "cpu": 0.7004314630000001,
+        "best": 558,
+        "private": 510,
+        "recomputations": 20,
+        "matched_horizon_cpu": 0.021709002999999782,
+        "matched_best": 942
+      },
+      {
+        "id": "practice_0002",
+        "completed": 36,
+        "attempts": 37,
+        "cpu": 0.7004243589999994,
+        "best": 654,
+        "private": 611,
+        "recomputations": 14,
+        "matched_horizon_cpu": 0.026781712000000013,
+        "matched_best": 834
+      },
+      {
+        "id": "practice_0001",
+        "completed": 55,
+        "attempts": 55,
+        "cpu": 0.6994816680000007,
+        "best": 318,
+        "private": 283,
+        "recomputations": 5,
+        "matched_horizon_cpu": 0.01294539599999922,
+        "matched_best": null
+      },
+      {
+        "id": "practice_0004",
+        "completed": 61,
+        "attempts": 62,
+        "cpu": 0.7004511879999988,
+        "best": 309,
+        "private": 279,
+        "recomputations": 2,
+        "matched_horizon_cpu": 0.011806319000001508,
+        "matched_best": 404
+      },
+      {
+        "id": "practice_0039",
+        "completed": 100,
+        "attempts": 100,
+        "cpu": 0.018976759999997483,
+        "best": 8,
+        "private": 7,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": null
+      }
+    ],
+    "('individual', True, 100)": [
+      {
+        "id": "practice_0005",
+        "completed": 1,
+        "attempts": 1,
+        "cpu": 0.021709002999999782,
+        "best": 1643,
+        "private": 1573,
+        "recomputations": 38,
+        "matched_horizon_cpu": 0.021709002999999782,
+        "matched_best": 1643
+      },
+      {
+        "id": "practice_0002",
+        "completed": 1,
+        "attempts": 1,
+        "cpu": 0.026781712000000013,
+        "best": 1993,
+        "private": 1949,
+        "recomputations": 18,
+        "matched_horizon_cpu": 0.026781712000000013,
+        "matched_best": 1993
+      },
+      {
+        "id": "practice_0001",
+        "completed": 1,
+        "attempts": 1,
+        "cpu": 0.01294539599999922,
+        "best": 1021,
+        "private": 950,
+        "recomputations": 46,
+        "matched_horizon_cpu": 0.01294539599999922,
+        "matched_best": 1021
+      },
+      {
+        "id": "practice_0004",
+        "completed": 1,
+        "attempts": 1,
+        "cpu": 0.011806319000001508,
+        "best": 956,
+        "private": 862,
+        "recomputations": 69,
+        "matched_horizon_cpu": 0.011806319000001508,
+        "matched_best": 956
+      },
+      {
+        "id": "practice_0039",
+        "completed": 1,
+        "attempts": 1,
+        "cpu": 0.0,
+        "best": 8,
+        "private": 7,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": 8
+      }
+    ]
+  },
+  "physical_search": {
+    "('hybrid', False, 100)": [
+      {
+        "id": "practice_0005",
+        "completed": 3,
+        "attempts": 4,
+        "cpu": 1.0010140850000004,
+        "best": 495,
+        "private": 453,
+        "recomputations": 0,
+        "matched_horizon_cpu": 1.0010140850000004,
+        "matched_best": 495
+      },
+      {
+        "id": "practice_0002",
+        "completed": 2,
+        "attempts": 3,
+        "cpu": 1.0002584769999991,
+        "best": 780,
+        "private": 742,
+        "recomputations": 0,
+        "matched_horizon_cpu": 1.0002584769999991,
+        "matched_best": 780
+      },
+      {
+        "id": "practice_0001",
+        "completed": 8,
+        "attempts": 9,
+        "cpu": 1.0003408569999994,
+        "best": 300,
+        "private": 263,
+        "recomputations": 0,
+        "matched_horizon_cpu": 1.0003408569999994,
+        "matched_best": 300
+      },
+      {
+        "id": "practice_0004",
+        "completed": 9,
+        "attempts": 10,
+        "cpu": 1.0007635109999988,
+        "best": 265,
+        "private": 230,
+        "recomputations": 0,
+        "matched_horizon_cpu": 1.000089384999999,
+        "matched_best": 265
+      },
+      {
+        "id": "practice_0039",
+        "completed": 100,
+        "attempts": 100,
+        "cpu": 0.09600093899999962,
+        "best": 6,
+        "private": 5,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.09600093899999962,
+        "matched_best": 6
+      }
+    ],
+    "('hybrid', True, 100)": [
+      {
+        "id": "practice_0005",
+        "completed": 3,
+        "attempts": 4,
+        "cpu": 1.0011556770000007,
+        "best": 518,
+        "private": 484,
+        "recomputations": 0,
+        "matched_horizon_cpu": 1.0010140850000004,
+        "matched_best": 518
+      },
+      {
+        "id": "practice_0002",
+        "completed": 2,
+        "attempts": 3,
+        "cpu": 1.000322142,
+        "best": 779,
+        "private": 749,
+        "recomputations": 0,
+        "matched_horizon_cpu": 1.0002584769999991,
+        "matched_best": 779
+      },
+      {
+        "id": "practice_0001",
+        "completed": 7,
+        "attempts": 8,
+        "cpu": 1.0004039969999994,
+        "best": 311,
+        "private": 282,
+        "recomputations": 0,
+        "matched_horizon_cpu": 1.0003408569999994,
+        "matched_best": 311
+      },
+      {
+        "id": "practice_0004",
+        "completed": 8,
+        "attempts": 9,
+        "cpu": 1.000089384999999,
+        "best": 286,
+        "private": 255,
+        "recomputations": 0,
+        "matched_horizon_cpu": 1.000089384999999,
+        "matched_best": 286
+      },
+      {
+        "id": "practice_0039",
+        "completed": 100,
+        "attempts": 100,
+        "cpu": 0.09982970700000138,
+        "best": 6,
+        "private": 5,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.09600093899999962,
+        "matched_best": 6
+      }
+    ]
+  },
+  "multi_start": {
+    "('hybrid', True, 1)": [
+      {
+        "id": "practice_0039",
+        "completed": 1,
+        "attempts": 1,
+        "cpu": 0.0009997770000005346,
+        "best": 6,
+        "private": 5,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0009997770000005346,
+        "matched_best": 6
+      },
+      {
+        "id": "practice_0047",
+        "completed": 1,
+        "attempts": 1,
+        "cpu": 0.0,
+        "best": 2,
+        "private": 2,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": 2
+      }
+    ],
+    "('hybrid', True, 10)": [
+      {
+        "id": "practice_0039",
+        "completed": 10,
+        "attempts": 10,
+        "cpu": 0.0029589439999995193,
+        "best": 6,
+        "private": 5,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0009997770000005346,
+        "matched_best": 6
+      },
+      {
+        "id": "practice_0047",
+        "completed": 10,
+        "attempts": 10,
+        "cpu": 0.0009907519999998726,
+        "best": 2,
+        "private": 2,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": null
+      }
+    ],
+    "('hybrid', True, 100)": [
+      {
+        "id": "practice_0039",
+        "completed": 100,
+        "attempts": 100,
+        "cpu": 0.029819014000000976,
+        "best": 6,
+        "private": 5,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0009997770000005346,
+        "matched_best": 6
+      },
+      {
+        "id": "practice_0047",
+        "completed": 100,
+        "attempts": 100,
+        "cpu": 0.01094883300000049,
+        "best": 2,
+        "private": 2,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": 2
+      }
+    ],
+    "('adaptive', True, 100)": [
+      {
+        "id": "practice_0039",
+        "completed": 18,
+        "attempts": 18,
+        "cpu": 0.0038473629999984382,
+        "best": 6,
+        "private": 5,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0009997770000005346,
+        "matched_best": 6
+      },
+      {
+        "id": "practice_0047",
+        "completed": 18,
+        "attempts": 18,
+        "cpu": 0.0020183589999973606,
+        "best": 2,
+        "private": 2,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.0,
+        "matched_best": 2
+      }
+    ]
+  },
+  "benchmarks": {
+    "('adaptive', True, 100)": [
+      {
+        "id": "scored_0002",
+        "completed": 18,
+        "attempts": 18,
+        "cpu": 0.34959539100000114,
+        "best": 772,
+        "private": 699,
+        "recomputations": 44,
+        "matched_horizon_cpu": 0.34959539100000114,
+        "matched_best": 772
+      },
+      {
+        "id": "scored_0100",
+        "completed": 26,
+        "attempts": 26,
+        "cpu": 0.3688826200000008,
+        "best": 467,
+        "private": 421,
+        "recomputations": 20,
+        "matched_horizon_cpu": 0.3688826200000008,
+        "matched_best": 467
+      },
+      {
+        "id": "scored_0148",
+        "completed": 21,
+        "attempts": 21,
+        "cpu": 0.45911009099999944,
+        "best": 557,
+        "private": 498,
+        "recomputations": 29,
+        "matched_horizon_cpu": 0.45911009099999944,
+        "matched_best": 557
+      },
+      {
+        "id": "scored_0159",
+        "completed": 22,
+        "attempts": 22,
+        "cpu": 0.8724923579999988,
+        "best": 715,
+        "private": 671,
+        "recomputations": 11,
+        "matched_horizon_cpu": 0.8724923579999988,
+        "matched_best": 715
+      },
+      {
+        "id": "scored_0221",
+        "completed": 26,
+        "attempts": 26,
+        "cpu": 0.07697786199999967,
+        "best": 80,
+        "private": 64,
+        "recomputations": 2,
+        "matched_horizon_cpu": 0.07697786199999967,
+        "matched_best": 80
+      },
+      {
+        "id": "scored_0248",
+        "completed": 29,
+        "attempts": 29,
+        "cpu": 0.8095557450000008,
+        "best": 511,
+        "private": 456,
+        "recomputations": 22,
+        "matched_horizon_cpu": 0.8095557450000008,
+        "matched_best": 511
+      },
+      {
+        "id": "scored_0256",
+        "completed": 36,
+        "attempts": 36,
+        "cpu": 0.5189436550000011,
+        "best": 195,
+        "private": 155,
+        "recomputations": 5,
+        "matched_horizon_cpu": 0.5189436550000011,
+        "matched_best": 195
+      },
+      {
+        "id": "scored_0479",
+        "completed": 22,
+        "attempts": 22,
+        "cpu": 0.504683662999998,
+        "best": 298,
+        "private": 250,
+        "recomputations": 9,
+        "matched_horizon_cpu": 0.504683662999998,
+        "matched_best": 298
+      },
+      {
+        "id": "scored_0514",
+        "completed": 22,
+        "attempts": 22,
+        "cpu": 0.42984791599999994,
+        "best": 655,
+        "private": 599,
+        "recomputations": 29,
+        "matched_horizon_cpu": 0.42984791599999994,
+        "matched_best": 655
+      },
+      {
+        "id": "scored_0550",
+        "completed": 18,
+        "attempts": 18,
+        "cpu": 0.24772469600000235,
+        "best": 428,
+        "private": 364,
+        "recomputations": 33,
+        "matched_horizon_cpu": 0.24772469600000235,
+        "matched_best": 428
+      },
+      {
+        "id": "scored_0798",
+        "completed": 18,
+        "attempts": 18,
+        "cpu": 0.001936656999998121,
+        "best": 2,
+        "private": 2,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.001936656999998121,
+        "matched_best": 2
+      },
+      {
+        "id": "scored_0883",
+        "completed": 18,
+        "attempts": 18,
+        "cpu": 0.004000105999999448,
+        "best": 7,
+        "private": 4,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.004000105999999448,
+        "matched_best": 7
+      },
+      {
+        "id": "scored_0884",
+        "completed": 18,
+        "attempts": 18,
+        "cpu": 0.2569449430000006,
+        "best": 281,
+        "private": 241,
+        "recomputations": 7,
+        "matched_horizon_cpu": 0.2569449430000006,
+        "matched_best": 281
+      },
+      {
+        "id": "scored_0887",
+        "completed": 18,
+        "attempts": 18,
+        "cpu": 0.00194939700000063,
+        "best": 4,
+        "private": 3,
+        "recomputations": 0,
+        "matched_horizon_cpu": 0.00194939700000063,
+        "matched_best": 4
+      },
+      {
+        "id": "scored_0996",
+        "completed": 23,
+        "attempts": 23,
+        "cpu": 0.316809297999999,
+        "best": 392,
+        "private": 355,
+        "recomputations": 8,
+        "matched_horizon_cpu": 0.316809297999999,
+        "matched_best": 392
+      }
+    ]
+  }
+}

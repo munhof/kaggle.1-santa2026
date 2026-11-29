@@ -1,0 +1,694 @@
+{
+  "benchmark_id": "e2_global_improvement_v1",
+  "total_cases": 20,
+  "families": [
+    "independent",
+    "shared",
+    "mixed",
+    "multiplicative",
+    "tiny"
+  ],
+  "splits": {
+    "dev": [
+      "practice_0038",
+      "practice_0006",
+      "practice_0118",
+      "practice_0108",
+      "practice_0098"
+    ],
+    "calibration": [
+      "practice_0150",
+      "practice_0157",
+      "practice_0160",
+      "practice_0063",
+      "practice_0128"
+    ],
+    "holdout": [
+      "practice_0013",
+      "practice_0104",
+      "practice_0152",
+      "practice_0126",
+      "practice_0025",
+      "practice_0127",
+      "practice_0010",
+      "practice_0109",
+      "practice_0050",
+      "practice_0125"
+    ]
+  },
+  "synthesizer_inputs_path": "e2_synthesizer_inputs.json",
+  "synthesizer_inputs_sha256": "737d61c3b68ced8298f1faa1f70b5c78874c6eaa6e74a024cad2118499e60c6d",
+  "witnesses_path": "e2_witnesses_private.json",
+  "witnesses_sha256": "7cbcfff727d6214c208fa62d2c6b00f301f4de657860b7cae88895561fe7b8cf",
+  "g10_control": {
+    "practice_0038": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 1099,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 83,
+      "g10_best_phys": 83,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.0993,
+      "g10_best_steps": 83
+    },
+    "practice_0150": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 2447,
+      "contracts_tested": 20,
+      "sat_count": 1,
+      "incumbent_len": 969,
+      "g10_best_phys": 969,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.8001,
+      "g10_best_steps": 969
+    },
+    "practice_0013": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 2593,
+      "contracts_tested": 20,
+      "sat_count": 9,
+      "incumbent_len": 1090,
+      "g10_best_phys": 1090,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.8747,
+      "g10_best_steps": 1090
+    },
+    "practice_0104": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 2640,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 1132,
+      "g10_best_phys": 1132,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.7681,
+      "g10_best_steps": 1132
+    },
+    "practice_0006": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 289,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 100,
+      "g10_best_phys": 100,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.067,
+      "g10_best_steps": 100
+    },
+    "practice_0157": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 609,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 464,
+      "g10_best_phys": 464,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.3245,
+      "g10_best_steps": 464
+    },
+    "practice_0152": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 1121,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 495,
+      "g10_best_phys": 495,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.3872,
+      "g10_best_steps": 495
+    },
+    "practice_0126": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 1482,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 538,
+      "g10_best_phys": 538,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.4513,
+      "g10_best_steps": 538
+    },
+    "practice_0118": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 235,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 98,
+      "g10_best_phys": 98,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.0604,
+      "g10_best_steps": 98
+    },
+    "practice_0160": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 426,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 513,
+      "g10_best_phys": 513,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.3248,
+      "g10_best_steps": 513
+    },
+    "practice_0025": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 1359,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 486,
+      "g10_best_phys": 486,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.4103,
+      "g10_best_steps": 486
+    },
+    "practice_0127": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 895,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 545,
+      "g10_best_phys": 545,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.4,
+      "g10_best_steps": 545
+    },
+    "practice_0108": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 1054,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 313,
+      "g10_best_phys": 313,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.2999,
+      "g10_best_steps": 313
+    },
+    "practice_0063": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 1502,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 384,
+      "g10_best_phys": 384,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.3413,
+      "g10_best_steps": 384
+    },
+    "practice_0010": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 453,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 370,
+      "g10_best_phys": 370,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.2821,
+      "g10_best_steps": 370
+    },
+    "practice_0109": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 1113,
+      "contracts_tested": 20,
+      "sat_count": 0,
+      "incumbent_len": 380,
+      "g10_best_phys": 380,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.2993,
+      "g10_best_steps": 380
+    },
+    "practice_0098": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 0,
+      "contracts_tested": 0,
+      "sat_count": 0,
+      "incumbent_len": 2,
+      "g10_best_phys": 2,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 8.8e-05,
+      "g10_best_steps": 2
+    },
+    "practice_0128": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 0,
+      "contracts_tested": 0,
+      "sat_count": 0,
+      "incumbent_len": 4,
+      "g10_best_phys": 4,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 7.8e-05,
+      "g10_best_steps": 4
+    },
+    "practice_0050": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 0,
+      "contracts_tested": 0,
+      "sat_count": 0,
+      "incumbent_len": 6,
+      "g10_best_phys": 6,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 0.0001,
+      "g10_best_steps": 6
+    },
+    "practice_0125": {
+      "executed": true,
+      "recovered": false,
+      "contracts_mined": 0,
+      "contracts_tested": 0,
+      "sat_count": 0,
+      "incumbent_len": 4,
+      "g10_best_phys": 4,
+      "g10_physical_saved": 0,
+      "cpu_seconds": 3.7e-05,
+      "g10_best_steps": 4
+    }
+  },
+  "g10_control_protocol": {
+    "engine": "cycle_g10_scaffold01 (mine_internal_scaffolds + solve_contract g8)",
+    "budget_per_contract_s": 0.25,
+    "max_contracts": 25,
+    "total_g10_cpu_s": 6.1904,
+    "g10_cases_recovered": 0
+  },
+  "cases": [
+    {
+      "puzzle_id": "practice_0038",
+      "family": "independent",
+      "design_tier": "medium",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 83,
+      "witness_len": 35,
+      "known_gap": 48,
+      "g10_control": {
+        "contracts_mined": 1099,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 83,
+        "g10_best_phys": 83,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.0993
+      },
+      "g10_recovered": false,
+      "split": "dev"
+    },
+    {
+      "puzzle_id": "practice_0150",
+      "family": "independent",
+      "design_tier": "hard",
+      "incumbent_method": "bisection_reuse_sched",
+      "incumbent_len": 969,
+      "witness_len": 183,
+      "known_gap": 786,
+      "g10_control": {
+        "contracts_mined": 2447,
+        "contracts_tested": 20,
+        "sat_count": 1,
+        "incumbent_len": 969,
+        "g10_best_phys": 969,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.8001
+      },
+      "g10_recovered": false,
+      "split": "calibration"
+    },
+    {
+      "puzzle_id": "practice_0013",
+      "family": "independent",
+      "design_tier": "hard",
+      "incumbent_method": "bisection_reuse_sched",
+      "incumbent_len": 1090,
+      "witness_len": 190,
+      "known_gap": 900,
+      "g10_control": {
+        "contracts_mined": 2593,
+        "contracts_tested": 20,
+        "sat_count": 9,
+        "incumbent_len": 1090,
+        "g10_best_phys": 1090,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.8747
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    },
+    {
+      "puzzle_id": "practice_0104",
+      "family": "independent",
+      "design_tier": "hard",
+      "incumbent_method": "bisection_reuse_sched",
+      "incumbent_len": 1132,
+      "witness_len": 201,
+      "known_gap": 931,
+      "g10_control": {
+        "contracts_mined": 2640,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 1132,
+        "g10_best_phys": 1132,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.7681
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    },
+    {
+      "puzzle_id": "practice_0006",
+      "family": "shared",
+      "design_tier": "medium",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 100,
+      "witness_len": 27,
+      "known_gap": 73,
+      "g10_control": {
+        "contracts_mined": 289,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 100,
+        "g10_best_phys": 100,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.067
+      },
+      "g10_recovered": false,
+      "split": "dev"
+    },
+    {
+      "puzzle_id": "practice_0157",
+      "family": "shared",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 464,
+      "witness_len": 117,
+      "known_gap": 347,
+      "g10_control": {
+        "contracts_mined": 609,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 464,
+        "g10_best_phys": 464,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.3245
+      },
+      "g10_recovered": false,
+      "split": "calibration"
+    },
+    {
+      "puzzle_id": "practice_0152",
+      "family": "shared",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 495,
+      "witness_len": 140,
+      "known_gap": 355,
+      "g10_control": {
+        "contracts_mined": 1121,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 495,
+        "g10_best_phys": 495,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.3872
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    },
+    {
+      "puzzle_id": "practice_0126",
+      "family": "shared",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 538,
+      "witness_len": 141,
+      "known_gap": 397,
+      "g10_control": {
+        "contracts_mined": 1482,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 538,
+        "g10_best_phys": 538,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.4513
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    },
+    {
+      "puzzle_id": "practice_0118",
+      "family": "mixed",
+      "design_tier": "medium",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 98,
+      "witness_len": 33,
+      "known_gap": 65,
+      "g10_control": {
+        "contracts_mined": 235,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 98,
+        "g10_best_phys": 98,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.0604
+      },
+      "g10_recovered": false,
+      "split": "dev"
+    },
+    {
+      "puzzle_id": "practice_0160",
+      "family": "mixed",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 513,
+      "witness_len": 159,
+      "known_gap": 354,
+      "g10_control": {
+        "contracts_mined": 426,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 513,
+        "g10_best_phys": 513,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.3248
+      },
+      "g10_recovered": false,
+      "split": "calibration"
+    },
+    {
+      "puzzle_id": "practice_0025",
+      "family": "mixed",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 486,
+      "witness_len": 168,
+      "known_gap": 318,
+      "g10_control": {
+        "contracts_mined": 1359,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 486,
+        "g10_best_phys": 486,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.4103
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    },
+    {
+      "puzzle_id": "practice_0127",
+      "family": "mixed",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 545,
+      "witness_len": 174,
+      "known_gap": 371,
+      "g10_control": {
+        "contracts_mined": 895,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 545,
+        "g10_best_phys": 545,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.4
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    },
+    {
+      "puzzle_id": "practice_0108",
+      "family": "multiplicative",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 313,
+      "witness_len": 104,
+      "known_gap": 209,
+      "g10_control": {
+        "contracts_mined": 1054,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 313,
+        "g10_best_phys": 313,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.2999
+      },
+      "g10_recovered": false,
+      "split": "dev"
+    },
+    {
+      "puzzle_id": "practice_0063",
+      "family": "multiplicative",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 384,
+      "witness_len": 118,
+      "known_gap": 266,
+      "g10_control": {
+        "contracts_mined": 1502,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 384,
+        "g10_best_phys": 384,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.3413
+      },
+      "g10_recovered": false,
+      "split": "calibration"
+    },
+    {
+      "puzzle_id": "practice_0010",
+      "family": "multiplicative",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 370,
+      "witness_len": 126,
+      "known_gap": 244,
+      "g10_control": {
+        "contracts_mined": 453,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 370,
+        "g10_best_phys": 370,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.2821
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    },
+    {
+      "puzzle_id": "practice_0109",
+      "family": "multiplicative",
+      "design_tier": "hard",
+      "incumbent_method": "rings_sched",
+      "incumbent_len": 380,
+      "witness_len": 127,
+      "known_gap": 253,
+      "g10_control": {
+        "contracts_mined": 1113,
+        "contracts_tested": 20,
+        "sat_count": 0,
+        "incumbent_len": 380,
+        "g10_best_phys": 380,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.2993
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    },
+    {
+      "puzzle_id": "practice_0098",
+      "family": "tiny",
+      "design_tier": "easy",
+      "incumbent_method": "multirings_reuse_sched",
+      "incumbent_len": 2,
+      "witness_len": 1,
+      "known_gap": 1,
+      "g10_control": {
+        "contracts_mined": 0,
+        "contracts_tested": 0,
+        "sat_count": 0,
+        "incumbent_len": 2,
+        "g10_best_phys": 2,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.0
+      },
+      "g10_recovered": false,
+      "split": "dev"
+    },
+    {
+      "puzzle_id": "practice_0128",
+      "family": "tiny",
+      "design_tier": "easy",
+      "incumbent_method": "bisection_sched",
+      "incumbent_len": 4,
+      "witness_len": 2,
+      "known_gap": 2,
+      "g10_control": {
+        "contracts_mined": 0,
+        "contracts_tested": 0,
+        "sat_count": 0,
+        "incumbent_len": 4,
+        "g10_best_phys": 4,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.0
+      },
+      "g10_recovered": false,
+      "split": "calibration"
+    },
+    {
+      "puzzle_id": "practice_0050",
+      "family": "tiny",
+      "design_tier": "easy",
+      "incumbent_method": "bisection_reuse_sched",
+      "incumbent_len": 6,
+      "witness_len": 3,
+      "known_gap": 3,
+      "g10_control": {
+        "contracts_mined": 0,
+        "contracts_tested": 0,
+        "sat_count": 0,
+        "incumbent_len": 6,
+        "g10_best_phys": 6,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.0001
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    },
+    {
+      "puzzle_id": "practice_0125",
+      "family": "tiny",
+      "design_tier": "easy",
+      "incumbent_method": "multirings_reuse_sched",
+      "incumbent_len": 4,
+      "witness_len": 3,
+      "known_gap": 1,
+      "g10_control": {
+        "contracts_mined": 0,
+        "contracts_tested": 0,
+        "sat_count": 0,
+        "incumbent_len": 4,
+        "g10_best_phys": 4,
+        "g10_physical_saved": 0,
+        "cpu_seconds": 0.0
+      },
+      "g10_recovered": false,
+      "split": "holdout"
+    }
+  ]
+}

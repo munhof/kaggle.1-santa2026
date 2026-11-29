@@ -1,0 +1,50 @@
+{
+  "schema_version": "g8_certificate_v1",
+  "recorded_at_utc": "2026-11-27T14:20:17.561584+00:00",
+  "puzzle_id": "scored_0989",
+  "starting_values": [
+    74,
+    151,
+    158,
+    170,
+    197,
+    403
+  ],
+  "targets": [
+    217458847813,
+    358362542611,
+    413299208618,
+    492384805788,
+    496143951546,
+    703692130483,
+    712242706397,
+    796747633590,
+    804302477447,
+    928481538668,
+    935679221141,
+    981066914221
+  ],
+  "value_limit": 2107945399238,
+  "target_length": 76,
+  "incumbent_length": 77,
+  "method": "A3_milp_M2",
+  "model_type": "finite_producer_bank_milp",
+  "is_globally_complete": false,
+  "optimality_scope": "restricted_model_only",
+  "restrictions": {
+    "type": "finite_producer_bank",
+    "bank": "G6-A C3 frozen pool",
+    "pool_rules_before": 2183,
+    "pool_rules_after": 2172,
+    "pool_sha256": "d9cf69db2b0d8ddc3289868744d87b9c0eb488184b53abda99ec6ba095dae09b",
+    "formulation": "M2"
+  },
+  "solver_status": "INFEASIBLE",
+  "solver_message": "",
+  "variables": 4022,
+  "constraints": 7421,
+  "states_explored": 0,
+  "cpu_seconds": 3.787017215000006,
+  "wall_seconds": 3.7993858859990723,
+  "independent_verification_note": "NOT independently cross-checked by a second exact method (e.g., A1 direct MILP vs A2 C++ B&B). Caveat: a raw solver UNSAT/INFEASIBLE log alone is not a formal machine-checked proof."
+}

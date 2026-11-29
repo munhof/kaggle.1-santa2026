@@ -1,0 +1,48 @@
+{
+  "puzzle_id": "scored_0798",
+  "arm": "B2",
+  "completed": true,
+  "elapsed_cpu_s": 0.001960173999975723,
+  "best_code": [
+    [
+      "-",
+      1,
+      0,
+      2
+    ],
+    [
+      "+",
+      2,
+      2,
+      3
+    ]
+  ],
+  "record": {
+    "puzzle_id": "scored_0798",
+    "arm": "B2",
+    "region_id": "d9d16c9d4b0b34c8064d0fc8aec54af97e32c54e2b6d667792ebc7df0876b24a",
+    "target_count": 2,
+    "region_size": 2,
+    "frontier_values_initial": [],
+    "frontier_values_kept": [],
+    "frontier_values_removed": [],
+    "frontier_values_replaced": [],
+    "new_shared_hubs": [],
+    "new_producers": 0,
+    "producers_selected_by_milp": 0,
+    "regional_cost_before": 2,
+    "regional_cost_after": 2,
+    "global_dag_cost_before": 2,
+    "global_dag_cost_after": 2,
+    "physical_length_before": 2,
+    "physical_length_after": 2,
+    "scheduler_winner": "original",
+    "milp_status": "INFEASIBLE",
+    "milp_gap": null,
+    "generation_cpu_s": 0.000759,
+    "milp_cpu_s": 0.000788,
+    "compilation_cpu_s": 0.0,
+    "validation_status": "VALID"
+  },
+  "witness_dags": []
+}

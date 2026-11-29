@@ -1,0 +1,433 @@
+{
+  "verified_frozen_hashes": 18,
+  "verified_audit_input_hashes": 14,
+  "sha256": {
+    "experiments/research_coordination/runs/cycle_g9_regional01/holdout_freeze.json": "02be1b01a675726fa514c8f53059ed018998dd043a13c307021021a2f5e3eb33",
+    "experiments/research_coordination/runs/cycle_g9_regional01/validator/holdout_audited.json": "24d8af1fe668f5a5479ffcd17275d303ac10b86e1e15f02bc4ac4bf952c736f0",
+    "experiments/research_coordination/runs/cycle_g9_regional01/validator/validate_g9.py": "bd9560366d89bbcf95b637754993df7965e5decbc6c71b5b1afb109fbd9ea7fa",
+    "experiments/research_coordination/runs/cycle_g9_regional01/validator/test_validate_g9.py": "d1982830994dfa0a2fbccbf9fd34ca362ebc0694ad35b51e9faff0ae370dc706",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/holdout_r1/results.jsonl": "9f2cb68ece74037f8fb660e2b4db77eb53d6a98f7b4fadfcf8cf8c959c79fcb5",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/holdout_blind_r1/results.jsonl": "b6588fc3e0179a686c5f24cb335f5576527f91b7620c2a899c321d7b3a9aa87e"
+  },
+  "known_recovery_by_band": [
+    {
+      "run": "holdout_blind_r1",
+      "method": "G8-regional",
+      "band": "11–12",
+      "cases": 1,
+      "improved": 1,
+      "saved": 4
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G8-regional",
+      "band": "5–6",
+      "cases": 1,
+      "improved": 1,
+      "saved": 3
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G8-regional",
+      "band": "7–8",
+      "cases": 3,
+      "improved": 3,
+      "saved": 13
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G8-regional",
+      "band": "9–10",
+      "cases": 1,
+      "improved": 1,
+      "saved": 5
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G8-regional",
+      "band": "unlabelled",
+      "cases": 2,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G9",
+      "band": "11–12",
+      "cases": 1,
+      "improved": 1,
+      "saved": 4
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G9",
+      "band": "5–6",
+      "cases": 1,
+      "improved": 1,
+      "saved": 3
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G9",
+      "band": "7–8",
+      "cases": 3,
+      "improved": 3,
+      "saved": 13
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G9",
+      "band": "9–10",
+      "cases": 1,
+      "improved": 1,
+      "saved": 5
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G9",
+      "band": "unlabelled",
+      "cases": 2,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G5-A",
+      "band": "11–12",
+      "cases": 1,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G5-A",
+      "band": "5–6",
+      "cases": 1,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G5-A",
+      "band": "7–8",
+      "cases": 3,
+      "improved": 2,
+      "saved": 8
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G5-A",
+      "band": "9–10",
+      "cases": 1,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G5-A",
+      "band": "unlabelled",
+      "cases": 2,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-full",
+      "band": "11–12",
+      "cases": 1,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-full",
+      "band": "5–6",
+      "cases": 1,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-full",
+      "band": "7–8",
+      "cases": 3,
+      "improved": 2,
+      "saved": 8
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-full",
+      "band": "9–10",
+      "cases": 1,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-full",
+      "band": "unlabelled",
+      "cases": 2,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-regional",
+      "band": "11–12",
+      "cases": 1,
+      "improved": 1,
+      "saved": 7
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-regional",
+      "band": "5–6",
+      "cases": 1,
+      "improved": 1,
+      "saved": 3
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-regional",
+      "band": "7–8",
+      "cases": 3,
+      "improved": 3,
+      "saved": 13
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-regional",
+      "band": "9–10",
+      "cases": 1,
+      "improved": 1,
+      "saved": 6
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-regional",
+      "band": "unlabelled",
+      "cases": 2,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G9",
+      "band": "11–12",
+      "cases": 1,
+      "improved": 1,
+      "saved": 7
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G9",
+      "band": "5–6",
+      "cases": 1,
+      "improved": 1,
+      "saved": 3
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G9",
+      "band": "7–8",
+      "cases": 3,
+      "improved": 3,
+      "saved": 13
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G9",
+      "band": "9–10",
+      "cases": 1,
+      "improved": 1,
+      "saved": 6
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G9",
+      "band": "unlabelled",
+      "cases": 2,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "LNS",
+      "band": "11–12",
+      "cases": 1,
+      "improved": 1,
+      "saved": 8
+    },
+    {
+      "run": "holdout_r1",
+      "method": "LNS",
+      "band": "5–6",
+      "cases": 1,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "LNS",
+      "band": "7–8",
+      "cases": 3,
+      "improved": 3,
+      "saved": 12
+    },
+    {
+      "run": "holdout_r1",
+      "method": "LNS",
+      "band": "9–10",
+      "cases": 1,
+      "improved": 0,
+      "saved": 0
+    },
+    {
+      "run": "holdout_r1",
+      "method": "LNS",
+      "band": "unlabelled",
+      "cases": 2,
+      "improved": 0,
+      "saved": 0
+    }
+  ],
+  "regional_trials_by_band": [
+    {
+      "run": "holdout_blind_r1",
+      "method": "G8-regional",
+      "band": "5–6",
+      "SAT": 14,
+      "independent_unsat": 0,
+      "global_gain": 13,
+      "physical_gain": 13,
+      "UNSAT": 4
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G8-regional",
+      "band": "7–8",
+      "SAT": 10,
+      "independent_unsat": 0,
+      "global_gain": 10,
+      "physical_gain": 10,
+      "UNSAT": 4
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G9",
+      "band": "5–6",
+      "SAT": 14,
+      "independent_unsat": 0,
+      "global_gain": 13,
+      "physical_gain": 13,
+      "UNSAT": 4
+    },
+    {
+      "run": "holdout_blind_r1",
+      "method": "G9",
+      "band": "7–8",
+      "SAT": 10,
+      "independent_unsat": 0,
+      "global_gain": 10,
+      "physical_gain": 10,
+      "UNSAT": 4
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-regional",
+      "band": "11–12",
+      "SAT": 1,
+      "independent_unsat": 0,
+      "global_gain": 1,
+      "physical_gain": 1
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-regional",
+      "band": "5–6",
+      "SAT": 14,
+      "independent_unsat": 0,
+      "global_gain": 13,
+      "physical_gain": 13,
+      "UNSAT": 4
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-regional",
+      "band": "7–8",
+      "SAT": 8,
+      "independent_unsat": 0,
+      "global_gain": 8,
+      "physical_gain": 8,
+      "UNSAT": 4
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G8-regional",
+      "band": "9–10",
+      "SAT": 1,
+      "independent_unsat": 0,
+      "global_gain": 1,
+      "physical_gain": 1
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G9",
+      "band": "11–12",
+      "SAT": 1,
+      "independent_unsat": 0,
+      "global_gain": 1,
+      "physical_gain": 1
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G9",
+      "band": "5–6",
+      "SAT": 14,
+      "independent_unsat": 0,
+      "global_gain": 13,
+      "physical_gain": 13,
+      "UNSAT": 4
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G9",
+      "band": "7–8",
+      "SAT": 8,
+      "independent_unsat": 0,
+      "global_gain": 8,
+      "physical_gain": 8,
+      "UNSAT": 4
+    },
+    {
+      "run": "holdout_r1",
+      "method": "G9",
+      "band": "9–10",
+      "SAT": 1,
+      "independent_unsat": 0,
+      "global_gain": 1,
+      "physical_gain": 1
+    }
+  ],
+  "cpu_overruns_above_10ms": [
+    [
+      "holdout_r1",
+      "LNS",
+      "known_B05",
+      1.0159099130000002
+    ],
+    [
+      "holdout_r1",
+      "LNS",
+      "known_B10",
+      1.010829427000001
+    ],
+    [
+      "holdout_r1",
+      "LNS",
+      "known_C06",
+      1.0596211160000006
+    ]
+  ],
+  "validation_rejections": 0
+}

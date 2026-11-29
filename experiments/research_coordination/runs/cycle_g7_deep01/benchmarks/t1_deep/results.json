@@ -1,0 +1,74 @@
+[
+  {
+    "puzzle_id": "scored_0445",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0798",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0630",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0696",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0883",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0989",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0769",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0221",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0545",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0887",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0014",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  },
+  {
+    "puzzle_id": "scored_0131",
+    "engine": "deep",
+    "target": 10,
+    "exit_code": 0
+  }
+]

@@ -1,0 +1,793 @@
+[
+  {
+    "case_id": "b0_dev_01_shared_hub2",
+    "split": "development",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 4,
+    "witness_steps": 3,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_dev_01_shared_hub2",
+      "split": "development",
+      "incumbent_steps": 4,
+      "witness_steps": 3,
+      "physical_diff": 1,
+      "incumbent_live_dag": 4,
+      "witness_live_dag": 3,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_dev_01_shared_hub2",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 6,
+        "output_count": 2,
+        "required_outputs": [
+          124,
+          160
+        ],
+        "convex": true,
+        "live_dag_size": 4
+      }
+    }
+  },
+  {
+    "case_id": "b0_dev_02_shared_hub3",
+    "split": "development",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 6,
+    "witness_steps": 4,
+    "expected_saving": 2,
+    "audit": {
+      "valid": true,
+      "id": "b0_dev_02_shared_hub3",
+      "split": "development",
+      "incumbent_steps": 6,
+      "witness_steps": 4,
+      "physical_diff": 2,
+      "incumbent_live_dag": 6,
+      "witness_live_dag": 4,
+      "structural_diff": 2,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_dev_02_shared_hub3",
+        "union_size": 6,
+        "original_union_cost": 6,
+        "region_a_size": 2,
+        "region_b_size": 4,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 8,
+        "output_count": 3,
+        "required_outputs": [
+          192,
+          240,
+          252
+        ],
+        "convex": true,
+        "live_dag_size": 6
+      }
+    }
+  },
+  {
+    "case_id": "b0_dev_03_anchor_reuse",
+    "split": "development",
+    "category": "flexible_anchor_reuse",
+    "incumbent_steps": 5,
+    "witness_steps": 3,
+    "expected_saving": 2,
+    "audit": {
+      "valid": true,
+      "id": "b0_dev_03_anchor_reuse",
+      "split": "development",
+      "incumbent_steps": 5,
+      "witness_steps": 3,
+      "physical_diff": 2,
+      "incumbent_live_dag": 5,
+      "witness_live_dag": 3,
+      "structural_diff": 2,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_dev_03_anchor_reuse",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 6,
+        "output_count": 2,
+        "required_outputs": [
+          124,
+          160
+        ],
+        "convex": true,
+        "live_dag_size": 5
+      }
+    }
+  },
+  {
+    "case_id": "b0_dev_04_hub_unfreeze",
+    "split": "development",
+    "category": "hub_unfreeze_refactoring",
+    "incumbent_steps": 4,
+    "witness_steps": 3,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_dev_04_hub_unfreeze",
+      "split": "development",
+      "incumbent_steps": 4,
+      "witness_steps": 3,
+      "physical_diff": 1,
+      "incumbent_live_dag": 4,
+      "witness_live_dag": 3,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_dev_04_hub_unfreeze",
+        "union_size": 3,
+        "original_union_cost": 3,
+        "region_a_size": 1,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 5,
+        "output_count": 2,
+        "required_outputs": [
+          124,
+          154
+        ],
+        "convex": true,
+        "live_dag_size": 4
+      }
+    }
+  },
+  {
+    "case_id": "b0_dev_05_multi_m2",
+    "split": "development",
+    "category": "multi_region_m2",
+    "incumbent_steps": 8,
+    "witness_steps": 6,
+    "expected_saving": 2,
+    "audit": {
+      "valid": true,
+      "id": "b0_dev_05_multi_m2",
+      "split": "development",
+      "incumbent_steps": 8,
+      "witness_steps": 6,
+      "physical_diff": 2,
+      "incumbent_live_dag": 8,
+      "witness_live_dag": 6,
+      "structural_diff": 2,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_dev_05_multi_m2",
+        "union_size": 8,
+        "original_union_cost": 8,
+        "region_a_size": 4,
+        "region_b_size": 4,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 9,
+        "output_count": 4,
+        "required_outputs": [
+          124,
+          160,
+          294,
+          352
+        ],
+        "convex": true,
+        "live_dag_size": 8
+      }
+    }
+  },
+  {
+    "case_id": "b0_dev_06_sub_add_hub",
+    "split": "development",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 4,
+    "witness_steps": 3,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_dev_06_sub_add_hub",
+      "split": "development",
+      "incumbent_steps": 4,
+      "witness_steps": 3,
+      "physical_diff": 1,
+      "incumbent_live_dag": 4,
+      "witness_live_dag": 3,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_dev_06_sub_add_hub",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 6,
+        "output_count": 2,
+        "required_outputs": [
+          406,
+          478
+        ],
+        "convex": true,
+        "live_dag_size": 4
+      }
+    }
+  },
+  {
+    "case_id": "b0_cal_01_bg_shared_hub2",
+    "split": "calibration",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 6,
+    "witness_steps": 5,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_cal_01_bg_shared_hub2",
+      "split": "calibration",
+      "incumbent_steps": 6,
+      "witness_steps": 5,
+      "physical_diff": 1,
+      "incumbent_live_dag": 6,
+      "witness_live_dag": 5,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_cal_01_bg_shared_hub2",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 4,
+        "output_count": 2,
+        "required_outputs": [
+          354,
+          420
+        ],
+        "convex": true,
+        "live_dag_size": 6
+      }
+    }
+  },
+  {
+    "case_id": "b0_cal_02_shared_hub3",
+    "split": "calibration",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 6,
+    "witness_steps": 4,
+    "expected_saving": 2,
+    "audit": {
+      "valid": true,
+      "id": "b0_cal_02_shared_hub3",
+      "split": "calibration",
+      "incumbent_steps": 6,
+      "witness_steps": 4,
+      "physical_diff": 2,
+      "incumbent_live_dag": 6,
+      "witness_live_dag": 4,
+      "structural_diff": 2,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_cal_02_shared_hub3",
+        "union_size": 6,
+        "original_union_cost": 6,
+        "region_a_size": 2,
+        "region_b_size": 4,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 7,
+        "output_count": 3,
+        "required_outputs": [
+          508,
+          588,
+          592
+        ],
+        "convex": true,
+        "live_dag_size": 6
+      }
+    }
+  },
+  {
+    "case_id": "b0_cal_03_shared_hub4",
+    "split": "calibration",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 8,
+    "witness_steps": 5,
+    "expected_saving": 3,
+    "audit": {
+      "valid": true,
+      "id": "b0_cal_03_shared_hub4",
+      "split": "calibration",
+      "incumbent_steps": 8,
+      "witness_steps": 5,
+      "physical_diff": 3,
+      "incumbent_live_dag": 8,
+      "witness_live_dag": 5,
+      "structural_diff": 3,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_cal_03_shared_hub4",
+        "union_size": 8,
+        "original_union_cost": 8,
+        "region_a_size": 4,
+        "region_b_size": 4,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 9,
+        "output_count": 4,
+        "required_outputs": [
+          614,
+          620,
+          698,
+          710
+        ],
+        "convex": true,
+        "live_dag_size": 8
+      }
+    }
+  },
+  {
+    "case_id": "b0_cal_04_anchor_reuse",
+    "split": "calibration",
+    "category": "flexible_anchor_reuse",
+    "incumbent_steps": 5,
+    "witness_steps": 3,
+    "expected_saving": 2,
+    "audit": {
+      "valid": true,
+      "id": "b0_cal_04_anchor_reuse",
+      "split": "calibration",
+      "incumbent_steps": 5,
+      "witness_steps": 3,
+      "physical_diff": 2,
+      "incumbent_live_dag": 5,
+      "witness_live_dag": 3,
+      "structural_diff": 2,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_cal_04_anchor_reuse",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 4,
+        "output_count": 2,
+        "required_outputs": [
+          354,
+          420
+        ],
+        "convex": true,
+        "live_dag_size": 5
+      }
+    }
+  },
+  {
+    "case_id": "b0_cal_05_hub_unfreeze",
+    "split": "calibration",
+    "category": "hub_unfreeze_refactoring",
+    "incumbent_steps": 4,
+    "witness_steps": 3,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_cal_05_hub_unfreeze",
+      "split": "calibration",
+      "incumbent_steps": 4,
+      "witness_steps": 3,
+      "physical_diff": 1,
+      "incumbent_live_dag": 4,
+      "witness_live_dag": 3,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_cal_05_hub_unfreeze",
+        "union_size": 3,
+        "original_union_cost": 3,
+        "region_a_size": 1,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 3,
+        "output_count": 2,
+        "required_outputs": [
+          354,
+          403
+        ],
+        "convex": true,
+        "live_dag_size": 4
+      }
+    }
+  },
+  {
+    "case_id": "b0_cal_06_add_hub_mul",
+    "split": "calibration",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 4,
+    "witness_steps": 3,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_cal_06_add_hub_mul",
+      "split": "calibration",
+      "incumbent_steps": 4,
+      "witness_steps": 3,
+      "physical_diff": 1,
+      "incumbent_live_dag": 4,
+      "witness_live_dag": 3,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_cal_06_add_hub_mul",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 6,
+        "output_count": 2,
+        "required_outputs": [
+          1014,
+          1326
+        ],
+        "convex": true,
+        "live_dag_size": 4
+      }
+    }
+  },
+  {
+    "case_id": "b0_hold_01_shared_hub2",
+    "split": "holdout",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 4,
+    "witness_steps": 3,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_hold_01_shared_hub2",
+      "split": "holdout",
+      "incumbent_steps": 4,
+      "witness_steps": 3,
+      "physical_diff": 1,
+      "incumbent_live_dag": 4,
+      "witness_live_dag": 3,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_hold_01_shared_hub2",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 6,
+        "output_count": 2,
+        "required_outputs": [
+          846,
+          946
+        ],
+        "convex": true,
+        "live_dag_size": 4
+      }
+    }
+  },
+  {
+    "case_id": "b0_hold_02_shared_hub3",
+    "split": "holdout",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 6,
+    "witness_steps": 4,
+    "expected_saving": 2,
+    "audit": {
+      "valid": true,
+      "id": "b0_hold_02_shared_hub3",
+      "split": "holdout",
+      "incumbent_steps": 6,
+      "witness_steps": 4,
+      "physical_diff": 2,
+      "incumbent_live_dag": 6,
+      "witness_live_dag": 4,
+      "structural_diff": 2,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_hold_02_shared_hub3",
+        "union_size": 6,
+        "original_union_cost": 6,
+        "region_a_size": 2,
+        "region_b_size": 4,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 8,
+        "output_count": 3,
+        "required_outputs": [
+          1086,
+          1206,
+          1214
+        ],
+        "convex": true,
+        "live_dag_size": 6
+      }
+    }
+  },
+  {
+    "case_id": "b0_hold_03_shared_hub4",
+    "split": "holdout",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 8,
+    "witness_steps": 5,
+    "expected_saving": 3,
+    "audit": {
+      "valid": true,
+      "id": "b0_hold_03_shared_hub4",
+      "split": "holdout",
+      "incumbent_steps": 8,
+      "witness_steps": 5,
+      "physical_diff": 3,
+      "incumbent_live_dag": 8,
+      "witness_live_dag": 5,
+      "structural_diff": 3,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_hold_03_shared_hub4",
+        "union_size": 8,
+        "original_union_cost": 8,
+        "region_a_size": 4,
+        "region_b_size": 4,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 10,
+        "output_count": 4,
+        "required_outputs": [
+          1434,
+          1444,
+          1588,
+          1596
+        ],
+        "convex": true,
+        "live_dag_size": 8
+      }
+    }
+  },
+  {
+    "case_id": "b0_hold_04_anchor_reuse",
+    "split": "holdout",
+    "category": "flexible_anchor_reuse",
+    "incumbent_steps": 5,
+    "witness_steps": 3,
+    "expected_saving": 2,
+    "audit": {
+      "valid": true,
+      "id": "b0_hold_04_anchor_reuse",
+      "split": "holdout",
+      "incumbent_steps": 5,
+      "witness_steps": 3,
+      "physical_diff": 2,
+      "incumbent_live_dag": 5,
+      "witness_live_dag": 3,
+      "structural_diff": 2,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_hold_04_anchor_reuse",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 6,
+        "output_count": 2,
+        "required_outputs": [
+          846,
+          946
+        ],
+        "convex": true,
+        "live_dag_size": 5
+      }
+    }
+  },
+  {
+    "case_id": "b0_hold_05_hub_unfreeze",
+    "split": "holdout",
+    "category": "hub_unfreeze_refactoring",
+    "incumbent_steps": 4,
+    "witness_steps": 3,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_hold_05_hub_unfreeze",
+      "split": "holdout",
+      "incumbent_steps": 4,
+      "witness_steps": 3,
+      "physical_diff": 1,
+      "incumbent_live_dag": 4,
+      "witness_live_dag": 3,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_hold_05_hub_unfreeze",
+        "union_size": 3,
+        "original_union_cost": 3,
+        "region_a_size": 1,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 5,
+        "output_count": 2,
+        "required_outputs": [
+          846,
+          935
+        ],
+        "convex": true,
+        "live_dag_size": 4
+      }
+    }
+  },
+  {
+    "case_id": "b0_hold_06_multi_m2",
+    "split": "holdout",
+    "category": "multi_region_m2",
+    "incumbent_steps": 8,
+    "witness_steps": 6,
+    "expected_saving": 2,
+    "audit": {
+      "valid": true,
+      "id": "b0_hold_06_multi_m2",
+      "split": "holdout",
+      "incumbent_steps": 8,
+      "witness_steps": 6,
+      "physical_diff": 2,
+      "incumbent_live_dag": 8,
+      "witness_live_dag": 6,
+      "structural_diff": 2,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_hold_06_multi_m2",
+        "union_size": 8,
+        "original_union_cost": 8,
+        "region_a_size": 4,
+        "region_b_size": 4,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 10,
+        "output_count": 4,
+        "required_outputs": [
+          846,
+          946,
+          1532,
+          1650
+        ],
+        "convex": true,
+        "live_dag_size": 8
+      }
+    }
+  },
+  {
+    "case_id": "b0_hold_07_add_hub_mul",
+    "split": "holdout",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 4,
+    "witness_steps": 3,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_hold_07_add_hub_mul",
+      "split": "holdout",
+      "incumbent_steps": 4,
+      "witness_steps": 3,
+      "physical_diff": 1,
+      "incumbent_live_dag": 4,
+      "witness_live_dag": 3,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_hold_07_add_hub_mul",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 6,
+        "output_count": 2,
+        "required_outputs": [
+          1615,
+          1805
+        ],
+        "convex": true,
+        "live_dag_size": 4
+      }
+    }
+  },
+  {
+    "case_id": "b0_hold_08_sub_hub_mul",
+    "split": "holdout",
+    "category": "shared_hub_introduction",
+    "incumbent_steps": 4,
+    "witness_steps": 3,
+    "expected_saving": 1,
+    "audit": {
+      "valid": true,
+      "id": "b0_hold_08_sub_hub_mul",
+      "split": "holdout",
+      "incumbent_steps": 4,
+      "witness_steps": 3,
+      "physical_diff": 1,
+      "incumbent_live_dag": 4,
+      "witness_live_dag": 3,
+      "structural_diff": 1,
+      "incumbent_dead_instructions": 0,
+      "incumbent_duplicate_producers": 0,
+      "contract_audit": {
+        "valid": true,
+        "id": "b0_hold_08_sub_hub_mul",
+        "union_size": 4,
+        "original_union_cost": 4,
+        "region_a_size": 2,
+        "region_b_size": 2,
+        "overlap_size": 0,
+        "flexible": false,
+        "input_count": 6,
+        "output_count": 2,
+        "required_outputs": [
+          1656,
+          2088
+        ],
+        "convex": true,
+        "live_dag_size": 4
+      }
+    }
+  }
+]

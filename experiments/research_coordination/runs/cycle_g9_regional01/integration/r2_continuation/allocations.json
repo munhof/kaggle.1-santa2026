@@ -1,0 +1,374 @@
+{
+  "policy": "small contract control then balanced cohorts, slack and novelty by puzzle",
+  "seconds_per_region": 5.0,
+  "allocations": [
+    {
+      "dataset": "practice",
+      "puzzle_id": "practice_0138",
+      "attempt": {
+        "region": {
+          "region_id": "3c0c930cc36b890d633615759d28aab7eb84e0e475a4a013e79418de383c9a81",
+          "nodes": [
+            5568809,
+            184549376,
+            184565924,
+            2768488860,
+            43540998809298720,
+            43540998814867529
+          ],
+          "inputs": [
+            11,
+            15,
+            16548,
+            5568820,
+            15727352,
+            16777216
+          ],
+          "outputs": [
+            43540998814867529
+          ],
+          "region_size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "external_consumers": [
+            [
+              43540998814867529,
+              893966448159572461
+            ]
+          ],
+          "shared_producers": 0,
+          "multiplicative_producers": 3,
+          "target_producers": 0,
+          "selection": "backward"
+        },
+        "status": "TIME_LIMIT",
+        "reason": "native",
+        "scope": "regional_value_dag",
+        "path": null,
+        "lower_bound": 5,
+        "cpu_seconds": 1.0021846849999996,
+        "states_explored": 1632768,
+        "forced_targets": 0,
+        "checkpoint": {
+          "contract_sha256": "c42439f10c955bbe4d685141ac63b20e0a4db44b69373e9fead53f4851ea729e",
+          "min_steps": 5
+        },
+        "native_cpu": 0.999839,
+        "native_wall": 0.996933,
+        "setup_cpu": 0.0002345889999997297,
+        "tt_hits": 8037,
+        "searched_cutoff": 5
+      },
+      "slack": 0,
+      "source": "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_r1/results.jsonl",
+      "role": "small_contract_control"
+    },
+    {
+      "dataset": "scored",
+      "puzzle_id": "scored_0334",
+      "attempt": {
+        "region": {
+          "region_id": "43eb3e66f1848eb0eb816e18482a6e28b30c356a9c1cd96decb60a362c28431a",
+          "nodes": [
+            1302204,
+            1306567,
+            8612889664,
+            8612889701,
+            11215739420201004,
+            914306063741211269
+          ],
+          "inputs": [
+            37,
+            163,
+            4200,
+            6592,
+            1306404,
+            903090324321010265
+          ],
+          "outputs": [
+            914306063741211269
+          ],
+          "region_size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "external_consumers": [
+            [
+              914306063741211269,
+              914306063740210645
+            ]
+          ],
+          "shared_producers": 0,
+          "multiplicative_producers": 2,
+          "target_producers": 0,
+          "selection": "backward"
+        },
+        "status": "TIME_LIMIT",
+        "reason": "native",
+        "scope": "regional_value_dag",
+        "path": null,
+        "lower_bound": 5,
+        "cpu_seconds": 1.0020859130000002,
+        "states_explored": 1660352,
+        "forced_targets": 0,
+        "checkpoint": {
+          "contract_sha256": "379601c5a3673d91cc980045e38cb73edfc28f17f327bebdcd2a0d07a4386247",
+          "min_steps": 5
+        },
+        "native_cpu": 0.999856,
+        "native_wall": 0.996872,
+        "setup_cpu": 0.00019191799999873638,
+        "tt_hits": 10168,
+        "searched_cutoff": 5
+      },
+      "slack": 0,
+      "source": "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_r1/results.jsonl",
+      "role": "promotion"
+    },
+    {
+      "dataset": "scored",
+      "puzzle_id": "scored_0784",
+      "attempt": {
+        "region": {
+          "region_id": "0eb6abf85ca6314cc1c6518bdc8555628892dd4d63baf9e703c1276c96990a99",
+          "nodes": [
+            380800,
+            5822733,
+            26676627,
+            27057427,
+            721800584204299,
+            721800590027032
+          ],
+          "inputs": [
+            11,
+            448,
+            850,
+            455753,
+            6278486,
+            26676616
+          ],
+          "outputs": [
+            721800584204299
+          ],
+          "region_size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "external_consumers": [],
+          "shared_producers": 0,
+          "multiplicative_producers": 2,
+          "target_producers": 1,
+          "selection": "backward"
+        },
+        "status": "TIME_LIMIT",
+        "reason": "native",
+        "scope": "regional_value_dag",
+        "path": null,
+        "lower_bound": 5,
+        "cpu_seconds": 1.002360886,
+        "states_explored": 1675456,
+        "forced_targets": 0,
+        "checkpoint": {
+          "contract_sha256": "4a7f4a22f4e00d805f831bd7afb2907ba77fab8fa8a5942db492f67e1837f4dd",
+          "min_steps": 5
+        },
+        "native_cpu": 0.999867,
+        "native_wall": 1.00002,
+        "setup_cpu": 0.00019868499999908806,
+        "tt_hits": 8707,
+        "searched_cutoff": 5
+      },
+      "slack": 0,
+      "source": "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_r1/results.jsonl",
+      "role": "promotion"
+    },
+    {
+      "dataset": "practice",
+      "puzzle_id": "practice_0092",
+      "attempt": {
+        "region": {
+          "region_id": "15af554af8ba5b337e9f61d8d2f03bb982e92bd4e0cbfe619aa22ef221ef2935",
+          "nodes": [
+            1056,
+            3282930450,
+            256068575100,
+            259351505471,
+            2191001518217952,
+            2191001518219008,
+            72303050101192416
+          ],
+          "inputs": [
+            32,
+            33,
+            78,
+            79,
+            8448,
+            256068575021
+          ],
+          "outputs": [
+            3282930450,
+            72303050101192416
+          ],
+          "region_size": 7,
+          "input_count": 6,
+          "output_count": 2,
+          "external_consumers": [
+            [
+              3282930450,
+              16624759798800
+            ]
+          ],
+          "shared_producers": 1,
+          "multiplicative_producers": 4,
+          "target_producers": 1,
+          "selection": "backward"
+        },
+        "status": "TIME_LIMIT",
+        "reason": "native",
+        "scope": "regional_value_dag",
+        "path": null,
+        "lower_bound": 6,
+        "cpu_seconds": 1.002730982,
+        "states_explored": 1531584,
+        "forced_targets": 14167,
+        "checkpoint": {
+          "contract_sha256": "5859d8678ee33e0cf2ec5db19804b7162d61783ec00a4af56797c5b16eb4ef30",
+          "min_steps": 6
+        },
+        "native_cpu": 0.999844,
+        "native_wall": 0.999404,
+        "setup_cpu": 0.00025857900000003653,
+        "tt_hits": 8516,
+        "searched_cutoff": 6
+      },
+      "slack": 0,
+      "source": "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_r1/results.jsonl",
+      "role": "promotion"
+    },
+    {
+      "dataset": "scored",
+      "puzzle_id": "scored_0946",
+      "attempt": {
+        "region": {
+          "region_id": "ac7215d540b324fe7d516d499da9a1c1012b93d332ade3649a047968b5574b38",
+          "nodes": [
+            8610,
+            2239859,
+            1504941900,
+            1507181759,
+            624476646933506,
+            624476647108296
+          ],
+          "inputs": [
+            125,
+            174790,
+            244127,
+            414334,
+            1076250,
+            2483986
+          ],
+          "outputs": [
+            624476647108296
+          ],
+          "region_size": 6,
+          "input_count": 6,
+          "output_count": 1,
+          "external_consumers": [
+            [
+              624476647108296,
+              210608015246510
+            ],
+            [
+              624476647108296,
+              622485980094305
+            ]
+          ],
+          "shared_producers": 1,
+          "multiplicative_producers": 3,
+          "target_producers": 1,
+          "selection": "backward"
+        },
+        "status": "TIME_LIMIT",
+        "reason": "native",
+        "scope": "regional_value_dag",
+        "path": null,
+        "lower_bound": 5,
+        "cpu_seconds": 1.0024015520000003,
+        "states_explored": 1657920,
+        "forced_targets": 0,
+        "checkpoint": {
+          "contract_sha256": "9fea168c8b869dc09c3a363eaf7a0db2bbd7de47b87394626ca75f17996d06b6",
+          "min_steps": 5
+        },
+        "native_cpu": 0.999833,
+        "native_wall": 1.00494,
+        "setup_cpu": 0.0002610889999998811,
+        "tt_hits": 8504,
+        "searched_cutoff": 5
+      },
+      "slack": 0,
+      "source": "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_r1/results.jsonl",
+      "role": "promotion"
+    },
+    {
+      "dataset": "practice",
+      "puzzle_id": "practice_0066",
+      "attempt": {
+        "region": {
+          "region_id": "b7c681d58e83f78ada458c01545330ebd5c1d0da8e919bf53011e15ec8c928d7",
+          "nodes": [
+            325786,
+            344064,
+            347129,
+            412665,
+            3830651,
+            20608902380,
+            20608902396,
+            21267310080
+          ],
+          "inputs": [
+            16,
+            56,
+            3065,
+            5380,
+            6144,
+            18278,
+            65280,
+            65536,
+            3417986
+          ],
+          "outputs": [
+            20608902396,
+            21267310080
+          ],
+          "region_size": 8,
+          "input_count": 9,
+          "output_count": 2,
+          "external_consumers": [],
+          "shared_producers": 1,
+          "multiplicative_producers": 3,
+          "target_producers": 2,
+          "selection": "interval"
+        },
+        "status": "TIME_LIMIT",
+        "reason": "native",
+        "scope": "regional_value_dag",
+        "path": null,
+        "lower_bound": 5,
+        "cpu_seconds": 1.0022711499999999,
+        "states_explored": 1527040,
+        "forced_targets": 73,
+        "checkpoint": {
+          "contract_sha256": "bf6b5d0b67131e993e46209c8ed04dbbcb80a67df5d1b0e5bf0eca111cc2d44a",
+          "min_steps": 5
+        },
+        "native_cpu": 0.999789,
+        "native_wall": 0.996068,
+        "setup_cpu": 0.00024236399999999492,
+        "tt_hits": 2628,
+        "searched_cutoff": 7
+      },
+      "slack": 2,
+      "source": "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_r1/results.jsonl",
+      "role": "promotion"
+    }
+  ]
+}

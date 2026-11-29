@@ -1,0 +1,202 @@
+{
+  "seed": 20261129,
+  "r4_cv_summary": {
+    "valid": true,
+    "n_samples": 93,
+    "n_positive": 14,
+    "n_groups": 16,
+    "oof_roc_auc": 0.73463,
+    "fold_roc_aucs": [
+      0.63333,
+      0.85185,
+      0.825,
+      1.0,
+      0.95
+    ],
+    "weights": {
+      "slack": 0.0,
+      "private_ratio": 0.0,
+      "shared_ratio": 0.0,
+      "input_output_ratio": 1.086539,
+      "alg_pair_density": 0.61257,
+      "out_in_1step_ratio": 1.125776,
+      "mult_private_ratio": 0.311689,
+      "is_flex_anchors": 0.165835,
+      "is_flex_backward": 0.0,
+      "is_flex_forward": 0.0,
+      "is_flex_combined": 0.0,
+      "g9_eligible": 0.0
+    }
+  },
+  "r4_feature_domain_shift": {
+    "slack": {
+      "b0_mean": 1.0,
+      "b0_std": 1.0,
+      "scored_mean": 1.71885,
+      "scored_std": 1.53477,
+      "mean_shift_in_b0_sds": 0.7188
+    },
+    "private_ratio": {
+      "b0_mean": 0.5,
+      "b0_std": 1.0,
+      "scored_mean": 0.41597,
+      "scored_std": 0.21947,
+      "mean_shift_in_b0_sds": -0.084
+    },
+    "shared_ratio": {
+      "b0_mean": 0.0,
+      "b0_std": 1.0,
+      "scored_mean": 0.41959,
+      "scored_std": 0.28205,
+      "mean_shift_in_b0_sds": 0.4196
+    },
+    "input_output_ratio": {
+      "b0_mean": 3.5215,
+      "b0_std": 0.91849,
+      "scored_mean": 2.39355,
+      "scored_std": 2.13222,
+      "mean_shift_in_b0_sds": -1.228
+    },
+    "alg_pair_density": {
+      "b0_mean": 1.09677,
+      "b0_std": 0.29565,
+      "scored_mean": 0.76741,
+      "scored_std": 0.51354,
+      "mean_shift_in_b0_sds": -1.114
+    },
+    "out_in_1step_ratio": {
+      "b0_mean": 0.03763,
+      "b0_std": 0.16779,
+      "scored_mean": 0.16683,
+      "scored_std": 0.17335,
+      "mean_shift_in_b0_sds": 0.77
+    },
+    "mult_private_ratio": {
+      "b0_mean": 0.49194,
+      "b0_std": 0.04417,
+      "scored_mean": 0.23223,
+      "scored_std": 0.16237,
+      "mean_shift_in_b0_sds": -5.8795
+    },
+    "is_flex_anchors": {
+      "b0_mean": 0.66667,
+      "b0_std": 0.47141,
+      "scored_mean": 0.23855,
+      "scored_std": 0.42619,
+      "mean_shift_in_b0_sds": -0.9082
+    },
+    "is_flex_backward": {
+      "b0_mean": 0.0,
+      "b0_std": 1.0,
+      "scored_mean": 0.12744,
+      "scored_std": 0.33347,
+      "mean_shift_in_b0_sds": 0.1274
+    },
+    "is_flex_forward": {
+      "b0_mean": 0.0,
+      "b0_std": 1.0,
+      "scored_mean": 0.12631,
+      "scored_std": 0.3322,
+      "mean_shift_in_b0_sds": 0.1263
+    },
+    "is_flex_combined": {
+      "b0_mean": 0.0,
+      "b0_std": 1.0,
+      "scored_mean": 0.07974,
+      "scored_std": 0.27088,
+      "mean_shift_in_b0_sds": 0.0797
+    },
+    "g9_eligible": {
+      "b0_mean": 1.0,
+      "b0_std": 1.0,
+      "scored_mean": 0.61219,
+      "scored_std": 0.48725,
+      "mean_shift_in_b0_sds": -0.3878
+    }
+  },
+  "top250_stratified_balance": {
+    "R0": {
+      "unique_puzzles": 96,
+      "by_family": {
+        "independent": 65,
+        "mixed": 55,
+        "multiplicative": 60,
+        "shared": 66,
+        "tiny": 4
+      },
+      "by_boundary_type": {
+        "flex_anchors": 60,
+        "fixed": 103,
+        "flex_combined": 20,
+        "flex_forward_pull": 36,
+        "flex_backward_pull": 31
+      }
+    },
+    "R1": {
+      "unique_puzzles": 96,
+      "by_family": {
+        "independent": 65,
+        "mixed": 55,
+        "multiplicative": 60,
+        "shared": 66,
+        "tiny": 4
+      },
+      "by_boundary_type": {
+        "flex_anchors": 62,
+        "flex_forward_pull": 98,
+        "fixed": 52,
+        "flex_backward_pull": 25,
+        "flex_combined": 13
+      }
+    },
+    "R2": {
+      "unique_puzzles": 96,
+      "by_family": {
+        "independent": 65,
+        "mixed": 55,
+        "multiplicative": 60,
+        "shared": 66,
+        "tiny": 4
+      },
+      "by_boundary_type": {
+        "flex_backward_pull": 30,
+        "fixed": 134,
+        "flex_anchors": 73,
+        "flex_forward_pull": 10,
+        "flex_combined": 3
+      }
+    },
+    "R3": {
+      "unique_puzzles": 96,
+      "by_family": {
+        "independent": 65,
+        "mixed": 55,
+        "multiplicative": 60,
+        "shared": 66,
+        "tiny": 4
+      },
+      "by_boundary_type": {
+        "flex_forward_pull": 223,
+        "fixed": 10,
+        "flex_backward_pull": 11,
+        "flex_combined": 6
+      }
+    },
+    "R4": {
+      "unique_puzzles": 96,
+      "by_family": {
+        "independent": 65,
+        "mixed": 55,
+        "multiplicative": 60,
+        "shared": 66,
+        "tiny": 4
+      },
+      "by_boundary_type": {
+        "flex_anchors": 186,
+        "flex_combined": 57,
+        "fixed": 7
+      }
+    }
+  },
+  "scores_sha256": "2b11cdcd7d3bb3bf1784a513e311289b2615a95fc858bcb3b7bf798d50eee1c8"
+}

@@ -1,0 +1,403 @@
+{
+  "benchmark": "S4 Beam Compiler vs S0/S1/S3 on 4 frozen MILP DAGs",
+  "config": {
+    "beam_width": 24,
+    "branch_factor": 5,
+    "cpu_budget_s": 15.0
+  },
+  "inputs": {
+    "four_dags_json": "experiments/research_coordination/runs/cycle_gemini_s4_g5/s4_compiler/four_dags.json",
+    "four_dags_sha256": "94049065ec86c7fdabcc2de7d40506d4bbe4ba3b081f95af264e6d68278c29d7",
+    "baseline_csv": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a4_validator/final/combined_practice.csv",
+    "baseline_csv_sha256": "09a902a443e5faa5e39e08119e6116a46a0ad936d19b2c55eddba8cafa6faff1"
+  },
+  "totals": {
+    "puzzles": 4,
+    "total_latent_steps": 7,
+    "converted_physical_savings": 3,
+    "conversion_rate": 0.4286,
+    "improved_puzzles": 2,
+    "new_practice_total": 31326,
+    "total_s4_cpu_s": 28.0185
+  },
+  "puzzles": [
+    {
+      "id": "practice_0076",
+      "baseline_steps": 289,
+      "dag_nodes": 286,
+      "latent_steps": 3,
+      "dag_sha256": "2f86d8565523ab2cb708c21be3aa47a2e3a0f3ea24fd8676d1d5963597b58dc8",
+      "s4_saved": 0,
+      "arms": {
+        "S0": {
+          "steps": 489,
+          "reemissions": 203,
+          "logical_peak": 76,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0067
+        },
+        "S1": {
+          "steps": 394,
+          "reemissions": 108,
+          "logical_peak": 62,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.02
+        },
+        "S3": {
+          "steps": 433,
+          "reemissions": 147,
+          "logical_peak": 54,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0186
+        },
+        "S4": {
+          "steps": 297,
+          "reemissions": 11,
+          "logical_peak": 53,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 15.0144,
+          "winning_mode": "stage2_phys:base:locality",
+          "passes": [
+            {
+              "stage": "topo",
+              "mode": "pressure_excess",
+              "width": 96,
+              "expansions": 149392,
+              "best_peak_need": 57,
+              "best_spill_area": 529,
+              "cpu_s": 1.3191
+            },
+            {
+              "stage": "topo",
+              "mode": "base_pressure",
+              "width": 96,
+              "expansions": 155238,
+              "best_peak_need": 53,
+              "best_spill_area": 178,
+              "cpu_s": 1.3197
+            },
+            {
+              "stage": "topo",
+              "mode": "spill_area",
+              "width": 96,
+              "expansions": 155257,
+              "best_peak_need": 54,
+              "best_spill_area": 178,
+              "cpu_s": 1.4473
+            },
+            {
+              "stage": "topo",
+              "mode": "target_cone",
+              "width": 96,
+              "expansions": 148274,
+              "best_peak_need": 52,
+              "best_spill_area": 152,
+              "cpu_s": 1.3487
+            },
+            {
+              "stage": "physical",
+              "mode": "locality",
+              "evict_mode": "belady_sq",
+              "width": 24,
+              "expansions": 32779,
+              "greedy_finish": false,
+              "emitted": 297,
+              "reemissions": 11,
+              "peak_live": 53,
+              "cpu_s": 2.698,
+              "context": "base"
+            },
+            {
+              "stage": "physical",
+              "mode": "hybrid",
+              "evict_mode": "belady_sq",
+              "width": 24,
+              "expansions": 32803,
+              "greedy_finish": false,
+              "emitted": 312,
+              "reemissions": 26,
+              "peak_live": 54,
+              "cpu_s": 2.7459,
+              "context": "base"
+            },
+            {
+              "stage": "physical",
+              "mode": "locality",
+              "evict_mode": "belady_sq",
+              "width": 24,
+              "expansions": 32997,
+              "greedy_finish": false,
+              "emitted": 318,
+              "reemissions": 32,
+              "peak_live": 51,
+              "cpu_s": 2.7554,
+              "context": "stage1_seeded"
+            },
+            {
+              "stage": "physical",
+              "mode": "hybrid",
+              "evict_mode": "belady_sq",
+              "width": 24,
+              "expansions": 18002,
+              "greedy_finish": true,
+              "emitted": 314,
+              "reemissions": 28,
+              "peak_live": 55,
+              "cpu_s": 1.2776,
+              "context": "stage1_seeded"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "practice_0078",
+      "baseline_steps": 239,
+      "dag_nodes": 237,
+      "latent_steps": 2,
+      "dag_sha256": "1cf7f1e9f3eeab99dd7b9663968274800d37ea78768b6785e35c819c51501428",
+      "s4_saved": 2,
+      "arms": {
+        "S0": {
+          "steps": 267,
+          "reemissions": 30,
+          "logical_peak": 56,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0036
+        },
+        "S1": {
+          "steps": 280,
+          "reemissions": 43,
+          "logical_peak": 56,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0133
+        },
+        "S3": {
+          "steps": 379,
+          "reemissions": 142,
+          "logical_peak": 53,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0149
+        },
+        "S4": {
+          "steps": 237,
+          "reemissions": 0,
+          "logical_peak": 47,
+          "physical_peak": 47,
+          "validated": true,
+          "cpu_s": 0.8393,
+          "winning_mode": "stage1_zero_spill:pressure_excess",
+          "passes": [
+            {
+              "stage": "topo",
+              "mode": "pressure_excess",
+              "width": 96,
+              "expansions": 120461,
+              "best_peak_need": 47,
+              "best_spill_area": 0,
+              "cpu_s": 0.8381
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "practice_0057",
+      "baseline_steps": 224,
+      "dag_nodes": 223,
+      "latent_steps": 1,
+      "dag_sha256": "3aee29f43fbd3f858815b184eb7e3db07c1fd77f5288d881246450f09ed50811",
+      "s4_saved": 0,
+      "arms": {
+        "S0": {
+          "steps": 383,
+          "reemissions": 160,
+          "logical_peak": 63,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0051
+        },
+        "S1": {
+          "steps": 318,
+          "reemissions": 95,
+          "logical_peak": 69,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0138
+        },
+        "S3": {
+          "steps": 322,
+          "reemissions": 99,
+          "logical_peak": 50,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0123
+        },
+        "S4": {
+          "steps": 240,
+          "reemissions": 17,
+          "logical_peak": 50,
+          "physical_peak": 44,
+          "validated": true,
+          "cpu_s": 11.3538,
+          "winning_mode": "stage1_belady:base_pressure:belady_sq",
+          "passes": [
+            {
+              "stage": "topo",
+              "mode": "pressure_excess",
+              "width": 96,
+              "expansions": 114421,
+              "best_peak_need": 51,
+              "best_spill_area": 57,
+              "cpu_s": 0.7673
+            },
+            {
+              "stage": "topo",
+              "mode": "base_pressure",
+              "width": 96,
+              "expansions": 120335,
+              "best_peak_need": 50,
+              "best_spill_area": 18,
+              "cpu_s": 0.7622
+            },
+            {
+              "stage": "topo",
+              "mode": "spill_area",
+              "width": 96,
+              "expansions": 120703,
+              "best_peak_need": 51,
+              "best_spill_area": 43,
+              "cpu_s": 0.7768
+            },
+            {
+              "stage": "topo",
+              "mode": "target_cone",
+              "width": 96,
+              "expansions": 113825,
+              "best_peak_need": 52,
+              "best_spill_area": 71,
+              "cpu_s": 0.7858
+            },
+            {
+              "stage": "physical",
+              "mode": "locality",
+              "evict_mode": "belady_sq",
+              "width": 24,
+              "expansions": 25424,
+              "greedy_finish": false,
+              "emitted": 266,
+              "reemissions": 43,
+              "peak_live": 54,
+              "cpu_s": 1.5817,
+              "context": "base"
+            },
+            {
+              "stage": "physical",
+              "mode": "hybrid",
+              "evict_mode": "belady_sq",
+              "width": 24,
+              "expansions": 25676,
+              "greedy_finish": false,
+              "emitted": 321,
+              "reemissions": 98,
+              "peak_live": 54,
+              "cpu_s": 2.1624,
+              "context": "base"
+            },
+            {
+              "stage": "physical",
+              "mode": "locality",
+              "evict_mode": "belady_sq",
+              "width": 24,
+              "expansions": 25557,
+              "greedy_finish": false,
+              "emitted": 253,
+              "reemissions": 30,
+              "peak_live": 52,
+              "cpu_s": 1.7114,
+              "context": "stage1_seeded"
+            },
+            {
+              "stage": "physical",
+              "mode": "hybrid",
+              "evict_mode": "belady_sq",
+              "width": 24,
+              "expansions": 25770,
+              "greedy_finish": false,
+              "emitted": 309,
+              "reemissions": 86,
+              "peak_live": 59,
+              "cpu_s": 2.7434,
+              "context": "stage1_seeded"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "practice_0035",
+      "baseline_steps": 233,
+      "dag_nodes": 232,
+      "latent_steps": 1,
+      "dag_sha256": "c2755cc9dc93fc70f0640659ae9d09ad593ceb9e4a41528a803450bd4ed054ef",
+      "s4_saved": 1,
+      "arms": {
+        "S0": {
+          "steps": 343,
+          "reemissions": 111,
+          "logical_peak": 61,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0048
+        },
+        "S1": {
+          "steps": 330,
+          "reemissions": 98,
+          "logical_peak": 61,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0162
+        },
+        "S3": {
+          "steps": 345,
+          "reemissions": 113,
+          "logical_peak": 52,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.0132
+        },
+        "S4": {
+          "steps": 232,
+          "reemissions": 0,
+          "logical_peak": 48,
+          "physical_peak": 48,
+          "validated": true,
+          "cpu_s": 0.811,
+          "winning_mode": "stage1_zero_spill:pressure_excess",
+          "passes": [
+            {
+              "stage": "topo",
+              "mode": "pressure_excess",
+              "width": 96,
+              "expansions": 117325,
+              "best_peak_need": 48,
+              "best_spill_area": 0,
+              "cpu_s": 0.81
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "outputs": {
+    "s4_improved_csv": "experiments/research_coordination/runs/cycle_gemini_s4_g5/s4_compiler/s4_improved.csv",
+    "s4_improved_csv_sha256": "3c1d68e48c0d6d9481aeebe38eb425bfa438b2705ca2ea1dfbb602bccffc85fe"
+  }
+}

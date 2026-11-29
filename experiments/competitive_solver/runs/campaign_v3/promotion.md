@@ -1,0 +1,1 @@
+Decisión previa a E1. E5 T1 usa el piloto estratificado si pasa G0 en práctica. Para expandir a los 97 se requiere al menos una mejora scored física validada o un ratio mediano del piloto ≤1,05 y progreso incremental a igual techo CPU. G2 y G3 se informan por separado. El presupuesto es un máximo, con validación reservada.

@@ -1,0 +1,19 @@
+{
+  "dataset": "scored",
+  "arm": "prev",
+  "puzzles": 97,
+  "valid_dags": 13164,
+  "pool_rules": 44630,
+  "new_producers": 32258,
+  "mean_jaccard_to_incumbent": 0.1358,
+  "structural_improvements": 0,
+  "physical_improvements": 0,
+  "saved": 0,
+  "cpu_s": 15.16,
+  "solver_statuses": {
+    "INFEASIBLE": 95,
+    "TIME_LIMIT": 2
+  },
+  "improved_ids": [],
+  "epistemology_note": "MILP INFEASIBLE certifies no strictly shorter DAG exists within this finite producer bank only; it does NOT prove global optimality."
+}

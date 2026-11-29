@@ -1,0 +1,264 @@
+{
+  "puzzle_id": "scored_0777",
+  "arm": "B2",
+  "completed": true,
+  "elapsed_cpu_s": 1.1689548019999734,
+  "best_code": [
+    [
+      "+",
+      4,
+      2,
+      5
+    ],
+    [
+      "*",
+      5,
+      5,
+      6
+    ],
+    [
+      "*",
+      1,
+      6,
+      7
+    ],
+    [
+      "-",
+      6,
+      3,
+      8
+    ],
+    [
+      "/",
+      8,
+      1,
+      1
+    ],
+    [
+      "-",
+      1,
+      2,
+      9
+    ],
+    [
+      "*",
+      2,
+      8,
+      2
+    ],
+    [
+      "/",
+      7,
+      5,
+      5
+    ],
+    [
+      "*",
+      6,
+      5,
+      10
+    ],
+    [
+      "-",
+      7,
+      0,
+      0
+    ],
+    [
+      "*",
+      0,
+      8,
+      10
+    ],
+    [
+      "+",
+      9,
+      6,
+      11
+    ],
+    [
+      "-",
+      10,
+      9,
+      9
+    ],
+    [
+      "+",
+      1,
+      4,
+      10
+    ],
+    [
+      "-",
+      4,
+      3,
+      12
+    ],
+    [
+      "*",
+      12,
+      10,
+      10
+    ],
+    [
+      "-",
+      7,
+      10,
+      7
+    ],
+    [
+      "-",
+      2,
+      7,
+      13
+    ],
+    [
+      "*",
+      8,
+      10,
+      14
+    ],
+    [
+      "*",
+      7,
+      6,
+      6
+    ],
+    [
+      "+",
+      13,
+      4,
+      4
+    ],
+    [
+      "*",
+      11,
+      14,
+      7
+    ],
+    [
+      "/",
+      7,
+      1,
+      1
+    ],
+    [
+      "+",
+      6,
+      5,
+      1
+    ],
+    [
+      "*",
+      13,
+      5,
+      1
+    ],
+    [
+      "+",
+      12,
+      2,
+      2
+    ],
+    [
+      "*",
+      2,
+      5,
+      2
+    ],
+    [
+      "+",
+      14,
+      0,
+      0
+    ],
+    [
+      "*",
+      11,
+      11,
+      2
+    ],
+    [
+      "*",
+      2,
+      4,
+      2
+    ],
+    [
+      "+",
+      9,
+      13,
+      2
+    ],
+    [
+      "-",
+      1,
+      10,
+      1
+    ],
+    [
+      "-",
+      0,
+      3,
+      1
+    ],
+    [
+      "-",
+      0,
+      8,
+      0
+    ]
+  ],
+  "record": {
+    "puzzle_id": "scored_0777",
+    "arm": "B2",
+    "region_id": "50496e14e88e3a901303852053d52d1e28d4a055b467168d64ee7618bc92cb1d",
+    "target_count": 8,
+    "region_size": 34,
+    "frontier_values_initial": [
+      5,
+      23,
+      519,
+      529,
+      940,
+      1587,
+      487860,
+      822450
+    ],
+    "frontier_values_kept": [],
+    "frontier_values_removed": [
+      5,
+      23,
+      519,
+      529,
+      1587,
+      487860
+    ],
+    "frontier_values_replaced": [
+      940,
+      822450
+    ],
+    "new_shared_hubs": [
+      4,
+      1066,
+      1575,
+      489270
+    ],
+    "new_producers": 1,
+    "producers_selected_by_milp": 0,
+    "regional_cost_before": 34,
+    "regional_cost_after": 34,
+    "global_dag_cost_before": 34,
+    "global_dag_cost_after": 34,
+    "physical_length_before": 34,
+    "physical_length_after": 34,
+    "scheduler_winner": "original",
+    "milp_status": "TIME_LIMIT",
+    "milp_gap": null,
+    "generation_cpu_s": 0.497679,
+    "milp_cpu_s": 0.651311,
+    "compilation_cpu_s": 0.0,
+    "validation_status": "VALID"
+  },
+  "witness_dags": []
+}

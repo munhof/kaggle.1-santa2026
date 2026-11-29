@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "phase": "holdout",
+    "output": "holdout_r1",
+    "methods": [
+      "LNS",
+      "G5-A",
+      "G8-full",
+      "G8-regional",
+      "G9"
+    ],
+    "seconds": 1,
+    "regions": 4,
+    "s4": 0.1,
+    "minimum": 5,
+    "maximum": 12,
+    "hints": true
+  },
+  "cases": [
+    "known_A03",
+    "known_A04",
+    "known_B02",
+    "known_B05",
+    "known_B08",
+    "known_B10",
+    "known_C01",
+    "known_C06"
+  ],
+  "public_inputs_hash": "ba598c69774746d6f6a3ae03ee34c5452baaef50143bafadc18da0662637e3d3"
+}

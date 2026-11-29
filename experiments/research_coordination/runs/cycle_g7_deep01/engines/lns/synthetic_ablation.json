@@ -1,0 +1,66 @@
+{
+  "fixture": {
+    "puzzle": {
+      "id": "demo",
+      "starting_values": [
+        2,
+        3
+      ],
+      "targets": [
+        9
+      ],
+      "value_limit": 100,
+      "registers": 48
+    },
+    "baseline": [
+      [
+        "+",
+        0,
+        1,
+        2
+      ],
+      [
+        "+",
+        0,
+        0,
+        3
+      ],
+      [
+        "+",
+        2,
+        3,
+        4
+      ]
+    ]
+  },
+  "cpu_budget": 0.11,
+  "seed": 42,
+  "raw_restart_control": {
+    "cpu": 0.006451057999999996,
+    "states": 1,
+    "best_physical": 1,
+    "best_program": [
+      [
+        "*",
+        1,
+        1,
+        0
+      ]
+    ],
+    "dags": 1
+  },
+  "adaptive": {
+    "cpu": 0.08816982699999999,
+    "states": 7,
+    "best_physical": 1,
+    "best_program": [
+      [
+        "*",
+        1,
+        1,
+        0
+      ]
+    ],
+    "dags": 2
+  }
+}

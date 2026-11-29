@@ -1,0 +1,124 @@
+{
+  "stage": "E1_pilot",
+  "budget_tier": "T0",
+  "per_ranking_quota": 240,
+  "unique_contracts_in_pilot_union": 1111,
+  "unique_contracts_evaluated": 1111,
+  "stage_cpu_seconds": 29.3186,
+  "by_ranking": {
+    "R0": {
+      "cohort_evaluated": 240,
+      "unique_only_contracts": 212,
+      "unique_puzzles": 96,
+      "cached_v2_unsat": 7,
+      "status_counts": {
+        "UNSAT": 149,
+        "UNKNOWN": 66,
+        "TIME_LIMIT": 25
+      },
+      "proof_scope_counts": {
+        "regional_exact_bound": 38,
+        "regional_exact_g9": 88,
+        "heuristic_exhausted": 66,
+        "regional_exact_forced_closure": 23,
+        "incomplete_time_limit": 25
+      },
+      "lb_tightened_count": 136,
+      "structural_saved": 0,
+      "physical_saved": 0,
+      "new_producers_selected": 0,
+      "attributed_cpu_seconds": 5.5501
+    },
+    "R1": {
+      "cohort_evaluated": 240,
+      "unique_only_contracts": 175,
+      "unique_puzzles": 96,
+      "cached_v2_unsat": 13,
+      "status_counts": {
+        "UNSAT": 191,
+        "TIME_LIMIT": 26,
+        "UNKNOWN": 23
+      },
+      "proof_scope_counts": {
+        "regional_exact_forced_closure": 64,
+        "regional_exact_bound": 67,
+        "incomplete_time_limit": 26,
+        "regional_exact_g9": 60,
+        "heuristic_exhausted": 23
+      },
+      "lb_tightened_count": 150,
+      "structural_saved": 0,
+      "physical_saved": 0,
+      "new_producers_selected": 0,
+      "attributed_cpu_seconds": 4.6376
+    },
+    "R2": {
+      "cohort_evaluated": 240,
+      "unique_only_contracts": 188,
+      "unique_puzzles": 96,
+      "cached_v2_unsat": 8,
+      "status_counts": {
+        "UNSAT": 205,
+        "UNKNOWN": 18,
+        "TIME_LIMIT": 17
+      },
+      "proof_scope_counts": {
+        "regional_exact_g9": 61,
+        "regional_exact_forced_closure": 49,
+        "regional_exact_bound": 95,
+        "heuristic_exhausted": 18,
+        "incomplete_time_limit": 17
+      },
+      "lb_tightened_count": 127,
+      "structural_saved": 0,
+      "physical_saved": 0,
+      "new_producers_selected": 0,
+      "attributed_cpu_seconds": 3.3451
+    },
+    "R3": {
+      "cohort_evaluated": 240,
+      "unique_only_contracts": 225,
+      "unique_puzzles": 96,
+      "cached_v2_unsat": 3,
+      "status_counts": {
+        "TIME_LIMIT": 67,
+        "UNKNOWN": 122,
+        "UNSAT": 51
+      },
+      "proof_scope_counts": {
+        "incomplete_time_limit": 67,
+        "heuristic_exhausted": 122,
+        "regional_exact_g9": 50,
+        "regional_exact_forced_closure": 1
+      },
+      "lb_tightened_count": 118,
+      "structural_saved": 0,
+      "physical_saved": 0,
+      "new_producers_selected": 0,
+      "attributed_cpu_seconds": 14.4514
+    },
+    "R4": {
+      "cohort_evaluated": 240,
+      "unique_only_contracts": 230,
+      "unique_puzzles": 96,
+      "cached_v2_unsat": 8,
+      "status_counts": {
+        "UNSAT": 83,
+        "UNKNOWN": 156,
+        "TIME_LIMIT": 1
+      },
+      "proof_scope_counts": {
+        "regional_exact_g9": 72,
+        "heuristic_exhausted": 156,
+        "regional_exact_forced_closure": 8,
+        "regional_exact_bound": 3,
+        "incomplete_time_limit": 1
+      },
+      "lb_tightened_count": 81,
+      "structural_saved": 0,
+      "physical_saved": 0,
+      "new_producers_selected": 0,
+      "attributed_cpu_seconds": 2.7933
+    }
+  }
+}

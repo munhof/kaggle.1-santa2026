@@ -1,0 +1,39 @@
+{
+  "shared_manifest_sha256": "ed7771adfaef97573f3176daa09f6e2e7c316a89ed3620b83411f8b721b4bece",
+  "seconds_per_arm_and_puzzle": 1,
+  "seed": 42,
+  "arms": {
+    "M0": {
+      "penalty_mode": "none",
+      "penalty_lambda": 0.0,
+      "enable_plateau": false,
+      "perturb_delta": 0,
+      "n_restarts": 1
+    },
+    "M3": {
+      "penalty_mode": "random",
+      "penalty_lambda": 1.0,
+      "enable_plateau": true,
+      "perturb_delta": 5,
+      "n_restarts": 4
+    }
+  },
+  "workers": 1,
+  "binary": {
+    "binary_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/multistart/.bin/dag_lns_167146060c93",
+    "source_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/cpp/dag_lns.cpp",
+    "source_sha256": "6c7a28e47f30328933dc79bc96d37eeb5d7ae20fa5e04a13b766d987e5e7c6d4",
+    "binary_sha256": "ee35d418ed148d86db04bd657111b801ecbeee90181ba9c74225789f1335e4cc",
+    "compiler": "g++",
+    "compiler_version": "g++ (GCC) 16.2.1 20260810",
+    "flags": [
+      "-O3",
+      "-std=c++20"
+    ]
+  },
+  "sha256_sources": {
+    "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/multistart/frozen_multistart.py": "c596e8dfef2087fff620b1f6d81ff602b924e59dbdc15e3a1d2a8d853e84d9ca",
+    "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/scripts/run_dag_lns_multistart.py": "4d826a25212362dee4435bd369bf85e3933ac0997f10f084c76fa3af7220eabf",
+    "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/elf_calculator/optimizers/dag_lns_driver.py": "e9da4583302a3ca55574517c03edb5d1533ebb28b316bef2c1762df785827bf3"
+  }
+}

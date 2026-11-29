@@ -1,0 +1,39 @@
+{
+  "label": "recovery_final",
+  "merge": {
+    "metrics_rows": 12,
+    "witnesses_replayed": 0,
+    "accepted": 0,
+    "by_status": {
+      "no_complementary_pair": 2,
+      "INFEASIBLE": 10
+    }
+  },
+  "checklist": {
+    "checkpoint_count": 48,
+    "accepted": 48,
+    "rejected": 0,
+    "missing": [],
+    "validated_dags": 10821,
+    "checkpoint_programs_replayed": 48,
+    "physical_programs_with_hash_only": 0
+  },
+  "winners": [],
+  "engine_savings": {},
+  "exports": {
+    "scored": {
+      "path": "experiments/research_coordination/runs/cycle_g7_deep01/portfolios/recovery_final/scored.csv",
+      "ids": 97,
+      "steps": 12372,
+      "sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8"
+    },
+    "practice": {
+      "path": "experiments/research_coordination/runs/cycle_g7_deep01/portfolios/recovery_final/practice.csv",
+      "ids": 200,
+      "steps": 31325,
+      "sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8"
+    }
+  },
+  "cpu_seconds": 3.6990782739999997,
+  "peak_rss_kib": 149908
+}

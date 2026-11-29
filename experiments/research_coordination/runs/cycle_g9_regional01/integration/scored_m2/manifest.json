@@ -1,0 +1,34 @@
+{
+  "dataset": "scored",
+  "cases": [
+    "scored_0279",
+    "scored_0682",
+    "scored_0636",
+    "scored_0002",
+    "scored_0946",
+    "scored_0786",
+    "scored_0493",
+    "scored_0638",
+    "scored_0334",
+    "scored_0057",
+    "scored_0952",
+    "scored_0784"
+  ],
+  "m2_cpu_budget_per_puzzle": 1.0,
+  "inputs_sha256": {
+    "experiments/research_coordination/runs/cycle_g9_regional01/manifest.json": "f640b620909c8db46cc01906099f1f6a9c574649e9121de0bcfeb27bcc732622",
+    "experiments/research_coordination/runs/cycle_g9_regional01/cohorts.json": "495f0dbec354372c69879c4b19c6a25c7305d06429f03303bd64ca162ff4b34d",
+    "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_r1/results.jsonl": "5c073081d84d5725179e806d125564865d07e1ae1e473a1efaf9a972091db8c5",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_r1/manifest.json": "73393b903b14dfe505b5251d41c4e52bb1d9264df7c8cd4054b7f9729c3f7deb",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_large_r1/results.jsonl": "38ab9c8b29aabd4d46372448e2f4df778be00b3c7ced112c583d1fd60e9c3875",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/scored_large_r1/manifest.json": "ca6a955b22cd26b239c870d331e1b8b18f1f0701600a4489dbc3bc62984072c2",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/r2_continuation/scored/results.jsonl": "c922a0e2fe05c2b43356b5c0bb1d433a8f319eb8f7d031db5a9f95ea0d85965e",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/r2_continuation/scored/manifest.json": "f1834ef51984574efa4ce83e392fb364859ada0c9ea9eac9322b34a263e12c00",
+    "experiments/research_coordination/runs/cycle_g9_regional01/promotion.json": "87c2f68c1722d0672f715912d4665347f49928cafb2a190c8ffc90b9a8a27596",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/selective_m2.py": "6d0c98edfbea9b4c7325e10da0abe6b530a9974364f7bf771933e8997c1630d5",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/region_integration.py": "f5cefa6c47d36191604176afdb430003c97ef93a308ec7507762c92e22f5253b",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/test_selective_m2.py": "f8b19984bda0223dbf7904bbceef8451bfe7603e3bf2441929d5d0d5888be849"
+  }
+}

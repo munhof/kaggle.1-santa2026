@@ -1,0 +1,372 @@
+{
+  "seed": 42,
+  "inputs": {
+    "experiments/research_coordination/runs/cycle_g9_regional01/manifest.json": "f640b620909c8db46cc01906099f1f6a9c574649e9121de0bcfeb27bcc732622",
+    "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/practice.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "reports/dag_lns_f6862a7f/portfolio.csv": "09b2cc0ce65a90aad9e01a83b91545429cdf97afc6521ea8c0c8b7a6b8a2d04c",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/generate.py": "d481e7faeb1aa5e8e061ef460bccd3d58aed7044cc6fa583a5dbb5d83ded0b84",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/test_generate.py": "7342cb10b979b3b95600315828b24a6cc96f0e1e45b36e0fd7b0f4af9417a914",
+    "scripts/global_regions.py": "709f794e4f9416da4f49c48eff6879656ff553e6451610ed65f2886d2b519c1f"
+  },
+  "artifacts": {
+    "public.jsonl": "5ef4a187d4367d5c66a6803fe14a68d406176e248f027e863945ee08262a2f2f",
+    "witnesses.jsonl": "dbfcb121a449f3f8a9766ebd29e6b05b430f1ab80c7c0329543e35837f155e91"
+  },
+  "cases": [
+    {
+      "id": "known_A01",
+      "class": "A",
+      "split": "development",
+      "difficulty": {
+        "region_size": 5,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 5
+        },
+        "shared_producers": 0,
+        "destination_registers": 5
+      }
+    },
+    {
+      "id": "known_A02",
+      "class": "A",
+      "split": "calibration",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 6
+      }
+    },
+    {
+      "id": "known_A03",
+      "class": "A",
+      "split": "holdout",
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 7
+      }
+    },
+    {
+      "id": "known_A04",
+      "class": "A",
+      "split": "holdout",
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 7
+      }
+    },
+    {
+      "id": "known_A05",
+      "class": "A",
+      "split": "calibration",
+      "difficulty": {
+        "region_size": 8,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 8
+        },
+        "shared_producers": 0,
+        "destination_registers": 8
+      }
+    },
+    {
+      "id": "known_A06",
+      "class": "A",
+      "split": "development",
+      "difficulty": {
+        "region_size": 9,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 9
+        },
+        "shared_producers": 0,
+        "destination_registers": 9
+      }
+    },
+    {
+      "id": "known_B01",
+      "class": "B",
+      "split": "development",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 2,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 47
+      }
+    },
+    {
+      "id": "known_B02",
+      "class": "B",
+      "split": "holdout",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 43
+      }
+    },
+    {
+      "id": "known_B03",
+      "class": "B",
+      "split": "calibration",
+      "difficulty": {
+        "region_size": 6,
+        "input_count": 2,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 6
+        },
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_B04",
+      "class": "B",
+      "split": "calibration",
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 45
+      }
+    },
+    {
+      "id": "known_B05",
+      "class": "B",
+      "split": "holdout",
+      "difficulty": {
+        "region_size": 8,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 8
+        },
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_B06",
+      "class": "B",
+      "split": "development",
+      "difficulty": {
+        "region_size": 7,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 7
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B07",
+      "class": "B",
+      "split": "calibration",
+      "difficulty": {
+        "region_size": 10,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 10
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B08",
+      "class": "B",
+      "split": "holdout",
+      "difficulty": {
+        "region_size": 10,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 10
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B09",
+      "class": "B",
+      "split": "development",
+      "difficulty": {
+        "region_size": 10,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 10
+        },
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_B10",
+      "class": "B",
+      "split": "holdout",
+      "difficulty": {
+        "region_size": 12,
+        "input_count": 1,
+        "output_count": 2,
+        "operation_counts": {
+          "+": 12
+        },
+        "shared_producers": 0,
+        "destination_registers": 44
+      }
+    },
+    {
+      "id": "known_B11",
+      "class": "B",
+      "split": "calibration",
+      "difficulty": {
+        "region_size": 12,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 12
+        },
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_B12",
+      "class": "B",
+      "split": "development",
+      "difficulty": {
+        "region_size": 12,
+        "input_count": 1,
+        "output_count": 1,
+        "operation_counts": {
+          "+": 12
+        },
+        "shared_producers": 0,
+        "destination_registers": 45
+      }
+    },
+    {
+      "id": "known_C01",
+      "class": "C",
+      "split": "holdout",
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 35
+      }
+    },
+    {
+      "id": "known_C02",
+      "class": "C",
+      "split": "calibration",
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_C03",
+      "class": "C",
+      "split": "development",
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 47
+      }
+    },
+    {
+      "id": "known_C04",
+      "class": "C",
+      "split": "calibration",
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    },
+    {
+      "id": "known_C05",
+      "class": "C",
+      "split": "development",
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 46
+      }
+    },
+    {
+      "id": "known_C06",
+      "class": "C",
+      "split": "holdout",
+      "difficulty": {
+        "region_size": 0,
+        "input_count": 0,
+        "output_count": 0,
+        "operation_counts": {},
+        "shared_producers": 0,
+        "destination_registers": 48
+      }
+    }
+  ],
+  "cpu": 0.06772202399999999,
+  "access": {
+    "engine": "public.jsonl only",
+    "evaluation": "witnesses.jsonl"
+  },
+  "holdout_grouping": "unique source puzzle; stratify B by four region-size bands"
+}

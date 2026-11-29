@@ -1,0 +1,15 @@
+{
+  "scope": "synthetic_fixture",
+  "cpu_seconds": 0.483394046,
+  "baseline_steps": 10,
+  "last_steps": 6,
+  "best_dag": 6,
+  "candidates": 93,
+  "visits": 82,
+  "status": "running",
+  "max_rss_kib": 29176,
+  "circuits_tested": 4379,
+  "contracts_with_rebuilt_dependencies": 53,
+  "lineages_active": 4,
+  "branches_admitted_total": 6
+}

@@ -1,0 +1,66 @@
+{
+  "puzzle_id": "practice_0051",
+  "arm": "B0",
+  "completed": true,
+  "elapsed_cpu_s": 0.003110447000011618,
+  "best_code": [
+    [
+      "/",
+      0,
+      0,
+      1
+    ],
+    [
+      "+",
+      1,
+      1,
+      2
+    ],
+    [
+      "-",
+      0,
+      1,
+      3
+    ],
+    [
+      "+",
+      0,
+      1,
+      1
+    ],
+    [
+      "+",
+      1,
+      2,
+      2
+    ]
+  ],
+  "record": {
+    "puzzle_id": "practice_0051",
+    "arm": "B0",
+    "region_id": "472eb79703769542f95e0f617e9955a6c981b5624cb35ae7f7d65c8ae0b1e4c8",
+    "target_count": 4,
+    "region_size": 5,
+    "frontier_values_initial": [],
+    "frontier_values_kept": [],
+    "frontier_values_removed": [],
+    "frontier_values_replaced": [],
+    "new_shared_hubs": [],
+    "new_producers": 0,
+    "producers_selected_by_milp": 0,
+    "regional_cost_before": 5,
+    "regional_cost_after": 2,
+    "global_dag_cost_before": 5,
+    "global_dag_cost_after": 5,
+    "physical_length_before": 5,
+    "physical_length_after": 5,
+    "scheduler_winner": "original",
+    "milp_status": "INFEASIBLE",
+    "milp_gap": null,
+    "generation_cpu_s": 0.000799,
+    "milp_cpu_s": 0.001197,
+    "compilation_cpu_s": 0.0,
+    "validation_status": "VALID"
+  },
+  "witness_dags": []
+}

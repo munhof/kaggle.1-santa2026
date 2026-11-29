@@ -1,0 +1,48 @@
+{
+  "baselines": {
+    "historical_scored_steps": 128182,
+    "scored_eligible_count": 97,
+    "scored_eligible_steps": 12372,
+    "v2_scored_steps": 12372,
+    "v2_practice_count": 200,
+    "v2_practice_steps": 31323,
+    "tkm2261_excluded_count": 36,
+    "tkm2261_overlap_with_eligible": 0
+  },
+  "v2_evaluations": {
+    "total_rows": 893,
+    "unique_contract_ids": 727,
+    "duplicate_evaluations": 166,
+    "puzzles_evaluated": 16,
+    "puzzles_untouched": 81,
+    "raw_status_counts": {
+      "UNKNOWN": 271,
+      "TIME_LIMIT": 135,
+      "UNSAT": 487
+    },
+    "unique_status_counts": {
+      "UNKNOWN": 212,
+      "TIME_LIMIT": 106,
+      "UNSAT": 409
+    },
+    "raw_proof_scope_counts": {
+      "heuristic_exhausted": 271,
+      "incomplete_time_limit": 135,
+      "regional_exact_g9": 354,
+      "regional_exact_forced_closure": 88,
+      "regional_exact_bound": 45
+    },
+    "unique_proof_scope_counts": {
+      "heuristic_exhausted": 212,
+      "incomplete_time_limit": 106,
+      "regional_exact_g9": 282,
+      "regional_exact_forced_closure": 82,
+      "regional_exact_bound": 45
+    },
+    "unsat_reclassified_to_unknown": 0,
+    "checkpoints_found": [],
+    "cpu_synthesis_sum_s": 19.56092,
+    "cpu_p3_total_s": 26.2764,
+    "cpu_mining_flex_overhead_s": 6.71548
+  }
+}

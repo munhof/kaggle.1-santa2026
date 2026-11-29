@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "engine": "G9 target closure exact regional synthesis",
+  "python": "3.14.10 (main, Nov  4 2026, 18:21:50) [GCC 16.2.1 20260810]",
+  "compiler": "g++ (GCC) 16.2.1 20260810",
+  "flags": [
+    "-O3",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra"
+  ],
+  "sha256": {
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/solver.py": "74f4fcb9970bdb13b65fa538f55fbffcc3315c6a30415927047ab67f9d95eb19",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/cpu_control.py": "d16dd562a8f8ccf3344e38198bccada84eac0b64c3a013fff3c5a79b7cf024a8",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/target_closure.inc": "7dcb433251e15379a932c002806a74f95c9ed162b41fd97801edd8b147e203d7",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/test_solver.py": "fab109a2b656db23123e252756784a9913b31bc84eda9a466a43dc5257d801dd",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/test_cpu_control.py": "a7a9528a8c89e0597450d52639adc844819f240976e3f43c9024cbd3395e4508",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/synthetic_results.json": "76e8ddc641c42667502b14387667cae7bf6bcabdbe3b896becf07bf2381908cf",
+    "experiments/research_coordination/runs/cycle_g8_exact01/branch_bound/exact_bb.cpp": "47c06317555512acfba6c45dacbfaf7eb0495ee47aeb5df713c53e98e604ab42",
+    "experiments/research_coordination/runs/cycle_g9_regional01/manifest.json": "f640b620909c8db46cc01906099f1f6a9c574649e9121de0bcfeb27bcc732622",
+    "elf_calculator/constructors/elf_baselines.py": "c52bf54f71551574d64be3bbb198217fc87608c3aaa6e1df0cb3d833a1565af4",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/exact_regional_g9_c625751a5fa8ebe2": "3351ff3786ec8f28fe5993e7bedc0da6fc482ca0593f42c3d5606838934c81f0",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/exact_regional_g8_6b53447b644cb106": "1ae7f04ab7527db7d07c196ffef82a5daad3f9679e81521faca88c78a57f3ec2"
+  },
+  "tests": {
+    "specific": 8,
+    "inherited_synthetic": 5
+  },
+  "scope": "regional_value_dag",
+  "holdout_read": false
+}

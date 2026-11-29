@@ -1,0 +1,181 @@
+{
+  "dataset": "practice",
+  "arm": {
+    "C0": {
+      "ids": 20,
+      "baseline": 2613,
+      "final": 2612,
+      "saved": 1,
+      "physical_improvements": 1,
+      "structural_improvements": 2,
+      "statuses": {
+        "INFEASIBLE": 10,
+        "TIME_LIMIT": 8,
+        "OPTIMAL": 2
+      },
+      "schedulers": {
+        "original": 19,
+        "S3": 1
+      },
+      "valid_g6_circuits": 0,
+      "pool_rules": 23632,
+      "new_producers": 0,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {},
+      "new_shared_between_families": 0,
+      "new_by_family_milp": {},
+      "mean_jaccard": null,
+      "elapsed_cpu": 21.59363398799999,
+      "milp_cpu": 20.072444121999986,
+      "compile_cpu": 1.5077292859999964
+    },
+    "C1": {
+      "ids": 20,
+      "baseline": 2613,
+      "final": 2612,
+      "saved": 1,
+      "physical_improvements": 1,
+      "structural_improvements": 2,
+      "statuses": {
+        "INFEASIBLE": 11,
+        "TIME_LIMIT": 7,
+        "OPTIMAL": 2
+      },
+      "schedulers": {
+        "original": 19,
+        "S3": 1
+      },
+      "valid_g6_circuits": 32,
+      "pool_rules": 23869,
+      "new_producers": 237,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {
+        "G6-A": 237
+      },
+      "new_shared_between_families": 0,
+      "new_by_family_milp": {
+        "G6-A": 0
+      },
+      "mean_jaccard": 0.2994971127429455,
+      "elapsed_cpu": 21.27679939900001,
+      "milp_cpu": 19.778873450000017,
+      "compile_cpu": 1.4825727500000028
+    },
+    "C2": {
+      "ids": 20,
+      "baseline": 2613,
+      "final": 2612,
+      "saved": 1,
+      "physical_improvements": 1,
+      "structural_improvements": 2,
+      "statuses": {
+        "INFEASIBLE": 10,
+        "TIME_LIMIT": 9,
+        "OPTIMAL": 1
+      },
+      "schedulers": {
+        "original": 19,
+        "S3": 1
+      },
+      "valid_g6_circuits": 57,
+      "pool_rules": 24566,
+      "new_producers": 934,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {
+        "G6-B": 934
+      },
+      "new_shared_between_families": 0,
+      "new_by_family_milp": {
+        "G6-B": 0
+      },
+      "mean_jaccard": 0.34050249708112407,
+      "elapsed_cpu": 22.064146324999992,
+      "milp_cpu": 20.56170209199998,
+      "compile_cpu": 1.4846849130000024
+    },
+    "C3": {
+      "ids": 20,
+      "baseline": 2613,
+      "final": 2612,
+      "saved": 1,
+      "physical_improvements": 1,
+      "structural_improvements": 2,
+      "statuses": {
+        "INFEASIBLE": 11,
+        "TIME_LIMIT": 8,
+        "OPTIMAL": 1
+      },
+      "schedulers": {
+        "original": 19,
+        "S3": 1
+      },
+      "valid_g6_circuits": 85,
+      "pool_rules": 24785,
+      "new_producers": 1153,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {
+        "G6-A": 237,
+        "G6-B": 934
+      },
+      "new_shared_between_families": 18,
+      "new_by_family_milp": {
+        "G6-A": 0,
+        "G6-B": 0
+      },
+      "mean_jaccard": 0.3254025483301764,
+      "elapsed_cpu": 21.91591965699999,
+      "milp_cpu": 20.393105829000024,
+      "compile_cpu": 1.504761921999993
+    },
+    "Z": {
+      "ids": 20,
+      "baseline": 2613,
+      "final": 2612,
+      "saved": 1,
+      "physical_improvements": 1,
+      "structural_improvements": 2,
+      "statuses": {
+        "INFEASIBLE": 11,
+        "TIME_LIMIT": 7,
+        "OPTIMAL": 2
+      },
+      "schedulers": {
+        "original": 19,
+        "S3": 1
+      },
+      "valid_g6_circuits": 38,
+      "pool_rules": 23992,
+      "new_producers": 360,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {
+        "seed-A": 45,
+        "seed-B": 319
+      },
+      "new_shared_between_families": 4,
+      "new_by_family_milp": {
+        "seed-A": 0,
+        "seed-B": 0
+      },
+      "mean_jaccard": 0.4710963452498548,
+      "elapsed_cpu": 20.514678218999975,
+      "milp_cpu": 19.023208495,
+      "compile_cpu": 1.4768015540000086
+    }
+  },
+  "bank_cpu": 0.952950083,
+  "bank_diagnostics": {
+    "historical": 2963,
+    "G5-A": 98,
+    "G5-B": 109,
+    "G6-A": 32,
+    "G6-B": 57,
+    "seed-A": 15,
+    "seed-B": 28
+  },
+  "peak_rss_kib": 361824
+}

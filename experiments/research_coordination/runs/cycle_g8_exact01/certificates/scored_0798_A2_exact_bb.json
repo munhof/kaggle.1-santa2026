@@ -1,0 +1,30 @@
+{
+  "schema_version": "g8_certificate_v1",
+  "recorded_at_utc": "2026-11-27T14:17:21.042267+00:00",
+  "puzzle_id": "scored_0798",
+  "starting_values": [
+    11,
+    15
+  ],
+  "targets": [
+    4,
+    8,
+    15
+  ],
+  "value_limit": 16,
+  "target_length": 1,
+  "incumbent_length": 2,
+  "method": "A2_exact_bb",
+  "model_type": "exact_branch_and_bound_cpp",
+  "is_globally_complete": true,
+  "optimality_scope": "global_santa_2026_exact",
+  "restrictions": null,
+  "solver_status": "UNSAT",
+  "solver_message": "",
+  "variables": 0,
+  "constraints": 0,
+  "states_explored": 0,
+  "cpu_seconds": 4e-06,
+  "wall_seconds": 5.936e-06,
+  "independent_verification_note": "Independently cross-checked by second exact method: ['A1_direct_milp', 'A2_exact_bb']. Caveat: a raw solver UNSAT/INFEASIBLE log alone is not a formal machine-checked proof."
+}

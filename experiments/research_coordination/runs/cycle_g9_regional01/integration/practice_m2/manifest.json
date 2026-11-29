@@ -1,0 +1,33 @@
+{
+  "dataset": "practice",
+  "cases": [
+    "practice_0066",
+    "practice_0092",
+    "practice_0087",
+    "practice_0143",
+    "practice_0069",
+    "practice_0138",
+    "practice_0094",
+    "practice_0079",
+    "practice_0162",
+    "practice_0128",
+    "practice_0056",
+    "practice_0174"
+  ],
+  "m2_cpu_budget_per_puzzle": 1.0,
+  "inputs_sha256": {
+    "experiments/research_coordination/runs/cycle_g9_regional01/manifest.json": "f640b620909c8db46cc01906099f1f6a9c574649e9121de0bcfeb27bcc732622",
+    "experiments/research_coordination/runs/cycle_g9_regional01/cohorts.json": "495f0dbec354372c69879c4b19c6a25c7305d06429f03303bd64ca162ff4b34d",
+    "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/practice.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_r1/results.jsonl": "ba36eb9252152a72280c5e0030b348f6cf4e3c8124b45353bd9f168cd9f8f2c9",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_r1/manifest.json": "e4ba4457282cfbd6996614beff74105527a304e168c6e4bf4abfa236a04a1dec",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_large_r1/results.jsonl": "c5f0d69e791fbf002e02dfa9a006a212d1291646057f541a58995d496ba0e52d",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/practice_large_r1/manifest.json": "328765d2caa1ac76bc8868cca16749680795edaaab0f859e629731c30e5b285e",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/r2_continuation/practice/results.jsonl": "069cb306b81e2830585eccf0c70fce320fd85ecf44019e7802e17ffd95c2bc2a",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/r2_continuation/practice/manifest.json": "f7dfabfc992a7fc1c26b18faa9d0e9242d05ff41bae203f4e142d808c56ffc52",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/selective_m2.py": "6d0c98edfbea9b4c7325e10da0abe6b530a9974364f7bf771933e8997c1630d5",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/region_integration.py": "f5cefa6c47d36191604176afdb430003c97ef93a308ec7507762c92e22f5253b",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/test_selective_m2.py": "f8b19984bda0223dbf7904bbceef8451bfe7603e3bf2441929d5d0d5888be849"
+  }
+}

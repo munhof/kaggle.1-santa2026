@@ -1,0 +1,369 @@
+{
+  "p2_benchmark": {
+    "budget_per_case_s": 0.5,
+    "total_cases": 20,
+    "summary_by_method": {
+      "G9_regional": {
+        "cases": 20,
+        "recovered_cases": 4,
+        "case_recall": 0.2,
+        "instructions_recovered": 4,
+        "instructions_available": 32,
+        "instruction_recall": 0.125,
+        "cpu_seconds": 0.6861,
+        "cpu_per_instruction": 0.1715,
+        "by_split": {
+          "development": {
+            "cases": 6,
+            "recovered": 3,
+            "saved": 3,
+            "expected": 9,
+            "cpu": 0.20148828300000007
+          },
+          "calibration": {
+            "cases": 6,
+            "recovered": 1,
+            "saved": 1,
+            "expected": 10,
+            "cpu": 0.207709264
+          },
+          "holdout": {
+            "cases": 8,
+            "recovered": 0,
+            "saved": 0,
+            "expected": 13,
+            "cpu": 0.27689147800000036
+          }
+        }
+      },
+      "G10_scaffold": {
+        "cases": 20,
+        "recovered_cases": 0,
+        "case_recall": 0.0,
+        "instructions_recovered": 0,
+        "instructions_available": 32,
+        "instruction_recall": 0.0,
+        "cpu_seconds": 0.3121,
+        "cpu_per_instruction": null,
+        "by_split": {
+          "development": {
+            "cases": 6,
+            "recovered": 0,
+            "saved": 0,
+            "expected": 9,
+            "cpu": 0.09052761899999995
+          },
+          "calibration": {
+            "cases": 6,
+            "recovered": 0,
+            "saved": 0,
+            "expected": 10,
+            "cpu": 0.09665123200000003
+          },
+          "holdout": {
+            "cases": 8,
+            "recovered": 0,
+            "saved": 0,
+            "expected": 13,
+            "cpu": 0.12488395899999971
+          }
+        }
+      },
+      "G11_macro": {
+        "cases": 20,
+        "recovered_cases": 10,
+        "case_recall": 0.5,
+        "instructions_recovered": 14,
+        "instructions_available": 32,
+        "instruction_recall": 0.4375,
+        "cpu_seconds": 0.3681,
+        "cpu_per_instruction": 0.0263,
+        "by_split": {
+          "development": {
+            "cases": 6,
+            "recovered": 3,
+            "saved": 5,
+            "expected": 9,
+            "cpu": 0.23043029700000006
+          },
+          "calibration": {
+            "cases": 6,
+            "recovered": 3,
+            "saved": 4,
+            "expected": 10,
+            "cpu": 0.053022314000000126
+          },
+          "holdout": {
+            "cases": 8,
+            "recovered": 4,
+            "saved": 5,
+            "expected": 13,
+            "cpu": 0.084666417
+          }
+        }
+      },
+      "G12_guided": {
+        "cases": 20,
+        "recovered_cases": 7,
+        "case_recall": 0.35,
+        "instructions_recovered": 9,
+        "instructions_available": 32,
+        "instruction_recall": 0.2812,
+        "cpu_seconds": 0.1894,
+        "cpu_per_instruction": 0.021,
+        "by_split": {
+          "development": {
+            "cases": 6,
+            "recovered": 2,
+            "saved": 2,
+            "expected": 9,
+            "cpu": 0.05678968400000017
+          },
+          "calibration": {
+            "cases": 6,
+            "recovered": 2,
+            "saved": 3,
+            "expected": 10,
+            "cpu": 0.05386648000000016
+          },
+          "holdout": {
+            "cases": 8,
+            "recovered": 3,
+            "saved": 4,
+            "expected": 13,
+            "cpu": 0.07877325699999993
+          }
+        }
+      },
+      "Coupled_fixed": {
+        "cases": 20,
+        "recovered_cases": 1,
+        "case_recall": 0.05,
+        "instructions_recovered": 1,
+        "instructions_available": 32,
+        "instruction_recall": 0.0312,
+        "cpu_seconds": 0.1915,
+        "cpu_per_instruction": 0.1915,
+        "by_split": {
+          "development": {
+            "cases": 6,
+            "recovered": 1,
+            "saved": 1,
+            "expected": 9,
+            "cpu": 0.05533673800000005
+          },
+          "calibration": {
+            "cases": 6,
+            "recovered": 0,
+            "saved": 0,
+            "expected": 10,
+            "cpu": 0.06738075400000021
+          },
+          "holdout": {
+            "cases": 8,
+            "recovered": 0,
+            "saved": 0,
+            "expected": 13,
+            "cpu": 0.06882773799999997
+          }
+        }
+      },
+      "Coupled_flexible": {
+        "cases": 20,
+        "recovered_cases": 15,
+        "case_recall": 0.75,
+        "instructions_recovered": 17,
+        "instructions_available": 32,
+        "instruction_recall": 0.5312,
+        "cpu_seconds": 0.2682,
+        "cpu_per_instruction": 0.0158,
+        "by_split": {
+          "development": {
+            "cases": 6,
+            "recovered": 5,
+            "saved": 6,
+            "expected": 9,
+            "cpu": 0.06696327800000024
+          },
+          "calibration": {
+            "cases": 6,
+            "recovered": 6,
+            "saved": 7,
+            "expected": 10,
+            "cpu": 0.0954873459999992
+          },
+          "holdout": {
+            "cases": 8,
+            "recovered": 4,
+            "saved": 4,
+            "expected": 13,
+            "cpu": 0.10570575599999854
+          }
+        }
+      },
+      "Coupled_flex_M2": {
+        "cases": 20,
+        "recovered_cases": 15,
+        "case_recall": 0.75,
+        "instructions_recovered": 23,
+        "instructions_available": 32,
+        "instruction_recall": 0.7188,
+        "cpu_seconds": 0.3033,
+        "cpu_per_instruction": 0.0132,
+        "by_split": {
+          "development": {
+            "cases": 6,
+            "recovered": 5,
+            "saved": 7,
+            "expected": 9,
+            "cpu": 0.07492995200000019
+          },
+          "calibration": {
+            "cases": 6,
+            "recovered": 6,
+            "saved": 9,
+            "expected": 10,
+            "cpu": 0.11236015799999999
+          },
+          "holdout": {
+            "cases": 8,
+            "recovered": 4,
+            "saved": 7,
+            "expected": 13,
+            "cpu": 0.11596546800000018
+          }
+        }
+      }
+    },
+    "best_control_instructions": 14,
+    "best_coupled_instructions": 23,
+    "best_control_holdout_instructions": 5,
+    "best_coupled_holdout_instructions": 7,
+    "promotion_passed": true
+  },
+  "p3_scored": {
+    "stage1_count": 16,
+    "stage2_triggered": false,
+    "stage2_count": 0,
+    "intensify_count": 4,
+    "deepen_count": 0,
+    "unique_puzzles_evaluated": 16,
+    "total_evaluations": 20,
+    "contracts_enumerated": 509025,
+    "contracts_unique": 55854,
+    "contracts_evaluated": 893,
+    "pct_contracts_evaluated": 1.6,
+    "solver_status_counts": {
+      "UNKNOWN": 271,
+      "TIME_LIMIT": 135,
+      "UNSAT": 487
+    },
+    "regional_improvements": 0,
+    "global_improvements": 0,
+    "physical_improvements": 0,
+    "structural_instructions_saved": 0,
+    "cpu_seconds": 26.2764,
+    "cpu_per_physical_improvement": null,
+    "removed_producers_total": 0,
+    "new_hubs_total": 0,
+    "m2_physical_saved": 0,
+    "by_boundary_type": {
+      "fixed": {
+        "evaluated": 244,
+        "sat": 0,
+        "unsat": 176,
+        "time_limit": 52,
+        "global_improved": 0
+      },
+      "flex_anchors": {
+        "evaluated": 277,
+        "sat": 0,
+        "unsat": 149,
+        "time_limit": 11,
+        "global_improved": 0
+      },
+      "flex_forward_pull": {
+        "evaluated": 152,
+        "sat": 0,
+        "unsat": 66,
+        "time_limit": 41,
+        "global_improved": 0
+      },
+      "flex_backward_pull": {
+        "evaluated": 129,
+        "sat": 0,
+        "unsat": 77,
+        "time_limit": 25,
+        "global_improved": 0
+      },
+      "flex_combined": {
+        "evaluated": 91,
+        "sat": 0,
+        "unsat": 19,
+        "time_limit": 6,
+        "global_improved": 0
+      }
+    },
+    "by_family": {
+      "mixed": {
+        "evaluations": 4,
+        "unique_puzzles": 3,
+        "contracts_evaluated": 206,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 4.6379
+      },
+      "independent": {
+        "evaluations": 4,
+        "unique_puzzles": 4,
+        "contracts_evaluated": 161,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 2.9356
+      },
+      "multiplicative": {
+        "evaluations": 5,
+        "unique_puzzles": 4,
+        "contracts_evaluated": 237,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 7.3321
+      },
+      "shared": {
+        "evaluations": 6,
+        "unique_puzzles": 4,
+        "contracts_evaluated": 289,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 11.3707
+      },
+      "tiny": {
+        "evaluations": 1,
+        "unique_puzzles": 1,
+        "contracts_evaluated": 0,
+        "structural_saved": 0,
+        "physical_saved": 0,
+        "cpu_seconds": 0.0001
+      }
+    }
+  },
+  "portfolios": {
+    "scored": {
+      "valid": true,
+      "puzzle_count": 97,
+      "steps": 12372,
+      "baseline_steps": 12372,
+      "saved": 0,
+      "regressions": 0,
+      "provenance_clean": true,
+      "sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8"
+    },
+    "practice": {
+      "valid": true,
+      "puzzle_count": 200,
+      "steps": 31323,
+      "sha256": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5"
+    }
+  },
+  "improvements": []
+}

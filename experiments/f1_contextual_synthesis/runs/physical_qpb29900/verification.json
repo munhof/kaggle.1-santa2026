@@ -1,0 +1,46 @@
+{
+  "files_sha256": {
+    "Guided.csv": "2e4fdf307811b2e0441a2a7c2a6d8cc0da13b125bb2b47c3f74d5ddc339e776d",
+    "Random.csv": "2e4fdf307811b2e0441a2a7c2a6d8cc0da13b125bb2b47c3f74d5ddc339e776d",
+    "bfs_results.jsonl": "129f02e9871928d7b7db357fa4e2c8e037052d304cc621e47faab6230ef0a311",
+    "combined.csv": "2e4fdf307811b2e0441a2a7c2a6d8cc0da13b125bb2b47c3f74d5ddc339e776d",
+    "compilation_results.csv": "1319f01bdcbea6322ccaacc74edef617c5d88fdcd6e77479942431fc4c91465c",
+    "contracts.jsonl": "330aede784852d882e51335671fe43f202792c3c10a9a4111d49007abd667ca0",
+    "events.jsonl": "9a6e089626a4137e56166aeb16e2f4e8ed7ef69a11d5681e50c75c469d9e2aa4",
+    "external_values.jsonl": "23739c1474dd191ad7b0f54c67c9debdc8185aeedc4c059bf89ee65cd6bdc7dc",
+    "manifest.json": "d5db5e7a0afe08ab6042182f44ca351b3ff1739cc54b73de17fba0d70ffc3c5d",
+    "region_budgets.jsonl": "20501b189919f4a07893bcb49804b61d57730f68043c7775b45ede969552d1cd",
+    "regions.jsonl": "7c85c6d64f01a1b19b9d5561bdc1c915c325e794cdb9cb3b126f62d8a726174f",
+    "report.md": "ce95f262358da8cb907325e533b5c7004e199baaa620297fcfd36ad37dd4fd53",
+    "summary.json": "71db8de67112456c814eaed426a6734022abe58d394ae4d8fdf12e6ee5ab3980"
+  },
+  "regions": 317,
+  "certificates": 418,
+  "candidate_register_lists_checked": 2688,
+  "portfolios": {
+    "Random": {
+      "replay": [
+        200,
+        31656
+      ],
+      "byte_identical": true
+    },
+    "Guided": {
+      "replay": [
+        200,
+        31656
+      ],
+      "byte_identical": true
+    },
+    "combined": {
+      "replay": [
+        200,
+        31656
+      ],
+      "byte_identical": true
+    }
+  },
+  "tests_run": 118,
+  "tests_passed": 115,
+  "tests_skipped": 3
+}

@@ -1,0 +1,95 @@
+{
+  "dataset": "scored",
+  "puzzles_sha256": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+  "baseline_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+  "g5a_bank_sha256": "bdd996f0a547c8960717f507344f578fc86f5f8159d673cd16af3c92209df8f4",
+  "g5b_bank_sha256": "a00707d9c07780d5e8e45a41899d2379cb2804a71e2350c7fe615db92956359e",
+  "complementarity": {
+    "prev_exclusive_producers": 32258,
+    "g5a_exclusive_vs_inc": 10119,
+    "g5b_exclusive_vs_inc": 8855,
+    "g5a_exclusive_vs_prev": 9793,
+    "g5b_exclusive_vs_prev": 8523,
+    "g5a_g5b_overlap_new": 644,
+    "g5a_mean_dist": 0.9689,
+    "g5b_mean_dist": 0.964
+  },
+  "arms": {
+    "prev": {
+      "dataset": "scored",
+      "arm": "prev",
+      "puzzles": 97,
+      "valid_dags": 13164,
+      "pool_rules": 44630,
+      "new_producers": 32258,
+      "mean_jaccard_to_incumbent": 0.1358,
+      "structural_improvements": 0,
+      "physical_improvements": 0,
+      "saved": 0,
+      "cpu_s": 15.16,
+      "solver_statuses": {
+        "INFEASIBLE": 95,
+        "TIME_LIMIT": 2
+      },
+      "improved_ids": [],
+      "epistemology_note": "MILP INFEASIBLE certifies no strictly shorter DAG exists within this finite producer bank only; it does NOT prove global optimality."
+    },
+    "g5a": {
+      "dataset": "scored",
+      "arm": "g5a",
+      "puzzles": 97,
+      "valid_dags": 310,
+      "pool_rules": 22491,
+      "new_producers": 10119,
+      "mean_jaccard_to_incumbent": 0.9689,
+      "structural_improvements": 0,
+      "physical_improvements": 0,
+      "saved": 0,
+      "cpu_s": 5.042,
+      "solver_statuses": {
+        "INFEASIBLE": 96,
+        "TIME_LIMIT": 1
+      },
+      "improved_ids": [],
+      "epistemology_note": "MILP INFEASIBLE certifies no strictly shorter DAG exists within this finite producer bank only; it does NOT prove global optimality."
+    },
+    "g5b": {
+      "dataset": "scored",
+      "arm": "g5b",
+      "puzzles": 97,
+      "valid_dags": 241,
+      "pool_rules": 21227,
+      "new_producers": 8855,
+      "mean_jaccard_to_incumbent": 0.964,
+      "structural_improvements": 0,
+      "physical_improvements": 0,
+      "saved": 0,
+      "cpu_s": 3.191,
+      "solver_statuses": {
+        "INFEASIBLE": 96,
+        "TIME_LIMIT": 1
+      },
+      "improved_ids": [],
+      "epistemology_note": "MILP INFEASIBLE certifies no strictly shorter DAG exists within this finite producer bank only; it does NOT prove global optimality."
+    },
+    "combined": {
+      "dataset": "scored",
+      "arm": "combined",
+      "puzzles": 97,
+      "valid_dags": 13715,
+      "pool_rules": 62459,
+      "new_producers": 50087,
+      "mean_jaccard_to_incumbent": 0.1692,
+      "structural_improvements": 0,
+      "physical_improvements": 0,
+      "saved": 0,
+      "cpu_s": 29.202,
+      "solver_statuses": {
+        "INFEASIBLE": 86,
+        "TIME_LIMIT": 11
+      },
+      "improved_ids": [],
+      "epistemology_note": "MILP INFEASIBLE certifies no strictly shorter DAG exists within this finite producer bank only; it does NOT prove global optimality."
+    }
+  }
+}

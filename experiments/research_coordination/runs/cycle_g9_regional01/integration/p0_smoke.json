@@ -1,0 +1,352 @@
+{
+  "puzzle": {
+    "id": "fixture",
+    "starting_values": [
+      2,
+      3
+    ],
+    "targets": [
+      42,
+      23
+    ],
+    "value_limit": 100
+  },
+  "original": [
+    [
+      "+",
+      0,
+      1,
+      2
+    ],
+    [
+      "+",
+      2,
+      0,
+      3
+    ],
+    [
+      "*",
+      3,
+      0,
+      4
+    ],
+    [
+      "+",
+      4,
+      3,
+      5
+    ],
+    [
+      "*",
+      5,
+      0,
+      6
+    ],
+    [
+      "+",
+      5,
+      0,
+      7
+    ]
+  ],
+  "region": {
+    "region_id": "fc4dcf04038ac317ef053d2959380a3c1e1a84e8cd42555931ccb633ae7304ac",
+    "nodes": [
+      5,
+      7,
+      14,
+      21,
+      42
+    ],
+    "inputs": [
+      2,
+      3
+    ],
+    "outputs": [
+      21,
+      42
+    ],
+    "region_size": 5,
+    "input_count": 2,
+    "output_count": 2,
+    "external_consumers": [
+      [
+        21,
+        23
+      ]
+    ],
+    "shared_producers": 2,
+    "multiplicative_producers": 2,
+    "target_producers": 1
+  },
+  "G9": {
+    "status": "SAT",
+    "reason": "native",
+    "scope": "regional_value_dag",
+    "path": [
+      [
+        4,
+        "+",
+        2,
+        2
+      ],
+      [
+        7,
+        "+",
+        3,
+        4
+      ],
+      [
+        21,
+        "*",
+        3,
+        7
+      ],
+      [
+        42,
+        "+",
+        21,
+        21
+      ]
+    ],
+    "lower_bound": 4,
+    "cpu_seconds": 0.005663239999999986,
+    "states_explored": 18,
+    "forced_targets": 2,
+    "checkpoint": null,
+    "native_cpu": 2.3e-05,
+    "native_wall": 2.6121e-05,
+    "setup_cpu": 0.00013660499999999798,
+    "tt_hits": 0,
+    "searched_cutoff": 4
+  },
+  "G8": {
+    "status": "SAT",
+    "reason": "native",
+    "scope": "regional_value_dag",
+    "path": [
+      [
+        4,
+        "+",
+        2,
+        2
+      ],
+      [
+        7,
+        "+",
+        3,
+        4
+      ],
+      [
+        21,
+        "*",
+        3,
+        7
+      ],
+      [
+        42,
+        "+",
+        21,
+        21
+      ]
+    ],
+    "lower_bound": 4,
+    "cpu_seconds": 0.005465580000000025,
+    "states_explored": 19,
+    "forced_targets": 0,
+    "checkpoint": null,
+    "native_cpu": 1.5e-05,
+    "native_wall": 1.6623e-05,
+    "setup_cpu": 1.8229999999980206e-06,
+    "tt_hits": 1,
+    "searched_cutoff": 4
+  },
+  "direct": {
+    "program": [
+      [
+        "+",
+        0,
+        0,
+        2
+      ],
+      [
+        "+",
+        1,
+        2,
+        3
+      ],
+      [
+        "*",
+        1,
+        3,
+        4
+      ],
+      [
+        "+",
+        4,
+        4,
+        5
+      ],
+      [
+        "+",
+        4,
+        0,
+        6
+      ]
+    ],
+    "physical_after": 5,
+    "winner": "S0",
+    "scheduler_lengths": {
+      "original": 6,
+      "S0": 5,
+      "S1": 5,
+      "S3": 5
+    },
+    "scheduler_errors": {},
+    "compile_cpu_seconds": 0.0003331630000000113,
+    "validation_status": "valid",
+    "graph": [
+      [
+        4,
+        "+",
+        2,
+        2
+      ],
+      [
+        7,
+        "+",
+        3,
+        4
+      ],
+      [
+        21,
+        "*",
+        3,
+        7
+      ],
+      [
+        23,
+        "+",
+        21,
+        2
+      ],
+      [
+        42,
+        "+",
+        21,
+        21
+      ]
+    ],
+    "candidate_regional_cost": 4,
+    "global_dag_before": 6,
+    "global_dag_after": 5,
+    "physical_before": 6,
+    "candidate_hash": "2c651de0e766358ecd412f24500c8bd0e8da67c58d064957393e34d6553c190b"
+  },
+  "M2": {
+    "program": [
+      [
+        "+",
+        0,
+        1,
+        2
+      ],
+      [
+        "+",
+        0,
+        2,
+        3
+      ],
+      [
+        "*",
+        1,
+        3,
+        4
+      ],
+      [
+        "+",
+        4,
+        4,
+        5
+      ],
+      [
+        "+",
+        0,
+        4,
+        6
+      ]
+    ],
+    "physical_after": 5,
+    "winner": "S0",
+    "scheduler_lengths": {
+      "original": 6,
+      "S0": 5,
+      "S1": 5,
+      "S3": 5
+    },
+    "scheduler_errors": {},
+    "compile_cpu_seconds": 0.00028911100000000856,
+    "validation_status": "valid",
+    "model": {
+      "formulation": "M2:tightened_cuts",
+      "formulation_code": "M2",
+      "model_type": "finite_producer_bank_milp",
+      "is_globally_complete": false,
+      "warm_start_supported": false,
+      "warm_start_note": "scipy.optimize.milp (SciPy 1.18.1) does not expose HiGHS MIP warm-start (setSolution) parameters.",
+      "presolve_cpu_s": 0.0006987240000000394,
+      "solve_cpu_s": 0.0012690679999999843,
+      "cpu_seconds": 0.0020239879999999766,
+      "wall_seconds": 0.002029141003731638,
+      "variables": 17,
+      "constraints": 20,
+      "nonzeros": 54,
+      "pool_rules_before": 10,
+      "pool_rules_after": 10,
+      "scc_max_size": 1,
+      "scc_cyclic_nodes": 0,
+      "dominated_rules_removed": 0,
+      "two_cycle_cuts": 0,
+      "active_consumer_cuts": 5,
+      "status": "OPTIMAL",
+      "best_found_length": 5,
+      "lower_bound": 5.0,
+      "gap": 0.0,
+      "peak_rss": 75496,
+      "valid_witness": true,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    "graph": [
+      [
+        5,
+        "+",
+        2,
+        3
+      ],
+      [
+        7,
+        "+",
+        2,
+        5
+      ],
+      [
+        21,
+        "*",
+        3,
+        7
+      ],
+      [
+        23,
+        "+",
+        2,
+        21
+      ],
+      [
+        42,
+        "+",
+        21,
+        21
+      ]
+    ]
+  }
+}

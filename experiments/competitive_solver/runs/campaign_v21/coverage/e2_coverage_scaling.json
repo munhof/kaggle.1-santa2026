@@ -1,0 +1,395 @@
+{
+  "stage": "E2_coverage",
+  "budget_tier": "T0",
+  "e2_new_unique_evaluated": 8889,
+  "total_unique_evaluated": 10000,
+  "coverage_pct": 94.47,
+  "puzzles_covered": 96,
+  "stage_cpu_seconds": 236.4793,
+  "physical_saved": 0,
+  "milestones_reached": [
+    2000,
+    3000,
+    4000,
+    5000,
+    7500,
+    10000
+  ],
+  "curve": [
+    {
+      "label": "E2_start",
+      "unique_contracts_evaluated": 1111,
+      "coverage_pct": 10.5,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 72.39,
+      "e2_cpu_seconds": 0.001,
+      "status_counts": {
+        "UNSAT": 613,
+        "TIME_LIMIT": 129,
+        "UNKNOWN": 369
+      }
+    },
+    {
+      "label": "step_1611",
+      "unique_contracts_evaluated": 1611,
+      "coverage_pct": 15.22,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 84.342,
+      "e2_cpu_seconds": 11.952,
+      "status_counts": {
+        "UNSAT": 905,
+        "TIME_LIMIT": 181,
+        "UNKNOWN": 525
+      }
+    },
+    {
+      "label": "milestone_2000",
+      "unique_contracts_evaluated": 2000,
+      "coverage_pct": 18.89,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 95.177,
+      "e2_cpu_seconds": 22.788,
+      "status_counts": {
+        "UNSAT": 1116,
+        "TIME_LIMIT": 237,
+        "UNKNOWN": 647
+      }
+    },
+    {
+      "label": "step_2111",
+      "unique_contracts_evaluated": 2111,
+      "coverage_pct": 19.94,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 98.532,
+      "e2_cpu_seconds": 26.143,
+      "status_counts": {
+        "UNSAT": 1177,
+        "TIME_LIMIT": 255,
+        "UNKNOWN": 679
+      }
+    },
+    {
+      "label": "step_2611",
+      "unique_contracts_evaluated": 2611,
+      "coverage_pct": 24.67,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 111.346,
+      "e2_cpu_seconds": 38.956,
+      "status_counts": {
+        "UNSAT": 1468,
+        "TIME_LIMIT": 315,
+        "UNKNOWN": 828
+      }
+    },
+    {
+      "label": "milestone_3000",
+      "unique_contracts_evaluated": 3000,
+      "coverage_pct": 28.34,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 120.669,
+      "e2_cpu_seconds": 48.28,
+      "status_counts": {
+        "UNSAT": 1701,
+        "TIME_LIMIT": 356,
+        "UNKNOWN": 943
+      }
+    },
+    {
+      "label": "step_3111",
+      "unique_contracts_evaluated": 3111,
+      "coverage_pct": 29.39,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 124.011,
+      "e2_cpu_seconds": 51.622,
+      "status_counts": {
+        "UNSAT": 1764,
+        "TIME_LIMIT": 374,
+        "UNKNOWN": 973
+      }
+    },
+    {
+      "label": "step_3611",
+      "unique_contracts_evaluated": 3611,
+      "coverage_pct": 34.11,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 136.932,
+      "e2_cpu_seconds": 64.543,
+      "status_counts": {
+        "UNSAT": 2051,
+        "TIME_LIMIT": 435,
+        "UNKNOWN": 1125
+      }
+    },
+    {
+      "label": "milestone_4000",
+      "unique_contracts_evaluated": 4000,
+      "coverage_pct": 37.79,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 146.662,
+      "e2_cpu_seconds": 74.273,
+      "status_counts": {
+        "UNSAT": 2285,
+        "TIME_LIMIT": 483,
+        "UNKNOWN": 1232
+      }
+    },
+    {
+      "label": "step_4111",
+      "unique_contracts_evaluated": 4111,
+      "coverage_pct": 38.84,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 149.481,
+      "e2_cpu_seconds": 77.092,
+      "status_counts": {
+        "UNSAT": 2353,
+        "TIME_LIMIT": 497,
+        "UNKNOWN": 1261
+      }
+    },
+    {
+      "label": "step_4611",
+      "unique_contracts_evaluated": 4611,
+      "coverage_pct": 43.56,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 162.162,
+      "e2_cpu_seconds": 89.773,
+      "status_counts": {
+        "UNSAT": 2638,
+        "TIME_LIMIT": 561,
+        "UNKNOWN": 1412
+      }
+    },
+    {
+      "label": "milestone_5000",
+      "unique_contracts_evaluated": 5000,
+      "coverage_pct": 47.24,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 172.869,
+      "e2_cpu_seconds": 100.479,
+      "status_counts": {
+        "UNSAT": 2865,
+        "TIME_LIMIT": 621,
+        "UNKNOWN": 1514
+      }
+    },
+    {
+      "label": "step_5111",
+      "unique_contracts_evaluated": 5111,
+      "coverage_pct": 48.29,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 175.723,
+      "e2_cpu_seconds": 103.334,
+      "status_counts": {
+        "UNSAT": 2931,
+        "TIME_LIMIT": 635,
+        "UNKNOWN": 1545
+      }
+    },
+    {
+      "label": "step_5611",
+      "unique_contracts_evaluated": 5611,
+      "coverage_pct": 53.01,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 189.166,
+      "e2_cpu_seconds": 116.776,
+      "status_counts": {
+        "UNSAT": 3216,
+        "TIME_LIMIT": 710,
+        "UNKNOWN": 1685
+      }
+    },
+    {
+      "label": "step_6111",
+      "unique_contracts_evaluated": 6111,
+      "coverage_pct": 57.73,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 201.961,
+      "e2_cpu_seconds": 129.571,
+      "status_counts": {
+        "UNSAT": 3506,
+        "TIME_LIMIT": 771,
+        "UNKNOWN": 1834
+      }
+    },
+    {
+      "label": "step_6611",
+      "unique_contracts_evaluated": 6611,
+      "coverage_pct": 62.46,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 215.269,
+      "e2_cpu_seconds": 142.88,
+      "status_counts": {
+        "UNSAT": 3818,
+        "TIME_LIMIT": 843,
+        "UNKNOWN": 1950
+      }
+    },
+    {
+      "label": "step_7111",
+      "unique_contracts_evaluated": 7111,
+      "coverage_pct": 67.18,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 227.626,
+      "e2_cpu_seconds": 155.236,
+      "status_counts": {
+        "UNSAT": 4129,
+        "TIME_LIMIT": 903,
+        "UNKNOWN": 2079
+      }
+    },
+    {
+      "label": "milestone_7500",
+      "unique_contracts_evaluated": 7500,
+      "coverage_pct": 70.85,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 239.022,
+      "e2_cpu_seconds": 166.633,
+      "status_counts": {
+        "UNSAT": 4353,
+        "TIME_LIMIT": 967,
+        "UNKNOWN": 2180
+      }
+    },
+    {
+      "label": "step_7611",
+      "unique_contracts_evaluated": 7611,
+      "coverage_pct": 71.9,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 241.919,
+      "e2_cpu_seconds": 169.53,
+      "status_counts": {
+        "UNSAT": 4424,
+        "TIME_LIMIT": 983,
+        "UNKNOWN": 2204
+      }
+    },
+    {
+      "label": "step_8111",
+      "unique_contracts_evaluated": 8111,
+      "coverage_pct": 76.63,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 256.186,
+      "e2_cpu_seconds": 183.797,
+      "status_counts": {
+        "UNSAT": 4732,
+        "TIME_LIMIT": 1064,
+        "UNKNOWN": 2315
+      }
+    },
+    {
+      "label": "step_8611",
+      "unique_contracts_evaluated": 8611,
+      "coverage_pct": 81.35,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 268.263,
+      "e2_cpu_seconds": 195.874,
+      "status_counts": {
+        "UNSAT": 5066,
+        "TIME_LIMIT": 1130,
+        "UNKNOWN": 2415
+      }
+    },
+    {
+      "label": "step_9111",
+      "unique_contracts_evaluated": 9111,
+      "coverage_pct": 86.07,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 281.697,
+      "e2_cpu_seconds": 209.308,
+      "status_counts": {
+        "UNSAT": 5395,
+        "TIME_LIMIT": 1205,
+        "UNKNOWN": 2511
+      }
+    },
+    {
+      "label": "step_9611",
+      "unique_contracts_evaluated": 9611,
+      "coverage_pct": 90.8,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 296.577,
+      "e2_cpu_seconds": 224.188,
+      "status_counts": {
+        "UNSAT": 5713,
+        "TIME_LIMIT": 1293,
+        "UNKNOWN": 2605
+      }
+    },
+    {
+      "label": "milestone_10000",
+      "unique_contracts_evaluated": 10000,
+      "coverage_pct": 94.47,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 308.757,
+      "e2_cpu_seconds": 236.368,
+      "status_counts": {
+        "UNSAT": 5949,
+        "TIME_LIMIT": 1369,
+        "UNKNOWN": 2682
+      }
+    },
+    {
+      "label": "E2_end",
+      "unique_contracts_evaluated": 10000,
+      "coverage_pct": 94.47,
+      "puzzles_covered": 96,
+      "best_physical_cost": 12372,
+      "physical_saved": 0,
+      "cumulative_cpu_seconds": 308.869,
+      "e2_cpu_seconds": 236.479,
+      "status_counts": {
+        "UNSAT": 5949,
+        "TIME_LIMIT": 1369,
+        "UNKNOWN": 2682
+      }
+    }
+  ]
+}

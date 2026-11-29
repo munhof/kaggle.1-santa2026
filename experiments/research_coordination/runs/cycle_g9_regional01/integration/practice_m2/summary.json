@@ -1,0 +1,11 @@
+{
+  "dataset": "practice",
+  "puzzles": 12,
+  "fewer_than_two_distinct_grafts": 10,
+  "graft_rows": 9,
+  "distinct_grafts": 5,
+  "marginal_physical_savings": 0,
+  "cpu_seconds": 0.24132415299999993,
+  "model_cpu_seconds": 0.012305650000000001,
+  "eligible": 2
+}

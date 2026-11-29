@@ -1,0 +1,161 @@
+{
+  "potential_pairs": 752,
+  "outcomes": {
+    "neither": 535,
+    "anchored_shorter": 61,
+    "same_cost": 15,
+    "anchored_only": 141
+  },
+  "candidate_presence_before_bank_dedup": {
+    "neither": 535,
+    "both": 76,
+    "anchored_only": 141
+  },
+  "attempted_block_sizes": {
+    "2": {
+      "attempts": 768,
+      "emitted": 2461,
+      "valid": 2058,
+      "regional_budget": 359,
+      "duplicate": 36,
+      "cycle": 6,
+      "incumbent_identity": 2
+    },
+    "4": {
+      "attempts": 760,
+      "emitted": 826,
+      "valid": 606,
+      "regional_budget": 206,
+      "duplicate": 14
+    },
+    "6": {
+      "attempts": 8,
+      "emitted": 56,
+      "valid": 32,
+      "regional_budget": 24
+    },
+    "7": {
+      "attempts": 16,
+      "emitted": 148,
+      "valid": 76,
+      "regional_budget": 72
+    },
+    "8": {
+      "attempts": 728,
+      "emitted": 230,
+      "valid": 127,
+      "regional_budget": 100,
+      "duplicate": 1,
+      "cycle": 2
+    },
+    "9": {
+      "attempts": 16,
+      "emitted": 44,
+      "valid": 22,
+      "regional_budget": 22
+    },
+    "11": {
+      "attempts": 16,
+      "emitted": 44,
+      "valid": 20,
+      "regional_budget": 16,
+      "cycle": 8
+    },
+    "12": {
+      "attempts": 696,
+      "emitted": 88,
+      "valid": 38,
+      "cycle": 10,
+      "regional_budget": 40
+    }
+  },
+  "median_paired_delta": 7.0,
+  "max_paired_delta": 15,
+  "groups": {
+    "A_seed_only": {
+      "candidates": 40,
+      "projected": 17,
+      "frontier_used": 0,
+      "median_jaccard": 0.6845710165825523,
+      "mean_jaccard": 0.6610611965361072,
+      "median_overshoot": 11.0,
+      "best_gain": 0,
+      "same_cost": 2,
+      "sizes": {
+        "2": 34,
+        "4": 6
+      },
+      "multioutput_hubs": 301,
+      "unique_producers": 1414
+    },
+    "A_anchored": {
+      "candidates": 128,
+      "projected": 51,
+      "frontier_used": 124,
+      "median_jaccard": 0.6082589285714286,
+      "mean_jaccard": 0.5852061477141446,
+      "median_overshoot": 5.0,
+      "best_gain": 0,
+      "same_cost": 32,
+      "sizes": {
+        "2": 95,
+        "4": 29,
+        "8": 4
+      },
+      "multioutput_hubs": 712,
+      "unique_producers": 6403
+    },
+    "B_seed_only": {
+      "candidates": 82,
+      "projected": 31,
+      "frontier_used": 0,
+      "median_jaccard": 0.6844465058750773,
+      "mean_jaccard": 0.7018854508835264,
+      "median_overshoot": 13.0,
+      "best_gain": 0,
+      "same_cost": 2,
+      "sizes": {
+        "2": 53,
+        "4": 15,
+        "6": 2,
+        "8": 1,
+        "11": 2,
+        "12": 3,
+        "9": 2,
+        "7": 4
+      },
+      "multioutput_hubs": 935,
+      "unique_producers": 4085
+    },
+    "B_anchored": {
+      "candidates": 240,
+      "projected": 104,
+      "frontier_used": 225,
+      "median_jaccard": 0.6411430664956952,
+      "mean_jaccard": 0.6294082857627034,
+      "median_overshoot": 10.0,
+      "best_gain": 0,
+      "same_cost": 13,
+      "sizes": {
+        "2": 159,
+        "4": 56,
+        "6": 2,
+        "8": 12,
+        "11": 2,
+        "12": 3,
+        "9": 2,
+        "7": 4
+      },
+      "multioutput_hubs": 2541,
+      "unique_producers": 13707
+    }
+  },
+  "intersections": {
+    "A_anchored--A_seed_only": 906,
+    "A_anchored--B_anchored": 5248,
+    "A_anchored--B_seed_only": 1970,
+    "A_seed_only--B_anchored": 884,
+    "A_seed_only--B_seed_only": 901,
+    "B_anchored--B_seed_only": 2929
+  }
+}

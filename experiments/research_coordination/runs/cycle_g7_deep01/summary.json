@@ -1,0 +1,53 @@
+{
+  "deep": {
+    "pairs": 12,
+    "search_cpu": 9.989128123,
+    "overhead_cpu": 0.5026994040000011,
+    "states": 43463,
+    "unique": 2489,
+    "statuses": {
+      "exhausted": 12
+    },
+    "rss_kib": 39256,
+    "saved": 0
+  },
+  "exact": {
+    "pairs": 12,
+    "search_cpu": 389.6708209150002,
+    "overhead_cpu": 0.003324748999858629,
+    "states": 105,
+    "unique": 0,
+    "statuses": {
+      "TIME_LIMIT": 4,
+      "exhausted": 8
+    },
+    "rss_kib": 362068,
+    "saved": 0
+  },
+  "lns": {
+    "pairs": 12,
+    "search_cpu": 320.127589376,
+    "overhead_cpu": 0.39983435200001294,
+    "states": 11265,
+    "unique": 4582,
+    "statuses": {
+      "running": 10,
+      "stalled": 2
+    },
+    "rss_kib": 36268,
+    "saved": 0
+  },
+  "shared": {
+    "pairs": 12,
+    "search_cpu": 177.97477708600002,
+    "overhead_cpu": 0.4323906389999987,
+    "states": 1138,
+    "unique": 3750,
+    "statuses": {
+      "running": 7,
+      "exhausted": 5
+    },
+    "rss_kib": 39736,
+    "saved": 0
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "puzzle_id": "scored_0630",
+  "arm": "B1",
+  "completed": true,
+  "elapsed_cpu_s": 0.977105985000037,
+  "best_code": [
+    [
+      "*",
+      0,
+      1,
+      4
+    ],
+    [
+      "*",
+      4,
+      3,
+      5
+    ],
+    [
+      "+",
+      2,
+      2,
+      2
+    ],
+    [
+      "+",
+      2,
+      4,
+      6
+    ],
+    [
+      "*",
+      2,
+      6,
+      2
+    ],
+    [
+      "+",
+      5,
+      2,
+      7
+    ],
+    [
+      "*",
+      7,
+      7,
+      8
+    ],
+    [
+      "/",
+      8,
+      0,
+      9
+    ],
+    [
+      "*",
+      9,
+      9,
+      9
+    ],
+    [
+      "-",
+      8,
+      1,
+      8
+    ],
+    [
+      "-",
+      4,
+      3,
+      3
+    ],
+    [
+      "-",
+      8,
+      3,
+      8
+    ],
+    [
+      "+",
+      2,
+      1,
+      2
+    ],
+    [
+      "*",
+      2,
+      7,
+      8
+    ],
+    [
+      "+",
+      0,
+      3,
+      9
+    ],
+    [
+      "-",
+      8,
+      9,
+      10
+    ],
+    [
+      "+",
+      10,
+      6,
+      6
+    ],
+    [
+      "-",
+      6,
+      0,
+      0
+    ],
+    [
+      "+",
+      3,
+      0,
+      3
+    ],
+    [
+      "/",
+      8,
+      9,
+      9
+    ],
+    [
+      "*",
+      9,
+      7,
+      7
+    ],
+    [
+      "+",
+      1,
+      7,
+      7
+    ],
+    [
+      "*",
+      2,
+      9,
+      9
+    ],
+    [
+      "+",
+      0,
+      5,
+      5
+    ],
+    [
+      "*",
+      5,
+      4,
+      4
+    ]
+  ],
+  "record": {
+    "puzzle_id": "scored_0630",
+    "arm": "B1",
+    "region_id": "296f355e6007a2787064e5f5b102053e7f2d83e02bb0b3d47cdbd4f1fc921995",
+    "target_count": 6,
+    "region_size": 25,
+    "frontier_values_initial": [
+      6,
+      8,
+      18,
+      216,
+      750544,
+      750574,
+      952567,
+      952576
+    ],
+    "frontier_values_kept": [],
+    "frontier_values_removed": [
+      6,
+      8,
+      18,
+      216,
+      750544,
+      750574,
+      952567,
+      952576
+    ],
+    "frontier_values_replaced": [],
+    "new_shared_hubs": [
+      750561
+    ],
+    "new_producers": 4,
+    "producers_selected_by_milp": 0,
+    "regional_cost_before": 25,
+    "regional_cost_after": 25,
+    "global_dag_cost_before": 25,
+    "global_dag_cost_after": 25,
+    "physical_length_before": 25,
+    "physical_length_after": 25,
+    "scheduler_winner": "original",
+    "milp_status": "TIME_LIMIT",
+    "milp_gap": null,
+    "generation_cpu_s": 0.353036,
+    "milp_cpu_s": 0.609209,
+    "compilation_cpu_s": 0.0,
+    "validation_status": "VALID"
+  },
+  "witness_dags": []
+}

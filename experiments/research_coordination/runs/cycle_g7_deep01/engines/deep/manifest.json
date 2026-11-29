@@ -1,0 +1,22 @@
+{
+  "experiment": "G7 A1 deep arithmetic",
+  "seed": 42,
+  "cpu_chunk_seconds": 5,
+  "reported_state": "number of newly expanded (root, unresolved value, depth) beam states",
+  "state_version": 1,
+  "budget": {
+    "max_depth": 12,
+    "max_root_expansions": 4096,
+    "max_frontier": 192,
+    "branch_width": 9,
+    "export_cap_per_root": 6
+  },
+  "sha256": {
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/deep/engine.py": "67c53042d4ddcbe85e63fc7176ddad84f51b5b4d66de8a4dbc1caf0e2f9c2db7",
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/deep/test_engine.py": "287e14555a19beb23c36ab7454a78e72c259ef8f6cd25162e066476a891a16b7",
+    "experiments/research_coordination/runs/cycle_43zo97pl/synthesis/bidirectional.py": "7df388461e8e35c6eeb8c802c272cc9bb5d95154d956c3a079741eb13e0c94f6",
+    "experiments/research_coordination/runs/cycle_g7_deep01/manifest.json": "5bae101944cde8e8b8e05f275812dc13b2633a866dafcc62245a9c31afd9531c",
+    "scripts/experimental_recipe_transfer.py": "df86a0662656f4c9eaaae6cab59e39a5eb8788eae2f6ffe04ee68305e966f7d7",
+    "elf_calculator/optimizers/elf_partial.py": "cf336e5fb79336356ca8071b7b72d5f51778833c08d4e628c6bf1ef0b875d3c5"
+  }
+}

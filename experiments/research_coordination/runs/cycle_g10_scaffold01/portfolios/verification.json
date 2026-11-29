@@ -1,0 +1,65 @@
+{
+  "run_id": "cycle_g10_scaffold01",
+  "manifest_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g10_scaffold01/manifest.json",
+  "baselines_immutable": true,
+  "verified_baseline_sha256": {
+    "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/practice.csv": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+    "experiments/research_coordination/runs/cycle_g8_exact01/portfolios/practice.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+    "experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "reports/public_frontier_128182/sources.csv": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/solver.py": "74f4fcb9970bdb13b65fa538f55fbffcc3315c6a30415927047ab67f9d95eb19",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/region_integration.py": "f5cefa6c47d36191604176afdb430003c97ef93a308ec7507762c92e22f5253b"
+  },
+  "excluded_source": "tkm2261",
+  "excluded_count": 36,
+  "datasets": {
+    "practice": {
+      "puzzles_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/practice_puzzles.csv",
+      "baseline_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/practice.csv",
+      "output_csv": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g10_scaffold01/portfolios/practice.csv",
+      "output_sha256": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+      "puzzle_count": 200,
+      "baseline_total": 31323,
+      "final_total": 31323,
+      "net_saved": 0,
+      "accepted_count": 0,
+      "rejected_count": 0,
+      "accepted": [],
+      "rejected": [],
+      "external_validator_command": [
+        "/usr/bin/python3",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/validate_submission.py",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g10_scaffold01/portfolios/practice.csv",
+        "--puzzles",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/practice_puzzles.csv"
+      ],
+      "external_validator_returncode": 0,
+      "external_validator_stdout": "200 programas válidos, 31323 instrucciones"
+    },
+    "scored": {
+      "puzzles_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv",
+      "baseline_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/scored.csv",
+      "output_csv": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g10_scaffold01/portfolios/scored.csv",
+      "output_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "puzzle_count": 97,
+      "baseline_total": 12372,
+      "final_total": 12372,
+      "net_saved": 0,
+      "accepted_count": 0,
+      "rejected_count": 0,
+      "accepted": [],
+      "rejected": [],
+      "external_validator_command": [
+        "/usr/bin/python3",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/validate_submission.py",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g10_scaffold01/portfolios/scored.csv",
+        "--puzzles",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv"
+      ],
+      "external_validator_returncode": 0,
+      "external_validator_stdout": "97 programas válidos, 12372 instrucciones"
+    }
+  }
+}

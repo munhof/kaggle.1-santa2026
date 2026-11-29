@@ -1,0 +1,41 @@
+{
+  "arm": "arith",
+  "dataset": "practice",
+  "seconds_per_puzzle": 2.0,
+  "epistemology_note": "MILP status 2 (infeasible_bank_count) certifies infeasibility ONLY over the finite candidate bank under cutoff < len(incumbent); it does NOT certify global optimality.",
+  "evaluated": 20,
+  "cpu_s": 1.0742,
+  "max_rss_kib": 118676,
+  "new_producers": 2706,
+  "valid_dags": 1054,
+  "invalid_dags": 0,
+  "structural_improvements": 0,
+  "physical_improvements": 0,
+  "saved": 0,
+  "milp_status": {
+    "2": 20
+  },
+  "infeasible_bank_count": 20,
+  "skipped_blocked_bank_records": 0,
+  "excluded_provenance_s1": [
+    "scored_0223",
+    "scored_0287",
+    "scored_0369"
+  ],
+  "solver": {
+    "scipy": "1.18.1",
+    "numpy": "2.5.5"
+  },
+  "input_sha256": {
+    "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+    "experiments/research_coordination/runs/cycle_43zo97pl/validator/expanded/combined_practice.csv": "093d414377b92f94446d434875162ebaea27a4ff6609d2cc48aead74c2f39259",
+    "experiments/research_coordination/runs/cycle_43zo97pl/practice_ids.json": "50970dad0311d8bbf57d18958e3d37b07115e4558b8a643413b60ceae566007b"
+  },
+  "bank_sources": [
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/out_practice/practice_arith_bank.jsonl"
+  ],
+  "outputs": {
+    "improved_csv": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/arith/arith_improved.csv",
+    "results_jsonl": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_practice/arith/arith_results.jsonl"
+  }
+}

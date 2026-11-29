@@ -1,0 +1,105 @@
+{
+  "practice": {
+    "runs": [
+      {
+        "folder": "reports/dag_lns_multistart_0070ccfc",
+        "sha256": "61864d97715e8dba013fb7f42daf450f7ba7488dbbb59b08e00a85be4fed0f8c",
+        "valid": 200,
+        "total": 31350,
+        "saved": 16,
+        "by_puzzle": {
+          "practice_0016": 6,
+          "practice_0042": 2,
+          "practice_0057": 1,
+          "practice_0099": 1,
+          "practice_0109": 1,
+          "practice_0116": 2,
+          "practice_0118": 2,
+          "practice_0143": 1
+        }
+      },
+      {
+        "folder": "reports/dag_lns_multistart_421e4b59",
+        "sha256": "4e33aa663d1afaaafbef66fed0589ebef220410b804ca357f67f4bbc4c6a76ce",
+        "valid": 200,
+        "total": 31357,
+        "saved": 9,
+        "by_puzzle": {
+          "practice_0016": 8,
+          "practice_0118": 1
+        }
+      },
+      {
+        "folder": "reports/dag_lns_multistart_59f25331",
+        "sha256": "22ad1b5f288d440666b83594f6d75c911c119f67fb75942ba0b11785fd5dda6f",
+        "valid": 200,
+        "total": 31363,
+        "saved": 3,
+        "by_puzzle": {
+          "practice_0057": 1,
+          "practice_0118": 1,
+          "practice_0143": 1
+        }
+      },
+      {
+        "folder": "reports/dag_lns_multistart_d26ffd17",
+        "sha256": "f05df706c7f8b9ab8d4d5c23fdf747f2347b05bed290f73775e1e31e81ae5e26",
+        "valid": 200,
+        "total": 31365,
+        "saved": 1,
+        "by_puzzle": {
+          "practice_0116": 1
+        }
+      }
+    ],
+    "by_puzzle": {
+      "practice_0016": {
+        "saved": 8,
+        "archive": "reports/dag_lns_multistart_421e4b59"
+      },
+      "practice_0042": {
+        "saved": 2,
+        "archive": "reports/dag_lns_multistart_0070ccfc"
+      },
+      "practice_0057": {
+        "saved": 1,
+        "archive": "reports/dag_lns_multistart_0070ccfc"
+      },
+      "practice_0099": {
+        "saved": 1,
+        "archive": "reports/dag_lns_multistart_0070ccfc"
+      },
+      "practice_0109": {
+        "saved": 1,
+        "archive": "reports/dag_lns_multistart_0070ccfc"
+      },
+      "practice_0116": {
+        "saved": 2,
+        "archive": "reports/dag_lns_multistart_0070ccfc"
+      },
+      "practice_0118": {
+        "saved": 2,
+        "archive": "reports/dag_lns_multistart_0070ccfc"
+      },
+      "practice_0143": {
+        "saved": 1,
+        "archive": "reports/dag_lns_multistart_0070ccfc"
+      }
+    },
+    "saved": 18
+  },
+  "scored": {
+    "runs": [
+      {
+        "folder": "reports/dag_lns_scored_pilot_ce915655",
+        "sha256": "7267bb038a8866cd311d58bb963a5522ab0c45f0c96cc14c00cf196a959eecfc",
+        "valid": 1000,
+        "total": 128182,
+        "saved": 0,
+        "by_puzzle": {}
+      }
+    ],
+    "by_puzzle": {},
+    "saved": 0
+  }
+}

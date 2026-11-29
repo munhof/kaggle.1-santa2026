@@ -1,0 +1,33 @@
+{
+  "sha256": {
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/public.jsonl": "5ef4a187d4367d5c66a6803fe14a68d406176e248f027e863945ee08262a2f2f",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmark/manifest.json": "2537ccf54083a5cde45d7f69723bf4b60c46b320b72849c65573ddf74062aaa7",
+    "experiments/research_coordination/runs/cycle_g9_regional01/manifest.json": "f640b620909c8db46cc01906099f1f6a9c574649e9121de0bcfeb27bcc732622",
+    "experiments/research_coordination/runs/cycle_g9_regional01/protocol.md": "5c33645400a8d1b13c15b6b08c9adcd4793533e58b86d890c1c409d7680dbc97",
+    "experiments/research_coordination/runs/cycle_g9_regional01/cohorts.json": "495f0dbec354372c69879c4b19c6a25c7305d06429f03303bd64ca162ff4b34d",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/run_g9.py": "6ed67894f7bbbe6232a4811917557dd353c71ad9f9fcc52a01f608ee700603aa",
+    "experiments/research_coordination/runs/cycle_g9_regional01/benchmarks/controls.py": "8fd76cd305c73fc7aad4a2170e1d40645468ce8e9d9ad223bc5d0fb893375ecf",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/solver.py": "74f4fcb9970bdb13b65fa538f55fbffcc3315c6a30415927047ab67f9d95eb19",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/target_closure.inc": "7dcb433251e15379a932c002806a74f95c9ed162b41fd97801edd8b147e203d7",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/cpu_control.py": "d16dd562a8f8ccf3344e38198bccada84eac0b64c3a013fff3c5a79b7cf024a8",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/region_integration.py": "f5cefa6c47d36191604176afdb430003c97ef93a308ec7507762c92e22f5253b",
+    "reports/.bin/dag_lns_067dd5f37b8a": "ec0e768aa16f394813879c2129f824670ec7d0e6be72bf78d96c13846ce0622d",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/exact_regional_86985cec76b25994": "b6426e40054bfc3d9d68a631171aac2323ff5c0c82ead5f38c9097444bf03a50",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/exact_regional_g8_6b53447b644cb106": "1ae7f04ab7527db7d07c196ffef82a5daad3f9679e81521faca88c78a57f3ec2",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/exact_regional_g9_c625751a5fa8ebe2": "3351ff3786ec8f28fe5993e7bedc0da6fc482ca0593f42c3d5606838934c81f0",
+    "experiments/research_coordination/runs/cycle_g8_exact01/branch_bound/exact_bb": "46890b01fa07cef5fb340bbcb3617cf160fc1adf28d38bbc461ef5033dad495b",
+    "experiments/research_coordination/runs/cycle_g8_exact01/branch_bound/bb_runner.py": "e255b97faabe0f40ea6f928241bf9f4283bec86cc9f8910ada55c053223cbc52",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/g5a_scaffolds/g5a_constructor": "90a14f8ffeb53ca8b799c120e8a5ef570614cf2074a54bc4a8bf14d0b3145145"
+  },
+  "arms": [
+    "LNS",
+    "G5-A",
+    "G8-full",
+    "G8-regional",
+    "G9"
+  ],
+  "seconds": 1,
+  "regions": 4,
+  "s4": 0.1,
+  "hints": "A/B cut only, plus separate no-hint ablation"
+}

@@ -1,0 +1,1573 @@
+{
+  "dataset": "practice",
+  "puzzles_csv": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/practice_puzzles.csv",
+  "puzzles_sha256": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+  "baseline_csv": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_g6a_7wdnoib5/validator/final/practice_best.csv",
+  "baseline_sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+  "provenance": {
+    "verified": true,
+    "manifest_path": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/manifest.json",
+    "excluded_source": "tkm2261",
+    "excluded_count": 36,
+    "excluded_ids_found_in_cohorts": 0,
+    "sha256": {
+      "reports/public_frontier_128182/sources.csv": "3700abc874a81b021d752a40253fa4b988bee9bc84de402f15cd37f7ae686b7a",
+      "practice_puzzles.csv": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+      "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/validator/final/practice_best.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+      "experiments/research_coordination/runs/cycle_43zo97pl/practice_ids.json": "50970dad0311d8bbf57d18958e3d37b07115e4558b8a643413b60ceae566007b",
+      "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+      "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_baseline.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_ids.json": "55507e665c8e57f1b866eb468c105b979794fefa13f679680a7d9c6018029c07"
+    },
+    "cohorts": {
+      "practice": {
+        "puzzles_count": 200,
+        "baseline_count": 200,
+        "selected_count": 20,
+        "excluded_found": 0
+      },
+      "scored": {
+        "puzzles_count": 97,
+        "baseline_count": 97,
+        "selected_count": 97,
+        "excluded_found": 0
+      }
+    }
+  },
+  "baseline_total_instructions": 31325,
+  "best_total_instructions": 31325,
+  "total_saved": 0,
+  "improved_count": 0,
+  "arms": {
+    "B0": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/practice_filtered/B0.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/practice/practice_B0.csv",
+      "output_sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+      "total_instructions": 31325,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    },
+    "B1": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/practice_filtered/B1.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/practice/practice_B1.csv",
+      "output_sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+      "total_instructions": 31325,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    },
+    "B2": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/practice_filtered/B2.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/practice/practice_B2.csv",
+      "output_sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+      "total_instructions": 31325,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    },
+    "B3": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/practice_filtered/B3.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/practice/practice_B3.csv",
+      "output_sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+      "total_instructions": 31325,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    },
+    "B4": {
+      "input_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/benchmarks/practice_filtered/B4.csv",
+      "input_sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+      "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/practice/practice_B4.csv",
+      "output_sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+      "total_instructions": 31325,
+      "saved": 0,
+      "improved": 0,
+      "audit": {
+        "rows_read": 0,
+        "accepted": 0,
+        "rejected_equal": 0,
+        "rejected_longer": 0,
+        "rejected_invalid": 0,
+        "rejected_unknown": 0,
+        "rejected_duplicate": 0,
+        "rejected_excluded": 0,
+        "rejected_details": []
+      }
+    }
+  },
+  "best": {
+    "output_csv": "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/practice/practice_best.csv",
+    "output_sha256": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "total_instructions": 31325,
+    "saved": 0,
+    "improved": 0,
+    "external_replay": {
+      "command": [
+        "/usr/bin/python3",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/validate_submission.py",
+        "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/portfolios/practice/practice_best.csv",
+        "--puzzles",
+        "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/practice_puzzles.csv"
+      ],
+      "returncode": 0,
+      "stdout": "200 programas válidos, 31325 instrucciones",
+      "stderr": ""
+    }
+  },
+  "output_sha256": {
+    "practice_B0.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "practice_B1.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "practice_B2.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "practice_B3.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "practice_B4.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8",
+    "practice_best.csv": "f945aebc317100e06fdb955468abcbebcff9d34ac9282f50b8f5d67af46088a8"
+  },
+  "improved_puzzles": {},
+  "savings_by_puzzle": {
+    "practice_0001": {
+      "baseline_steps": 133,
+      "final_steps": 133,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0002": {
+      "baseline_steps": 230,
+      "final_steps": 230,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0003": {
+      "baseline_steps": 245,
+      "final_steps": 245,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0004": {
+      "baseline_steps": 118,
+      "final_steps": 118,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0005": {
+      "baseline_steps": 194,
+      "final_steps": 194,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0006": {
+      "baseline_steps": 27,
+      "final_steps": 27,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0007": {
+      "baseline_steps": 93,
+      "final_steps": 93,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0008": {
+      "baseline_steps": 225,
+      "final_steps": 225,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0009": {
+      "baseline_steps": 133,
+      "final_steps": 133,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0010": {
+      "baseline_steps": 126,
+      "final_steps": 126,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0011": {
+      "baseline_steps": 113,
+      "final_steps": 113,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0012": {
+      "baseline_steps": 220,
+      "final_steps": 220,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0013": {
+      "baseline_steps": 190,
+      "final_steps": 190,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0014": {
+      "baseline_steps": 124,
+      "final_steps": 124,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0015": {
+      "baseline_steps": 181,
+      "final_steps": 181,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0016": {
+      "baseline_steps": 185,
+      "final_steps": 185,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0017": {
+      "baseline_steps": 145,
+      "final_steps": 145,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0018": {
+      "baseline_steps": 297,
+      "final_steps": 297,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0019": {
+      "baseline_steps": 166,
+      "final_steps": 166,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0020": {
+      "baseline_steps": 106,
+      "final_steps": 106,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0021": {
+      "baseline_steps": 127,
+      "final_steps": 127,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0022": {
+      "baseline_steps": 130,
+      "final_steps": 130,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0023": {
+      "baseline_steps": 170,
+      "final_steps": 170,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0024": {
+      "baseline_steps": 29,
+      "final_steps": 29,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0025": {
+      "baseline_steps": 168,
+      "final_steps": 168,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0026": {
+      "baseline_steps": 141,
+      "final_steps": 141,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0027": {
+      "baseline_steps": 170,
+      "final_steps": 170,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0028": {
+      "baseline_steps": 212,
+      "final_steps": 212,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0029": {
+      "baseline_steps": 184,
+      "final_steps": 184,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0030": {
+      "baseline_steps": 128,
+      "final_steps": 128,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0031": {
+      "baseline_steps": 194,
+      "final_steps": 194,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0032": {
+      "baseline_steps": 129,
+      "final_steps": 129,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0033": {
+      "baseline_steps": 31,
+      "final_steps": 31,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0034": {
+      "baseline_steps": 279,
+      "final_steps": 279,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0035": {
+      "baseline_steps": 232,
+      "final_steps": 232,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0036": {
+      "baseline_steps": 115,
+      "final_steps": 115,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0037": {
+      "baseline_steps": 246,
+      "final_steps": 246,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0038": {
+      "baseline_steps": 35,
+      "final_steps": 35,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0039": {
+      "baseline_steps": 6,
+      "final_steps": 6,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0040": {
+      "baseline_steps": 171,
+      "final_steps": 171,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0041": {
+      "baseline_steps": 163,
+      "final_steps": 163,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0042": {
+      "baseline_steps": 149,
+      "final_steps": 149,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0043": {
+      "baseline_steps": 116,
+      "final_steps": 116,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0044": {
+      "baseline_steps": 193,
+      "final_steps": 193,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0045": {
+      "baseline_steps": 136,
+      "final_steps": 136,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0046": {
+      "baseline_steps": 237,
+      "final_steps": 237,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0047": {
+      "baseline_steps": 2,
+      "final_steps": 2,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0048": {
+      "baseline_steps": 113,
+      "final_steps": 113,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0049": {
+      "baseline_steps": 122,
+      "final_steps": 122,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0050": {
+      "baseline_steps": 3,
+      "final_steps": 3,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0051": {
+      "baseline_steps": 5,
+      "final_steps": 5,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0052": {
+      "baseline_steps": 184,
+      "final_steps": 184,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0053": {
+      "baseline_steps": 228,
+      "final_steps": 228,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0054": {
+      "baseline_steps": 301,
+      "final_steps": 301,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0055": {
+      "baseline_steps": 311,
+      "final_steps": 311,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0056": {
+      "baseline_steps": 4,
+      "final_steps": 4,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0057": {
+      "baseline_steps": 223,
+      "final_steps": 223,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0058": {
+      "baseline_steps": 235,
+      "final_steps": 235,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0059": {
+      "baseline_steps": 125,
+      "final_steps": 125,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0060": {
+      "baseline_steps": 227,
+      "final_steps": 227,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0061": {
+      "baseline_steps": 242,
+      "final_steps": 242,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0062": {
+      "baseline_steps": 277,
+      "final_steps": 277,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0063": {
+      "baseline_steps": 118,
+      "final_steps": 118,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0064": {
+      "baseline_steps": 223,
+      "final_steps": 223,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0065": {
+      "baseline_steps": 205,
+      "final_steps": 205,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0066": {
+      "baseline_steps": 98,
+      "final_steps": 98,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0067": {
+      "baseline_steps": 144,
+      "final_steps": 144,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0068": {
+      "baseline_steps": 179,
+      "final_steps": 179,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0069": {
+      "baseline_steps": 189,
+      "final_steps": 189,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0070": {
+      "baseline_steps": 235,
+      "final_steps": 235,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0071": {
+      "baseline_steps": 154,
+      "final_steps": 154,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0072": {
+      "baseline_steps": 5,
+      "final_steps": 5,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0073": {
+      "baseline_steps": 141,
+      "final_steps": 141,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0074": {
+      "baseline_steps": 171,
+      "final_steps": 171,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0075": {
+      "baseline_steps": 179,
+      "final_steps": 179,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0076": {
+      "baseline_steps": 289,
+      "final_steps": 289,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0077": {
+      "baseline_steps": 101,
+      "final_steps": 101,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0078": {
+      "baseline_steps": 237,
+      "final_steps": 237,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0079": {
+      "baseline_steps": 119,
+      "final_steps": 119,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0080": {
+      "baseline_steps": 105,
+      "final_steps": 105,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0081": {
+      "baseline_steps": 158,
+      "final_steps": 158,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0082": {
+      "baseline_steps": 204,
+      "final_steps": 204,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0083": {
+      "baseline_steps": 134,
+      "final_steps": 134,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0084": {
+      "baseline_steps": 140,
+      "final_steps": 140,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0085": {
+      "baseline_steps": 252,
+      "final_steps": 252,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0086": {
+      "baseline_steps": 134,
+      "final_steps": 134,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0087": {
+      "baseline_steps": 220,
+      "final_steps": 220,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0088": {
+      "baseline_steps": 193,
+      "final_steps": 193,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0089": {
+      "baseline_steps": 141,
+      "final_steps": 141,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0090": {
+      "baseline_steps": 139,
+      "final_steps": 139,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0091": {
+      "baseline_steps": 192,
+      "final_steps": 192,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0092": {
+      "baseline_steps": 149,
+      "final_steps": 149,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0093": {
+      "baseline_steps": 210,
+      "final_steps": 210,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0094": {
+      "baseline_steps": 126,
+      "final_steps": 126,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0095": {
+      "baseline_steps": 219,
+      "final_steps": 219,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0096": {
+      "baseline_steps": 187,
+      "final_steps": 187,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0097": {
+      "baseline_steps": 117,
+      "final_steps": 117,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0098": {
+      "baseline_steps": 1,
+      "final_steps": 1,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0099": {
+      "baseline_steps": 116,
+      "final_steps": 116,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0100": {
+      "baseline_steps": 296,
+      "final_steps": 296,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0101": {
+      "baseline_steps": 145,
+      "final_steps": 145,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0102": {
+      "baseline_steps": 266,
+      "final_steps": 266,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0103": {
+      "baseline_steps": 5,
+      "final_steps": 5,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0104": {
+      "baseline_steps": 201,
+      "final_steps": 201,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0105": {
+      "baseline_steps": 170,
+      "final_steps": 170,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0106": {
+      "baseline_steps": 156,
+      "final_steps": 156,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0107": {
+      "baseline_steps": 108,
+      "final_steps": 108,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0108": {
+      "baseline_steps": 104,
+      "final_steps": 104,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0109": {
+      "baseline_steps": 127,
+      "final_steps": 127,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0110": {
+      "baseline_steps": 232,
+      "final_steps": 232,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0111": {
+      "baseline_steps": 157,
+      "final_steps": 157,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0112": {
+      "baseline_steps": 111,
+      "final_steps": 111,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0113": {
+      "baseline_steps": 266,
+      "final_steps": 266,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0114": {
+      "baseline_steps": 46,
+      "final_steps": 46,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0115": {
+      "baseline_steps": 174,
+      "final_steps": 174,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0116": {
+      "baseline_steps": 57,
+      "final_steps": 57,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0117": {
+      "baseline_steps": 137,
+      "final_steps": 137,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0118": {
+      "baseline_steps": 33,
+      "final_steps": 33,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0119": {
+      "baseline_steps": 231,
+      "final_steps": 231,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0120": {
+      "baseline_steps": 139,
+      "final_steps": 139,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0121": {
+      "baseline_steps": 244,
+      "final_steps": 244,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0122": {
+      "baseline_steps": 271,
+      "final_steps": 271,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0123": {
+      "baseline_steps": 2,
+      "final_steps": 2,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0124": {
+      "baseline_steps": 194,
+      "final_steps": 194,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0125": {
+      "baseline_steps": 3,
+      "final_steps": 3,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0126": {
+      "baseline_steps": 141,
+      "final_steps": 141,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0127": {
+      "baseline_steps": 174,
+      "final_steps": 174,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0128": {
+      "baseline_steps": 2,
+      "final_steps": 2,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0129": {
+      "baseline_steps": 116,
+      "final_steps": 116,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0130": {
+      "baseline_steps": 102,
+      "final_steps": 102,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0131": {
+      "baseline_steps": 200,
+      "final_steps": 200,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0132": {
+      "baseline_steps": 160,
+      "final_steps": 160,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0133": {
+      "baseline_steps": 162,
+      "final_steps": 162,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0134": {
+      "baseline_steps": 186,
+      "final_steps": 186,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0135": {
+      "baseline_steps": 306,
+      "final_steps": 306,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0136": {
+      "baseline_steps": 47,
+      "final_steps": 47,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0137": {
+      "baseline_steps": 96,
+      "final_steps": 96,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0138": {
+      "baseline_steps": 303,
+      "final_steps": 303,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0139": {
+      "baseline_steps": 190,
+      "final_steps": 190,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0140": {
+      "baseline_steps": 1,
+      "final_steps": 1,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0141": {
+      "baseline_steps": 145,
+      "final_steps": 145,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0142": {
+      "baseline_steps": 242,
+      "final_steps": 242,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0143": {
+      "baseline_steps": 136,
+      "final_steps": 136,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0144": {
+      "baseline_steps": 107,
+      "final_steps": 107,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0145": {
+      "baseline_steps": 165,
+      "final_steps": 165,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0146": {
+      "baseline_steps": 36,
+      "final_steps": 36,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0147": {
+      "baseline_steps": 163,
+      "final_steps": 163,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0148": {
+      "baseline_steps": 154,
+      "final_steps": 154,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0149": {
+      "baseline_steps": 166,
+      "final_steps": 166,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0150": {
+      "baseline_steps": 183,
+      "final_steps": 183,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0151": {
+      "baseline_steps": 291,
+      "final_steps": 291,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0152": {
+      "baseline_steps": 140,
+      "final_steps": 140,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0153": {
+      "baseline_steps": 127,
+      "final_steps": 127,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0154": {
+      "baseline_steps": 286,
+      "final_steps": 286,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0155": {
+      "baseline_steps": 148,
+      "final_steps": 148,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0156": {
+      "baseline_steps": 95,
+      "final_steps": 95,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0157": {
+      "baseline_steps": 117,
+      "final_steps": 117,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0158": {
+      "baseline_steps": 196,
+      "final_steps": 196,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0159": {
+      "baseline_steps": 28,
+      "final_steps": 28,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0160": {
+      "baseline_steps": 159,
+      "final_steps": 159,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0161": {
+      "baseline_steps": 234,
+      "final_steps": 234,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0162": {
+      "baseline_steps": 240,
+      "final_steps": 240,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0163": {
+      "baseline_steps": 230,
+      "final_steps": 230,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0164": {
+      "baseline_steps": 219,
+      "final_steps": 219,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0165": {
+      "baseline_steps": 203,
+      "final_steps": 203,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0166": {
+      "baseline_steps": 39,
+      "final_steps": 39,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0167": {
+      "baseline_steps": 262,
+      "final_steps": 262,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0168": {
+      "baseline_steps": 114,
+      "final_steps": 114,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0169": {
+      "baseline_steps": 3,
+      "final_steps": 3,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0170": {
+      "baseline_steps": 27,
+      "final_steps": 27,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0171": {
+      "baseline_steps": 243,
+      "final_steps": 243,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0172": {
+      "baseline_steps": 2,
+      "final_steps": 2,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0173": {
+      "baseline_steps": 127,
+      "final_steps": 127,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0174": {
+      "baseline_steps": 2,
+      "final_steps": 2,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0175": {
+      "baseline_steps": 4,
+      "final_steps": 4,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0176": {
+      "baseline_steps": 273,
+      "final_steps": 273,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0177": {
+      "baseline_steps": 162,
+      "final_steps": 162,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0178": {
+      "baseline_steps": 87,
+      "final_steps": 87,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0179": {
+      "baseline_steps": 292,
+      "final_steps": 292,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0180": {
+      "baseline_steps": 136,
+      "final_steps": 136,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0181": {
+      "baseline_steps": 239,
+      "final_steps": 239,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0182": {
+      "baseline_steps": 194,
+      "final_steps": 194,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0183": {
+      "baseline_steps": 242,
+      "final_steps": 242,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0184": {
+      "baseline_steps": 217,
+      "final_steps": 217,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0185": {
+      "baseline_steps": 159,
+      "final_steps": 159,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0186": {
+      "baseline_steps": 100,
+      "final_steps": 100,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0187": {
+      "baseline_steps": 186,
+      "final_steps": 186,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0188": {
+      "baseline_steps": 192,
+      "final_steps": 192,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0189": {
+      "baseline_steps": 167,
+      "final_steps": 167,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0190": {
+      "baseline_steps": 264,
+      "final_steps": 264,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0191": {
+      "baseline_steps": 264,
+      "final_steps": 264,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0192": {
+      "baseline_steps": 111,
+      "final_steps": 111,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0193": {
+      "baseline_steps": 120,
+      "final_steps": 120,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0194": {
+      "baseline_steps": 214,
+      "final_steps": 214,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0195": {
+      "baseline_steps": 228,
+      "final_steps": 228,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0196": {
+      "baseline_steps": 124,
+      "final_steps": 124,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0197": {
+      "baseline_steps": 180,
+      "final_steps": 180,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0198": {
+      "baseline_steps": 34,
+      "final_steps": 34,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0199": {
+      "baseline_steps": 256,
+      "final_steps": 256,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    },
+    "practice_0200": {
+      "baseline_steps": 122,
+      "final_steps": 122,
+      "saved": 0,
+      "selected_arm": "baseline",
+      "tied_arms": []
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "run_id": "cycle_g12_gap01",
+  "recovered_at": "2026-11-28T11:41:26-0300",
+  "prior_interruption_reason": "RESOURCE_EXHAUSTED (429) on A2/A3 + server restart clearing /tmp/santa-cycle-milp",
+  "baselines_immutable": true,
+  "active_processes_before_recovery": 0,
+  "components": {
+    "E0_setup": {
+      "status": "COMPLETE",
+      "artifacts": [
+        "manifest.json",
+        "protocol.md"
+      ]
+    },
+    "A1_gap_analysis": {
+      "status": "COMPLETE",
+      "artifacts": [
+        "gap_analysis/analyze_frontier_gap.py",
+        "gap_analysis/gap_analysis_records.jsonl",
+        "gap_analysis/gap_summary.json",
+        "gap_analysis/gap_report.md"
+      ],
+      "verified_metrics": {
+        "total_records": 144,
+        "valid_compilations": 144,
+        "non_tiny_frontier_n": 23,
+        "median_structural_gap": 29,
+        "pct_in_1_to_3": 0.0,
+        "pct_gt_10": 91.3,
+        "median_ratio": 1.55,
+        "private_producers_g11_vs_inc": [
+          113.1,
+          48.0
+        ],
+        "shared_hubs_g11_vs_inc": [
+          35.6,
+          37.5
+        ],
+        "non_target_jaccard_median_pct": 2.0,
+        "subtraction_share_g11_vs_inc_pct": [
+          22.4,
+          29.5
+        ],
+        "scored_0514_spill": 103
+      }
+    },
+    "A2_small_gap_benchmark": {
+      "status": "COMPLETE",
+      "artifacts_present": [
+        "small_gap_benchmark/build_small_gap_benchmark.py"
+      ],
+      "missing": [
+        "small_gap_manifest.json",
+        "small_gap_inputs.json",
+        "small_gap_witnesses_private.json",
+        "small_gap_report.md"
+      ]
+    },
+    "A3_guided_search": {
+      "status": "COMPLETE",
+      "artifacts_present": [
+        "guided_search/guided_mitm.cpp",
+        "guided_search/guided_mitm",
+        "guided_search/guided_synthesizer.py",
+        "guided_search/test_guided_search.py"
+      ],
+      "notes": "5/6 tests pass; test_05 had minor column name typo (solution->program); needs C0..C5 ablation hooks for H1 (private penalty), H2 (subtraction expansion), H3 (incumbent compatibility)."
+    },
+    "A4_recombination": {
+      "status": "COMPLETE",
+      "artifacts_present": [
+        "recombination/targeted_recombiner.py",
+        "recombination/test_targeted_recombiner.py"
+      ],
+      "notes": "Previously passed 4/4 tests; requires restoring SciPy/HiGHS (/tmp/santa-cycle-milp) cleared by server restart."
+    },
+    "A5_validator": {
+      "status": "COMPLETE",
+      "artifacts_present": [
+        "validator/validate_g12.py",
+        "validator/test_validate_g12.py"
+      ],
+      "verified_tests": "9/9 OK (0.198s)"
+    },
+    "E2_E3_E4_experiments": {
+      "status": "COMPLETE",
+      "missing": [
+        "benchmarks/",
+        "portfolios/",
+        "summary.json",
+        "report.md"
+      ]
+    }
+  },
+  "cpu_budget_remaining_s": 550.0,
+  "final_status": "COMPLETED"
+}

@@ -1,0 +1,953 @@
+{
+  "policies": {
+    "P0": {
+      "cpu": 240,
+      "saved": 0,
+      "physical": {
+        "scored_0445": 227,
+        "scored_0798": 2,
+        "scored_0630": 25,
+        "scored_0696": 73,
+        "scored_0883": 7,
+        "scored_0989": 77,
+        "scored_0769": 95,
+        "scored_0221": 34,
+        "scored_0545": 103,
+        "scored_0887": 3,
+        "scored_0014": 24,
+        "scored_0131": 89
+      },
+      "structural": {
+        "scored_0014": 24,
+        "scored_0131": 89,
+        "scored_0221": 34,
+        "scored_0445": 227,
+        "scored_0545": 103,
+        "scored_0630": 25,
+        "scored_0696": 73,
+        "scored_0769": 95,
+        "scored_0798": 2,
+        "scored_0883": 7,
+        "scored_0887": 3,
+        "scored_0989": 77
+      },
+      "allocations": [
+        {
+          "puzzle": "scored_0014",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.101917245,
+          "revealed_unique": 84,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0014",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0014",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0014",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0131",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.37522426099999995,
+          "revealed_unique": 317,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0131",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.20416576,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0131",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0131",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0221",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.089578041,
+          "revealed_unique": 155,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0221",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0221",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0221",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0445",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0445",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.119749782,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0445",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0445",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0545",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.843287337,
+          "revealed_unique": 368,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0545",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.1491020520000002,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0545",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0545",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0630",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.045129029,
+          "revealed_unique": 114,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0630",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0630",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0630",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 4.996655621,
+          "revealed_unique": 349,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0696",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.28370525199999996,
+          "revealed_unique": 286,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0696",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 3.140736446,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0696",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0696",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 4.985857638000001,
+          "revealed_unique": 79,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0769",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.14099411,
+          "revealed_unique": 353,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0769",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.091717132,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0769",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0769",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0798",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.0002552879999999924,
+          "revealed_unique": 1,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0798",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 3.596699999999786e-05,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0798",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 4.891475477999999,
+          "revealed_unique": 31,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0798",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.007081423000000003,
+          "revealed_unique": 7,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0883",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.0012957850000000076,
+          "revealed_unique": 28,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0883",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.9257289389999999,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0883",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0883",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.23192515399999997,
+          "revealed_unique": 87,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0887",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.0004065099999999988,
+          "revealed_unique": 5,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0887",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 6.802699999999828e-05,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0887",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 4.955562360000001,
+          "revealed_unique": 9,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0887",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 2.9694999999996252e-05,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0989",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.57977395,
+          "revealed_unique": 225,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0989",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0989",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0989",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        }
+      ],
+      "observed_unique": 2498,
+      "unknown_tail_cpu": 95.668092815
+    },
+    "P1": {
+      "cpu": 240,
+      "saved": 0,
+      "physical": {
+        "scored_0445": 227,
+        "scored_0798": 2,
+        "scored_0630": 25,
+        "scored_0696": 73,
+        "scored_0883": 7,
+        "scored_0989": 77,
+        "scored_0769": 95,
+        "scored_0221": 34,
+        "scored_0545": 103,
+        "scored_0887": 3,
+        "scored_0014": 24,
+        "scored_0131": 89
+      },
+      "structural": {
+        "scored_0014": 24,
+        "scored_0989": 77,
+        "scored_0887": 3,
+        "scored_0883": 7,
+        "scored_0798": 2,
+        "scored_0131": 89,
+        "scored_0769": 95,
+        "scored_0696": 73,
+        "scored_0630": 25,
+        "scored_0221": 34,
+        "scored_0545": 103
+      },
+      "allocations": [
+        {
+          "puzzle": "scored_0014",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": 0.101917245,
+          "revealed_unique": 84,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0989",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0989",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0989",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0989",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.57977395,
+          "revealed_unique": 225,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0014",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0887",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 2.9694999999996252e-05,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0887",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 4.955562360000001,
+          "revealed_unique": 9,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0887",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 9.473400737000004,
+          "revealed_unique": 9,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0887",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 6.802699999999828e-05,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0014",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0887",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.0004065099999999988,
+          "revealed_unique": 5,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0883",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.23192515399999997,
+          "revealed_unique": 87,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0883",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0883",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.9257289389999999,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0014",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0883",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.0012957850000000076,
+          "revealed_unique": 28,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0798",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.007081423000000003,
+          "revealed_unique": 7,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0798",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 4.891475477999999,
+          "revealed_unique": 31,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0798",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 9.995041178000001,
+          "revealed_unique": 31,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0131",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": 0.37522426099999995,
+          "revealed_unique": 317,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0798",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 3.596699999999786e-05,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0798",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.0002552879999999924,
+          "revealed_unique": 1,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0769",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0769",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0131",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": 1.20416576,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0769",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.091717132,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0769",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.14099411,
+          "revealed_unique": 353,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0696",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 4.985857638000001,
+          "revealed_unique": 79,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0696",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 9.995015183000024,
+          "revealed_unique": 156,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0131",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0696",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0696",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 3.140736446,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0696",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.28370525199999996,
+          "revealed_unique": 286,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0630",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 4.996655621,
+          "revealed_unique": 349,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0131",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0630",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 9.998408203,
+          "revealed_unique": 650,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0630",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0630",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0630",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.045129029,
+          "revealed_unique": 114,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0221",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": 0.089578041,
+          "revealed_unique": 155,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0545",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0545",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0545",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 1.1491020520000002,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0545",
+          "engine": "deep",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": 0.843287337,
+          "revealed_unique": 368,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0221",
+          "engine": "exact",
+          "cpu": 5,
+          "exploration": true,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0445",
+          "engine": "shared",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        },
+        {
+          "puzzle": "scored_0445",
+          "engine": "lns",
+          "cpu": 5,
+          "exploration": false,
+          "observed_cpu": null,
+          "revealed_unique": 0,
+          "physical_saved": 0
+        }
+      ],
+      "observed_unique": 2876,
+      "unknown_tail_cpu": 91.792801419
+    }
+  },
+  "promote": [
+    [
+      "scored_0989",
+      "exact",
+      300
+    ],
+    [
+      "scored_0696",
+      "shared",
+      300
+    ]
+  ],
+  "source_pairs": 48,
+  "virtual_horizon": 10
+}

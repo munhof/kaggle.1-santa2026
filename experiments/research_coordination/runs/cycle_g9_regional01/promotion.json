@@ -1,0 +1,18 @@
+{
+  "promoted": true,
+  "g9_physical_recall": [
+    6,
+    8
+  ],
+  "lns": [
+    4,
+    8
+  ],
+  "g8_regional": [
+    6,
+    8
+  ],
+  "witness_audit": "experiments/research_coordination/runs/cycle_g9_regional01/validator/holdout_audited.json",
+  "sha256": "24d8af1fe668f5a5479ffcd17275d303ac10b86e1e15f02bc4ac4bf952c736f0",
+  "reason": "Live B holdout replacements verified and higher recall than whole-puzzle heuristic controls. Same regional G8 matched G9; no isolated accuracy advantage."
+}

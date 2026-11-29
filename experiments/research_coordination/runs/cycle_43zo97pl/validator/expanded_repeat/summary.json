@@ -1,0 +1,237 @@
+{
+  "datasets": {
+    "practice": {
+      "baseline": 31366,
+      "final": 31334,
+      "valid_ids": 200,
+      "subset_baseline": 2653,
+      "subset_final": 2621,
+      "subset_ids": 20,
+      "saved": 32,
+      "improved": 14,
+      "excluded_from_s1": [],
+      "cpu_seconds": 0.195894146,
+      "agents": {
+        "arithmetic": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/arithmetic/practice.csv",
+          "sha256": "09b2cc0ce65a90aad9e01a83b91545429cdf97afc6521ea8c0c8b7a6b8a2d04c",
+          "rows": 200,
+          "accepted": 0,
+          "rejected": 20,
+          "invalid_rows": 0,
+          "outcomes": {
+            "outside_unchanged": 180,
+            "equal_length": 20
+          },
+          "saved": 0,
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "dag_lns": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/dag_lns/practice.csv",
+          "sha256": "605f7ccc8e286963eed575c351003dcb0d774b633ab937cacbea6fbd3f86debc",
+          "rows": 6,
+          "accepted": 6,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "outcomes": {
+            "accepted": 6
+          },
+          "saved": 7,
+          "wins_selected": 2,
+          "wins_tied_for_best": 2,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "multistart": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/multistart/practice.csv",
+          "sha256": "fc0fb6e28a992afc54a65f1214391db28751d0193afa60c6280ea8b62f28a1b3",
+          "rows": 200,
+          "accepted": 2,
+          "rejected": 18,
+          "invalid_rows": 0,
+          "outcomes": {
+            "outside_unchanged": 180,
+            "equal_length": 18,
+            "accepted": 2
+          },
+          "saved": 2,
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "recombination": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/recombination/practice.csv",
+          "sha256": "57a81d70f5c6cb33ac9f6ab6cb6520a7bac73f5f734b5355d9ba740e501b5323",
+          "rows": 12,
+          "accepted": 12,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "outcomes": {
+            "accepted": 12
+          },
+          "saved": 27,
+          "wins_selected": 9,
+          "wins_tied_for_best": 9,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "recombination/joint": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/recombination/joint/practice.csv",
+          "sha256": "77dafb8f4aa26cf2687fb629a8ce04daa865cad12fe413f54038a2e4b5f6d1e7",
+          "rows": 14,
+          "accepted": 14,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "outcomes": {
+            "accepted": 14
+          },
+          "saved": 32,
+          "wins_selected": 3,
+          "wins_tied_for_best": 14,
+          "wins_exclusive": 3,
+          "marginal_saved": 3
+        },
+        "synthesis": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/synthesis/practice.csv",
+          "sha256": "7b7e0fc4769da43148e3cf5b58c6cf28c93bc027ff77a25b42d844c614b47547",
+          "rows": 6,
+          "accepted": 6,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "outcomes": {
+            "accepted": 6
+          },
+          "saved": 6,
+          "wins_selected": 0,
+          "wins_tied_for_best": 3,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        }
+      },
+      "portfolio": "combined_practice.csv",
+      "portfolio_sha256": "093d414377b92f94446d434875162ebaea27a4ff6609d2cc48aead74c2f39259"
+    },
+    "scored": {
+      "baseline": 12372,
+      "final": 12372,
+      "valid_ids": 97,
+      "subset_baseline": 12372,
+      "subset_final": 12372,
+      "subset_ids": 97,
+      "saved": 0,
+      "improved": 0,
+      "excluded_from_s1": [
+        "scored_0223",
+        "scored_0287",
+        "scored_0369"
+      ],
+      "cpu_seconds": 0.09735007499999998,
+      "agents": {
+        "arithmetic": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/arithmetic/scored.csv",
+          "sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+          "rows": 97,
+          "accepted": 0,
+          "rejected": 97,
+          "invalid_rows": 0,
+          "outcomes": {
+            "equal_length": 97
+          },
+          "saved": 0,
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "dag_lns": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/dag_lns/scored.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "multistart": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/multistart/scored.csv",
+          "sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+          "rows": 97,
+          "accepted": 0,
+          "rejected": 97,
+          "invalid_rows": 0,
+          "outcomes": {
+            "equal_length": 97
+          },
+          "saved": 0,
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "recombination": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/recombination/scored.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "recombination/joint": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/recombination/joint/scored.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        },
+        "synthesis": {
+          "path": "experiments/research_coordination/runs/cycle_43zo97pl/synthesis/scored.csv",
+          "sha256": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+          "rows": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "invalid_rows": 0,
+          "outcomes": {},
+          "saved": 0,
+          "wins_selected": 0,
+          "wins_tied_for_best": 0,
+          "wins_exclusive": 0,
+          "marginal_saved": 0
+        }
+      },
+      "portfolio": "combined_scored.csv",
+      "portfolio_sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8"
+    }
+  },
+  "agents": [
+    "arithmetic",
+    "dag_lns",
+    "multistart",
+    "recombination",
+    "recombination/joint",
+    "synthesis"
+  ],
+  "cpu_seconds": 0.297247063,
+  "max_rss_kib": 27724
+}

@@ -1,0 +1,19 @@
+{
+  "historical_count": 229,
+  "historical_puzzles": 25,
+  "reconstructed_count": 229,
+  "causes": {
+    "equal_structural_cost_no_physical_gain": 229
+  },
+  "gaps": {
+    "0": 229
+  },
+  "complete": 229,
+  "cpu_seconds_including_children": 5.189801,
+  "historical_identity_recoverable": false,
+  "m2_scope": "finite recipe bank only",
+  "physical_s4": "not required if no spill and structural cost equals physical incumbent",
+  "historical_t1_count": 176,
+  "historical_t2_count": 53,
+  "reconstruction_counts_match_all_rows": true
+}

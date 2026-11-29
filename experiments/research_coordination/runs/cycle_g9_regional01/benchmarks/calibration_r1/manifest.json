@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "phase": "calibration",
+    "output": "calibration_r1",
+    "methods": [
+      "LNS",
+      "G5-A",
+      "G8-full",
+      "G8-regional",
+      "G9"
+    ],
+    "seconds": 1,
+    "regions": 4,
+    "s4": 0.1,
+    "minimum": 5,
+    "maximum": 12,
+    "hints": true
+  },
+  "cases": [
+    "known_A02",
+    "known_A05",
+    "known_B03",
+    "known_B04",
+    "known_B07",
+    "known_B11",
+    "known_C02",
+    "known_C04"
+  ],
+  "public_inputs_hash": "d5f5154baea6d4f3729a5377fc644166eb0afde92eab3221b5320ae29873e70f"
+}

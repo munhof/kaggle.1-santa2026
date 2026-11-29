@@ -1,0 +1,47 @@
+{
+  "arm": "prev",
+  "dataset": "scored",
+  "seconds_per_puzzle": 2.0,
+  "epistemology_note": "MILP status 2 (infeasible_bank_count) certifies infeasibility ONLY over the finite candidate bank under cutoff < len(incumbent); it does NOT certify global optimality.",
+  "evaluated": 97,
+  "cpu_s": 4.8866,
+  "max_rss_kib": 287244,
+  "new_producers": 12502,
+  "valid_dags": 8039,
+  "invalid_dags": 0,
+  "structural_improvements": 0,
+  "physical_improvements": 0,
+  "saved": 0,
+  "milp_status": {
+    "2": 95,
+    "None": 2
+  },
+  "infeasible_bank_count": 95,
+  "skipped_blocked_bank_records": 136,
+  "excluded_provenance_s1": [
+    "scored_0223",
+    "scored_0287",
+    "scored_0369"
+  ],
+  "solver": {
+    "scipy": "1.18.1",
+    "numpy": "2.5.5"
+  },
+  "input_sha256": {
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_baseline.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_ids.json": "55507e665c8e57f1b866eb468c105b979794fefa13f679680a7d9c6018029c07"
+  },
+  "bank_sources": [
+    "reports/dag_lns_multistart_1aad98ec/candidate_bank.jsonl",
+    "reports/dag_lns_multistart_3bbe9e64/candidate_bank.jsonl",
+    "reports/dag_lns_multistart_d596958e/candidate_bank.jsonl",
+    "experiments/research_coordination/runs/cycle_43zo97pl/multistart/eligible/scored_M3/candidate_bank.jsonl",
+    "experiments/research_coordination/runs/cycle_43zo97pl/multistart/eligible/scored.csv",
+    "experiments/research_coordination/runs/cycle_43zo97pl/arithmetic/scored.csv"
+  ],
+  "outputs": {
+    "improved_csv": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/prev/prev_improved.csv",
+    "results_jsonl": "experiments/research_coordination/runs/cycle_gemini_d4_milp/a2_milp/out_scored/prev/prev_results.jsonl"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "dataset": "scored",
+  "puzzles": 12,
+  "fewer_than_two_distinct_grafts": 12,
+  "graft_rows": 0,
+  "distinct_grafts": 0,
+  "marginal_physical_savings": 0,
+  "cpu_seconds": 0.0072346300000000335,
+  "model_cpu_seconds": 0
+}

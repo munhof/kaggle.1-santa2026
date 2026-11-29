@@ -1,0 +1,16 @@
+{
+  "python": "3.14.10 (main, Nov  4 2026, 18:21:50) [GCC 16.2.1 20260810]",
+  "native_protocol": "D4-Multi",
+  "checkpoint": "persistent outer DAGs, index and hash bank; native task starts fresh",
+  "hashes": {
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/lns/engine.py": "006ca9205f9fe1b9f0843f4b95bd58d2eec943d3baf7e46eecb098fbe838c316",
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/lns/test_engine.py": "26b21ac587e7b9b7e53f4f3b06dcf9db0c09ae9d199269f0a0fb14f2c30cd66f",
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/lns/synthetic_ablation.json": "2115a89ecd826c4eec91dfab0257d5b4aade78c7107c570c54b49e21425642dc",
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/lns/report.md": "57b60dcf0cb4b2ea48a12f30e60134f1960b8c26e1f62bd4a74d8aae578802e2",
+    "experiments/research_coordination/runs/cycle_g7_deep01/manifest.json": "5bae101944cde8e8b8e05f275812dc13b2633a866dafcc62245a9c31afd9531c",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/dag_lns_d4_multi": "3bc001712bc8a9bae21c1719f7c8b017a23dc8dba39fd9eea201b5d304eaa0dc",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/dag_lns_d4_multi.cpp": "fb02ae7766e78f80d7735cb0b1b4c87e2920bc404d12a7fe0ea1fc9c325692d3",
+    "reports/.bin/dag_lns_167146060c93": "ee35d418ed148d86db04bd657111b801ecbeee90181ba9c74225789f1335e4cc",
+    "elf_calculator/optimizers/dag_lns_driver.py": "e9da4583302a3ca55574517c03edb5d1533ebb28b316bef2c1762df785827bf3"
+  }
+}

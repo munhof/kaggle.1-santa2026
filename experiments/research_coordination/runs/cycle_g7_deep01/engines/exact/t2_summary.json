@@ -1,0 +1,93 @@
+[
+  {
+    "puzzle_id": "scored_0630",
+    "engine": "exact",
+    "cpu": 60.005756813999994,
+    "states": 14,
+    "unique": 0,
+    "physical_valid": 0,
+    "latency_new": 60.005756813999994,
+    "latency_gain": 60.005756813999994,
+    "best_dag": 25,
+    "best_physical": 25,
+    "status": "TIME_LIMIT",
+    "rss_kib": 274440,
+    "engine_metrics": {
+      "pending_scopes": 7,
+      "partitioned": true,
+      "scopes": {
+        "TIME_LIMIT": 10,
+        "INFEASIBLE": 4
+      },
+      "solver": {
+        "milp_status": "TIME_LIMIT",
+        "milp_gap": null,
+        "mip_dual_bound": null,
+        "num_vars": 1601,
+        "num_constraints": 3680,
+        "milp_cpu_s": 3.5435735009999973,
+        "anchors_kept": [],
+        "hubs_selected": [],
+        "producers_selected_by_milp": 0,
+        "cutoff": 24,
+        "num_rules": 1250,
+        "valid_witness": false,
+        "invalid_witness": null,
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+      },
+      "mode": "finite_producer_bank",
+      "cutoff": 24,
+      "pool_rules": 1397,
+      "pruned_pool_rules": 1250,
+      "affinity": "one thread",
+      "archive_sha256": "d7f6d6deecd202fbfadf7b30f675f22ebf9af1d670520554fa6a2a75ae15a5cd",
+      "model_restart": true
+    }
+  },
+  {
+    "puzzle_id": "scored_0989",
+    "engine": "exact",
+    "cpu": 60.007659159,
+    "states": 12,
+    "unique": 0,
+    "physical_valid": 0,
+    "latency_new": 60.007659159,
+    "latency_gain": 60.007659159,
+    "best_dag": 77,
+    "best_physical": 77,
+    "status": "TIME_LIMIT",
+    "rss_kib": 243516,
+    "engine_metrics": {
+      "pending_scopes": 13,
+      "partitioned": true,
+      "scopes": {
+        "TIME_LIMIT": 12
+      },
+      "solver": {
+        "milp_status": "TIME_LIMIT",
+        "milp_gap": null,
+        "mip_dual_bound": null,
+        "num_vars": 2146,
+        "num_constraints": 5341,
+        "milp_cpu_s": 4.905134464,
+        "anchors_kept": [],
+        "hubs_selected": [],
+        "producers_selected_by_milp": 0,
+        "cutoff": 76,
+        "num_rules": 2011,
+        "valid_witness": false,
+        "invalid_witness": null,
+        "solver_status": 1,
+        "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+      },
+      "mode": "finite_producer_bank",
+      "cutoff": 76,
+      "pool_rules": 2183,
+      "pruned_pool_rules": 2011,
+      "affinity": "one thread",
+      "archive_sha256": "d7f6d6deecd202fbfadf7b30f675f22ebf9af1d670520554fa6a2a75ae15a5cd",
+      "model_restart": true
+    }
+  }
+]

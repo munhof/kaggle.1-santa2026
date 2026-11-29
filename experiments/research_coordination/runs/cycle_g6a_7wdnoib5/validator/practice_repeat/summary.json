@@ -1,0 +1,205 @@
+{
+  "datasets": {
+    "practice": {
+      "regions": {
+        "valid": 134
+      },
+      "bank": {
+        "valid": 132
+      },
+      "regions_by_puzzle": 20,
+      "baseline": 31326,
+      "subset_baseline": 2613,
+      "missing_input_files": [],
+      "C0": {
+        "dags": {},
+        "exported_candidate_outcomes": {
+          "unverified_artifacts": 1
+        },
+        "rejected_invalid": 1,
+        "audited_solver_statuses": {},
+        "solver_rows": {},
+        "solver_missing_ids": [
+          "practice_0005",
+          "practice_0016",
+          "practice_0030",
+          "practice_0035",
+          "practice_0039",
+          "practice_0042",
+          "practice_0044",
+          "practice_0051",
+          "practice_0057",
+          "practice_0066",
+          "practice_0072",
+          "practice_0076",
+          "practice_0078",
+          "practice_0099",
+          "practice_0109",
+          "practice_0116",
+          "practice_0118",
+          "practice_0125",
+          "practice_0143",
+          "practice_0158"
+        ],
+        "valid_ids": 200,
+        "instructions": 31326,
+        "saved": 0,
+        "improved": 0,
+        "sha256": "15b80f71c51aba09c266f6379ab691209f8c5107059a93c03b340bb4352ce052"
+      },
+      "C1": {
+        "dags": {},
+        "exported_candidate_outcomes": {
+          "unverified_artifacts": 1
+        },
+        "rejected_invalid": 1,
+        "audited_solver_statuses": {},
+        "solver_rows": {},
+        "solver_missing_ids": [
+          "practice_0005",
+          "practice_0016",
+          "practice_0030",
+          "practice_0035",
+          "practice_0039",
+          "practice_0042",
+          "practice_0044",
+          "practice_0051",
+          "practice_0057",
+          "practice_0066",
+          "practice_0072",
+          "practice_0076",
+          "practice_0078",
+          "practice_0099",
+          "practice_0109",
+          "practice_0116",
+          "practice_0118",
+          "practice_0125",
+          "practice_0143",
+          "practice_0158"
+        ],
+        "valid_ids": 200,
+        "instructions": 31326,
+        "saved": 0,
+        "improved": 0,
+        "sha256": "15b80f71c51aba09c266f6379ab691209f8c5107059a93c03b340bb4352ce052"
+      },
+      "C2": {
+        "dags": {},
+        "exported_candidate_outcomes": {
+          "unverified_artifacts": 1
+        },
+        "rejected_invalid": 1,
+        "audited_solver_statuses": {},
+        "solver_rows": {},
+        "solver_missing_ids": [
+          "practice_0005",
+          "practice_0016",
+          "practice_0030",
+          "practice_0035",
+          "practice_0039",
+          "practice_0042",
+          "practice_0044",
+          "practice_0051",
+          "practice_0057",
+          "practice_0066",
+          "practice_0072",
+          "practice_0076",
+          "practice_0078",
+          "practice_0099",
+          "practice_0109",
+          "practice_0116",
+          "practice_0118",
+          "practice_0125",
+          "practice_0143",
+          "practice_0158"
+        ],
+        "valid_ids": 200,
+        "instructions": 31326,
+        "saved": 0,
+        "improved": 0,
+        "sha256": "15b80f71c51aba09c266f6379ab691209f8c5107059a93c03b340bb4352ce052"
+      },
+      "C3": {
+        "dags": {},
+        "exported_candidate_outcomes": {
+          "unverified_artifacts": 1
+        },
+        "rejected_invalid": 1,
+        "audited_solver_statuses": {},
+        "solver_rows": {},
+        "solver_missing_ids": [
+          "practice_0005",
+          "practice_0016",
+          "practice_0030",
+          "practice_0035",
+          "practice_0039",
+          "practice_0042",
+          "practice_0044",
+          "practice_0051",
+          "practice_0057",
+          "practice_0066",
+          "practice_0072",
+          "practice_0076",
+          "practice_0078",
+          "practice_0099",
+          "practice_0109",
+          "practice_0116",
+          "practice_0118",
+          "practice_0125",
+          "practice_0143",
+          "practice_0158"
+        ],
+        "valid_ids": 200,
+        "instructions": 31326,
+        "saved": 0,
+        "improved": 0,
+        "sha256": "15b80f71c51aba09c266f6379ab691209f8c5107059a93c03b340bb4352ce052"
+      },
+      "Z": {
+        "dags": {},
+        "exported_candidate_outcomes": {
+          "unverified_artifacts": 1
+        },
+        "rejected_invalid": 1,
+        "audited_solver_statuses": {},
+        "solver_rows": {},
+        "solver_missing_ids": [
+          "practice_0005",
+          "practice_0016",
+          "practice_0030",
+          "practice_0035",
+          "practice_0039",
+          "practice_0042",
+          "practice_0044",
+          "practice_0051",
+          "practice_0057",
+          "practice_0066",
+          "practice_0072",
+          "practice_0076",
+          "practice_0078",
+          "practice_0099",
+          "practice_0109",
+          "practice_0116",
+          "practice_0118",
+          "practice_0125",
+          "practice_0143",
+          "practice_0158"
+        ],
+        "valid_ids": 200,
+        "instructions": 31326,
+        "saved": 0,
+        "improved": 0,
+        "sha256": "15b80f71c51aba09c266f6379ab691209f8c5107059a93c03b340bb4352ce052"
+      },
+      "best": {
+        "valid_ids": 200,
+        "instructions": 31326,
+        "saved": 0,
+        "improved": 0,
+        "sha256": "15b80f71c51aba09c266f6379ab691209f8c5107059a93c03b340bb4352ce052"
+      }
+    }
+  },
+  "cpu_seconds": 0.653635103,
+  "max_rss_kib": 33644
+}

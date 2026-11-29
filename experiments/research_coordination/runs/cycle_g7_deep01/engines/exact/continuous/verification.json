@@ -1,0 +1,9 @@
+{
+  "verified_input_hashes": {
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/exact/continuous/run_control.py": "6642042e9f1855ef48f6cdf5ff39f88f935d3789fee1b2eb21945b7ab0141d0e",
+    "experiments/research_coordination/runs/cycle_g7_deep01/benchmarks/t2_snapshot/scored_0989_exact.json": "64fb015ce3cb80cdb8bfc9f585da0d8cd9aab89c1eb33dfd1382c3c4d2d5ab11",
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/exact/t2_summary.json": "e53edbf9cae83d4c384f863049fcd9167eedc0451a26b930da5bf33a5e5359b1",
+    "experiments/research_coordination/runs/cycle_g7_deep01/manifest.json": "5bae101944cde8e8b8e05f275812dc13b2633a866dafcc62245a9c31afd9531c"
+  },
+  "result_sha256": "9671113b8874dbc7ab60de4913966f0e79f54e4b90de346378e79b4e0925c5f3"
+}

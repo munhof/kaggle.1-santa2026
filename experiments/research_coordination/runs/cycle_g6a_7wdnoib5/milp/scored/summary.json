@@ -1,0 +1,172 @@
+{
+  "dataset": "scored",
+  "arm": {
+    "C0": {
+      "ids": 97,
+      "baseline": 12372,
+      "final": 12372,
+      "saved": 0,
+      "physical_improvements": 0,
+      "structural_improvements": 0,
+      "statuses": {
+        "INFEASIBLE": 86,
+        "TIME_LIMIT": 11
+      },
+      "schedulers": {
+        "original": 97
+      },
+      "valid_g6_circuits": 0,
+      "pool_rules": 62459,
+      "new_producers": 0,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {},
+      "new_shared_between_families": 0,
+      "new_by_family_milp": {},
+      "mean_jaccard": null,
+      "elapsed_cpu": 28.60094316700003,
+      "milp_cpu": 28.568471202000012,
+      "compile_cpu": 0.0
+    },
+    "C1": {
+      "ids": 97,
+      "baseline": 12372,
+      "final": 12372,
+      "saved": 0,
+      "physical_improvements": 0,
+      "structural_improvements": 0,
+      "statuses": {
+        "INFEASIBLE": 86,
+        "TIME_LIMIT": 11
+      },
+      "schedulers": {
+        "original": 97
+      },
+      "valid_g6_circuits": 128,
+      "pool_rules": 63325,
+      "new_producers": 866,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {
+        "G6-A": 866
+      },
+      "new_shared_between_families": 0,
+      "new_by_family_milp": {
+        "G6-A": 0
+      },
+      "mean_jaccard": 0.23995973418048147,
+      "elapsed_cpu": 27.719053362999993,
+      "milp_cpu": 27.681576343999943,
+      "compile_cpu": 0.0
+    },
+    "C2": {
+      "ids": 97,
+      "baseline": 12372,
+      "final": 12372,
+      "saved": 0,
+      "physical_improvements": 0,
+      "structural_improvements": 0,
+      "statuses": {
+        "INFEASIBLE": 85,
+        "TIME_LIMIT": 12
+      },
+      "schedulers": {
+        "original": 97
+      },
+      "valid_g6_circuits": 240,
+      "pool_rules": 65766,
+      "new_producers": 3307,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {
+        "G6-B": 3307
+      },
+      "new_shared_between_families": 0,
+      "new_by_family_milp": {
+        "G6-B": 0
+      },
+      "mean_jaccard": 0.29275004498112883,
+      "elapsed_cpu": 29.127232678000038,
+      "milp_cpu": 29.082889845000004,
+      "compile_cpu": 0.0
+    },
+    "C3": {
+      "ids": 97,
+      "baseline": 12372,
+      "final": 12372,
+      "saved": 0,
+      "physical_improvements": 0,
+      "structural_improvements": 0,
+      "statuses": {
+        "INFEASIBLE": 86,
+        "TIME_LIMIT": 11
+      },
+      "schedulers": {
+        "original": 97
+      },
+      "valid_g6_circuits": 364,
+      "pool_rules": 66566,
+      "new_producers": 4107,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {
+        "G6-A": 866,
+        "G6-B": 3307
+      },
+      "new_shared_between_families": 66,
+      "new_by_family_milp": {
+        "G6-A": 0,
+        "G6-B": 0
+      },
+      "mean_jaccard": 0.2752283946089971,
+      "elapsed_cpu": 28.89481851899992,
+      "milp_cpu": 28.847824584000048,
+      "compile_cpu": 0.0
+    },
+    "Z": {
+      "ids": 97,
+      "baseline": 12372,
+      "final": 12372,
+      "saved": 0,
+      "physical_improvements": 0,
+      "structural_improvements": 0,
+      "statuses": {
+        "INFEASIBLE": 86,
+        "TIME_LIMIT": 11
+      },
+      "schedulers": {
+        "original": 97
+      },
+      "valid_g6_circuits": 121,
+      "pool_rules": 63905,
+      "new_producers": 1446,
+      "new_producers_milp": 0,
+      "new_producers_export": 0,
+      "new_by_family": {
+        "seed-A": 346,
+        "seed-B": 1108
+      },
+      "new_shared_between_families": 8,
+      "new_by_family_milp": {
+        "seed-A": 0,
+        "seed-B": 0
+      },
+      "mean_jaccard": 0.47870264484732855,
+      "elapsed_cpu": 28.814334688000073,
+      "milp_cpu": 28.779160379999833,
+      "compile_cpu": 0.0
+    }
+  },
+  "bank_cpu": 3.489665923,
+  "bank_diagnostics": {
+    "historical": 13164,
+    "outside_scope": 136,
+    "G5-A": 310,
+    "G5-B": 241,
+    "seed-A": 40,
+    "G6-A": 128,
+    "seed-B": 82,
+    "G6-B": 240
+  },
+  "peak_rss_kib": 729352
+}

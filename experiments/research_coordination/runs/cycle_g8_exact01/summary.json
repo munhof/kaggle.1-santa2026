@@ -1,0 +1,48 @@
+{
+  "exp_a_controls": 12,
+  "exp_a_agreement": 12,
+  "exp_b_rows": 52,
+  "exp_b_cpu_s": 120.006,
+  "exp_b_global_optimal_practice": 14,
+  "exp_b_global_optimal_scored": 3,
+  "exp_b_global_lower_bounds_scored": 9,
+  "exp_c_by_formulation": {
+    "M0": {
+      "infeasible": 2,
+      "time_limit": 8,
+      "total_cpu_s": 227.615,
+      "total_presolve_s": 0.137,
+      "avg_vars": 2459.4,
+      "avg_cons": 6005.3,
+      "avg_nnz": 23582.7,
+      "avg_scc_max": 596.9
+    },
+    "M1": {
+      "infeasible": 4,
+      "time_limit": 6,
+      "total_cpu_s": 209.917,
+      "total_presolve_s": 0.162,
+      "avg_vars": 3581.0,
+      "avg_cons": 6014.9,
+      "avg_nnz": 15610.3,
+      "avg_scc_max": 596.9
+    },
+    "M2": {
+      "infeasible": 9,
+      "time_limit": 1,
+      "total_cpu_s": 145.213,
+      "total_presolve_s": 0.173,
+      "avg_vars": 3493.9,
+      "avg_cons": 6813.9,
+      "avg_nnz": 18833.6,
+      "avg_scc_max": 527.1
+    }
+  },
+  "exp_c_total_cpu_s": 582.745,
+  "total_g8_cpu_s": 702.769,
+  "certificates_total": 49,
+  "certificates_globally_complete": 34,
+  "certificates_restricted_finite_bank": 15,
+  "physical_improvements_practice": 0,
+  "physical_improvements_scored": 0
+}

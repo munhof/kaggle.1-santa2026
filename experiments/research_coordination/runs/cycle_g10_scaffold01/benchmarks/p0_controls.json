@@ -1,0 +1,40 @@
+{
+  "practice_0143": {
+    "puzzle_id": "practice_0143",
+    "baseline": 136,
+    "recovered_len": 135,
+    "scheduler_winner": "S0",
+    "contract_id": "practice_0143:eb9e638fe1b7c0d5",
+    "region_size": 6,
+    "input_count": 1,
+    "output_count": 5,
+    "slack": 0,
+    "expansion_depth": 0,
+    "topological_reordered": false,
+    "removed_producers": [
+      256
+    ],
+    "contracts_tested_until_hit": 1,
+    "cpu_seconds": 0.00696,
+    "candidate_hash": "0abd4756e342786c7b13f33cc99bc470dd35ed5f331bb95b34b7402227f00a8b"
+  },
+  "practice_0087": {
+    "puzzle_id": "practice_0087",
+    "baseline": 220,
+    "recovered_len": 219,
+    "scheduler_winner": "S3",
+    "contract_id": "practice_0087:488d235b89240365",
+    "region_size": 11,
+    "input_count": 1,
+    "output_count": 10,
+    "slack": 0,
+    "expansion_depth": 1,
+    "topological_reordered": true,
+    "removed_producers": [
+      2
+    ],
+    "contracts_tested_until_hit": 3,
+    "cpu_seconds": 0.0067,
+    "candidate_hash": "18e3b9300268008fff19b385dabb127cc3fe7b6f779b58a6d250527f34f6b452"
+  }
+}

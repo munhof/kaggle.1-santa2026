@@ -1,0 +1,24 @@
+{
+  "practice": {
+    "regions": 134,
+    "with_frontier": 128,
+    "all_selected_are_outputs": 134,
+    "with_multiplicative": 127,
+    "with_hubs": 103,
+    "max_private_removed": 101,
+    "max_survivor": 271,
+    "deterministic_bytes": true,
+    "sha256": "39f40d993485322926e3bb32dd0f3d1131162baeef3e31f7c6de233452487ffc"
+  },
+  "scored": {
+    "regions": 740,
+    "with_frontier": 728,
+    "all_selected_are_outputs": 738,
+    "with_multiplicative": 728,
+    "with_hubs": 581,
+    "max_private_removed": 88,
+    "max_survivor": 250,
+    "deterministic_bytes": true,
+    "sha256": "35bd6059ab7b3e6533e7605af2b354a6e18b004071a327b2016c8fa2ac889de8"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "p0_controls_recovered": 2,
+  "p1_total_contracts": 2365,
+  "p1_s0_contracts": 841,
+  "p1_s1_contracts": 1524,
+  "p1_puzzles_with_contracts": 63,
+  "p1_mining_cpu_s": 5.8399,
+  "p2_evaluated": 2365,
+  "p2_coverage_pct": 100.0,
+  "p2_statuses": {
+    "UNSAT": 2365
+  },
+  "p2_s0_statuses": {
+    "UNSAT": 841
+  },
+  "p2_s1_statuses": {
+    "UNSAT": 1524
+  },
+  "p2_cpu_s": 13.886,
+  "p3_r2_evaluated": 0,
+  "p3_r3_evaluated": 0,
+  "p3_widened_targets": {
+    "total_widened_contracts": 364,
+    "evaluated": 364,
+    "statuses": {
+      "UNSAT": 364
+    },
+    "cpu_seconds": 2.094,
+    "structural_hits": 0,
+    "structural_hit_details": [],
+    "physical_hits": 0,
+    "physical_hit_ids": []
+  },
+  "scored_structural_improvements": 0,
+  "scored_physical_improvements": 0,
+  "practice_final_total": 31323,
+  "scored_final_total": 12372,
+  "total_g10_cpu_s": 29.52
+}

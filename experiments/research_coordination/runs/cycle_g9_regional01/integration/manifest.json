@@ -1,0 +1,19 @@
+{
+  "puzzle": "fixture",
+  "budget_cpu_s": {
+    "regional": 0.2,
+    "M2": 1,
+    "S4": 0.2
+  },
+  "sha256": {
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/region_integration.py": "f5cefa6c47d36191604176afdb430003c97ef93a308ec7507762c92e22f5253b",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/test_region_integration.py": "a15dae88398dd7e2786c84a9aec6a5a679b277227772aec29175406fea386fa5",
+    "experiments/research_coordination/runs/cycle_g9_regional01/integration/p0_smoke.json": "9bed6442acc93ae5ca3a5f51e253b4e80c4e71259904915d7d1c932833b0d856",
+    "elf_calculator/optimizers/elf_partial.py": "cf336e5fb79336356ca8071b7b72d5f51778833c08d4e628c6bf1ef0b875d3c5",
+    "elf_calculator/optimizers/elf_schedule_select.py": "c1092c1580975e6a7d521d55f9353412a758f967d6346bdd8de6ff54b788a379",
+    "elf_calculator/constructors/elf_baselines.py": "c52bf54f71551574d64be3bbb198217fc87608c3aaa6e1df0cb3d833a1565af4",
+    "experiments/research_coordination/runs/cycle_g8_exact01/solver_engineering/engineered_milp.py": "c6233ef9d6d5c937e20c4f04704b2cd52d83e3299b9bd306b0fc49c61755146c",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/s4_compiler/s4_beam_compiler.py": "3253de37230a51b7d3e9685a25b28c2c3e37ffdb0012ad7b0b75061433d0aea9",
+    "experiments/research_coordination/runs/cycle_g9_regional01/regional_synthesis/solver.py": "f2954c9dde8ee5fc74d07c7ba861dfaee9ef940e6659deeaf60dae3b0e162eb3"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+  "experiments/research_coordination/runs/cycle_g12_gap01/portfolios/scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+  "experiments/research_coordination/runs/cycle_g12_gap01/portfolios/practice.csv": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+  "experiments/competitive_solver/portfolio.py": "587c3dadf0ff2f250af5f3b5ecd7a23a2f3060e8cb7ddbc9c4b6b70c91c5b76b",
+  "experiments/competitive_solver/strategies.py": "c019160d436eaa426dcafb0868d34f10884ac2f2757f9a58b303c658216c183d",
+  "experiments/competitive_solver/scheduler.py": "eaa0abe088e3cc135ce8ad90e43694b250fbd8dceffc3c8ff3102247fd95b27f",
+  "experiments/competitive_solver/campaign.py": "c751678658bdf5926d856504b34fa1096658e9da18b635ff0e35a7395063453a",
+  "experiments/competitive_solver/runs/campaign_v1/portfolios/scored.csv": "e6a087bd14f8603ce98baab90cd37139b380b77b0477b5f5b029486857dd7520",
+  "experiments/competitive_solver/runs/campaign_v1/portfolios/practice.csv": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+  "experiments/competitive_solver/runs/campaign_v1/results.jsonl": "043f89d5fecf09f469619f5c12aa6f4007bd512953ac31e49dc98245566644f1",
+  "experiments/competitive_solver/extend.py": "89fcfbda7b4b3cb75f31753d593062891546b341adf51a3ac69f85e31268a165",
+  "experiments/competitive_solver/candidate_bank.py": "e04511f601c15919574b1bf9bfbc6875c4eef9c251e121768722004b8136cf41",
+  "experiments/competitive_solver/validator/test_validate_candidate.py": "d11ead738459d4ae325e2a95aa9fc88ab980ed794a23337909241980607f2ed2",
+  "experiments/competitive_solver/validator/validate_candidate.py": "add6d9957909b54cf4d6836035d71c3d9384da90cbe30066ace2e8c1ecaf2f0b",
+  "experiments/competitive_solver/tests/test_portfolio.py": "194c51626eae3455792c2ea15374102a19c6df89e8ee82ab1a052943b862d77e",
+  "experiments/competitive_solver/runs/campaign_v1/report.md": "d5f3b931d47c75bc02fd51d81cdb5b3ad602e5359570069c7d065ce7d21185e1",
+  "experiments/competitive_solver/runs/campaign_v1/audit/reconstruct.py": "9c609f88bf7227810adcb610ce9123681fab25a6b4cb8865bae2b8d7a99dfa7f",
+  "experiments/competitive_solver/runs/campaign_v1/audit/historical_slots.jsonl": "3cd355a664fb187e73f063ea41058f67341bc05fc5923b44b69f1d0a91fd82f0",
+  "experiments/competitive_solver/runs/campaign_v1/audit/reconstructed_candidates.jsonl": "39a06a79e0114efea2f7c1326c52d238aff25a8dd4c188f9a599e393ada7e583",
+  "experiments/competitive_solver/runs/campaign_v1/audit/count_comparison.jsonl": "1a2912f2ebed07e9dabc4cf6209d1287dec6114d237c5569d9af2152f24f8911",
+  "experiments/competitive_solver/runs/campaign_v1/audit/report.md": "179d2f72f7fbf2ea955b07c8b84997a472b7b969d377575f5d5c62189d57aa75"
+}

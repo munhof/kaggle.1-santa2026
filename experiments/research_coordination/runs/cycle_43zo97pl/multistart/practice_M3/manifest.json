@@ -1,0 +1,63 @@
+{
+  "run_id": "practice_M3",
+  "arm": "M3",
+  "is_scored_experiment": false,
+  "puzzles_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/practice_puzzles.csv",
+  "puzzles_sha256": "a87e4e0ad263f31af1a9e51459117212b03404339c5940be3aa6afd1596ff6d9",
+  "baseline_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/reports/dag_lns_f6862a7f/portfolio.csv",
+  "baseline_sha256": "09b2cc0ce65a90aad9e01a83b91545429cdf97afc6521ea8c0c8b7a6b8a2d04c",
+  "subset": "calibration20",
+  "subset_file": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/practice_ids.json",
+  "target_ids_count": 20,
+  "target_ids": [
+    "practice_0005",
+    "practice_0116",
+    "practice_0076",
+    "practice_0057",
+    "practice_0118",
+    "practice_0044",
+    "practice_0035",
+    "practice_0078",
+    "practice_0099",
+    "practice_0109",
+    "practice_0030",
+    "practice_0066",
+    "practice_0042",
+    "practice_0016",
+    "practice_0143",
+    "practice_0158",
+    "practice_0039",
+    "practice_0125",
+    "practice_0051",
+    "practice_0072"
+  ],
+  "workers": 1,
+  "worker_kwargs": {
+    "arm_name": "M3",
+    "total_seconds": 1.0,
+    "base_seed": 42,
+    "n_restarts": 4,
+    "penalty_mode": "random",
+    "penalty_lambda": 1.0,
+    "perturb_delta": 5,
+    "enable_plateau": true,
+    "max_cluster_size": 4,
+    "beam_width": 16,
+    "max_depth": 10,
+    "max_dict_entries": 120000,
+    "max_bank_size": 30,
+    "max_bank_compile": 10
+  },
+  "binary": {
+    "binary_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/multistart/.bin/dag_lns_167146060c93",
+    "source_path": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/cpp/dag_lns.cpp",
+    "source_sha256": "6c7a28e47f30328933dc79bc96d37eeb5d7ae20fa5e04a13b766d987e5e7c6d4",
+    "binary_sha256": "ee35d418ed148d86db04bd657111b801ecbeee90181ba9c74225789f1335e4cc",
+    "compiler": "g++",
+    "compiler_version": "g++ (GCC) 16.2.1 20260810",
+    "flags": [
+      "-O3",
+      "-std=c++20"
+    ]
+  }
+}

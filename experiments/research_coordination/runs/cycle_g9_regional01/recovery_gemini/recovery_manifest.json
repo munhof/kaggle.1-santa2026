@@ -1,0 +1,97 @@
+{
+  "run_id": "cycle_g9_regional01",
+  "recovery_dir": "experiments/research_coordination/runs/cycle_g9_regional01/recovery_gemini",
+  "recovered_by": "Gemini CLI / Antigravity Principal Research Coordinator",
+  "active_processes_at_audit": [],
+  "baselines_and_provenance": {
+    "manifest_sha256_all_ok": true,
+    "practice_baseline": 31325,
+    "practice_final": 31323,
+    "practice_delta": 2,
+    "practice_improved_ids": [
+      "practice_0087",
+      "practice_0143"
+    ],
+    "scored_eligible_baseline": 12372,
+    "scored_eligible_final": 12372,
+    "scored_eligible_delta": 0,
+    "scored_historical": 128182,
+    "excluded_tkm2261_count": 36,
+    "excluded_overlap": 0
+  },
+  "cpu_summary_s": {
+    "dev_r1": 21.878,
+    "calibration_r1": 20.807,
+    "holdout_r1": 17.632,
+    "holdout_blind_r1": 1.218,
+    "practice_r1": 7.697,
+    "practice_large_r1": 5.776,
+    "scored_r1": 17.057,
+    "scored_large_r1": 20.227,
+    "r2_continuation": 30.025,
+    "practice_m2": 0.241,
+    "scored_m2": 0.007,
+    "total_search_and_integration_cpu_s": 142.567,
+    "nominal_global_budget_s": 480.0
+  },
+  "components": {
+    "A1_known_improvements_benchmark": {
+      "status": "COMPLETE",
+      "evidence": "benchmark/{public,witnesses}.jsonl + validator/holdout_verification.json (0 rejections)"
+    },
+    "A2_regional_exact_synthesis": {
+      "status": "COMPLETE",
+      "evidence": "regional_synthesis/ (8/8 unit tests passed)"
+    },
+    "A3_integration_and_m2": {
+      "status": "COMPLETE",
+      "evidence": "integration/{practice_m2,scored_m2,r2_continuation}/ (10/10 implemented tests passed; 1 draft test test_late_control.py references unimplemented late_control.py from Codex interruption)"
+    },
+    "P1_dev_calibration_holdout_blind": {
+      "status": "COMPLETE",
+      "evidence": "benchmarks/{dev_r1,calibration_r1,holdout_r1,holdout_blind_r1}/"
+    },
+    "P2_practice_r1_and_large_r1": {
+      "status": "COMPLETE",
+      "evidence": "benchmarks/{practice_r1,practice_large_r1}/ — 2 validated physical improvements: practice_0087 (220->219) and practice_0143 (136->135)"
+    },
+    "P3_scored_r1_and_large_r1": {
+      "status": "COMPLETE",
+      "evidence": "benchmarks/{scored_r1,scored_large_r1}/ — 96 contracts: 65 UNSAT, 31 TIME_LIMIT, 0 SAT"
+    },
+    "R2_continuation": {
+      "status": "COMPLETE",
+      "evidence": "integration/r2_continuation/ — 6 regions (3 practice, 3 scored, 5s each): 6/6 TIME_LIMIT, 0/3 scored bound advances, 0 savings"
+    },
+    "R3_continuation": {
+      "status": "COMPLETE",
+      "evidence": "Never started by Codex; intentionally NOT launched in recovery because all 3 scored R2 regions showed 0 lower-bound progress (5->5 after ~8.6M states each) under protocol.md conditional promotion rule."
+    },
+    "A4_final_validation_and_portfolios": {
+      "status": "COMPLETE",
+      "evidence": "validator/recovery_final.json + portfolios/recovery_final/{practice.csv,scored.csv} + external validate_submission.py replay (200 valid 31323; 97 valid 12372)"
+    },
+    "unit_tests_audit": {
+      "status": "COMPLETE",
+      "evidence": "31/33 passed; 2 errors are Codex mid-interruption draft tests for unimplemented R3/late_control (integration/test_late_control.py and validator/test_validate_g9.py::test_run_path_scope)."
+    }
+  },
+  "consolidated_portfolios": {
+    "practice": {
+      "path": "experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/practice.csv",
+      "ids": 200,
+      "steps": 31323,
+      "savings": 2,
+      "sha256": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+      "validate_submission_stdout": "200 programas válidos, 31323 instrucciones"
+    },
+    "scored": {
+      "path": "experiments/research_coordination/runs/cycle_g9_regional01/portfolios/recovery_final/scored.csv",
+      "ids": 97,
+      "steps": 12372,
+      "savings": 0,
+      "sha256": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+      "validate_submission_stdout": "97 programas válidos, 12372 instrucciones"
+    }
+  }
+}

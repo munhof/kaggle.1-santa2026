@@ -1,0 +1,57 @@
+{
+  "cohort": [
+    "scored_0445",
+    "scored_0798",
+    "scored_0630",
+    "scored_0696",
+    "scored_0883",
+    "scored_0989",
+    "scored_0769",
+    "scored_0221",
+    "scored_0545",
+    "scored_0887",
+    "scored_0014",
+    "scored_0131"
+  ],
+  "python": "3.14.10",
+  "scipy": "1.18.1",
+  "budget_seconds": {
+    "T1": 10,
+    "T2": 60,
+    "T3": 300,
+    "T4": null
+  },
+  "threads": 1,
+  "method": [
+    "tiny full arithmetic BFS through cutoff <=3 with sufficient append-only registers",
+    "finite historical+G5+G6 anchor producer bank; queue of disjoint mandatory-target producer partitions"
+  ],
+  "hashes": {
+    "reports/dag_lns_multistart_1aad98ec/candidate_bank.jsonl": "53b8f2543731129e39242c3cbe6413214bbc0e8b21c9c77ad38e356ab5431df8",
+    "reports/dag_lns_multistart_3bbe9e64/candidate_bank.jsonl": "2d80309c084588bb65b7ffccc33d52efe6fc7c54acd6921cd556b02d673c253b",
+    "reports/dag_lns_multistart_51122b3c/candidate_bank.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reports/dag_lns_multistart_d596958e/candidate_bank.jsonl": "bf2d42929e9135139ed6862bf2fa70ad33b046b78d5580da4b394e2403ad15b1",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a1_d4/out_scored/scored_d4_bank.jsonl": "1df0b884701492d9de648859b4b50e01905f345fcd508b96777bb7bfb218bd93",
+    "experiments/research_coordination/runs/cycle_gemini_d4_milp/a3_arithmetic/out_scored/scored_arith_bank.jsonl": "54b9a25ec9234176b95eb938fb8131c51df62b8a83da4c687ac0153aa03e2a07",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/g5a_scaffolds/out_scored/scored_g5a_bank.jsonl": "bdd996f0a547c8960717f507344f578fc86f5f8159d673cd16af3c92209df8f4",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/g5b_hubs/out_scored/scored_g5b_bank.jsonl": "a00707d9c07780d5e8e45a41899d2379cb2804a71e2350c7fe615db92956359e",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/synthesis/scored_bank.jsonl": "52fd527d1ce38f68b0230ff9f0c0878a726531201d542112a676a2a1b30ea975",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/run_g6_milp.py": "8d28815c9d1b2cf143705588ef2e3436ca011b65019272e466dfa66adf89f675",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/test_g6_milp.py": "8ed8dfa1b8884bdc6b4306366211851db64603559687ca7372c96732cde992db",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/manifest.json": "f6c3076efcd6e03c4134a18654958e9f46b71b08086065c976f32bb36a8cf1d1",
+    "experiments/research_coordination/runs/cycle_43zo97pl/recombination/milp_backend.py": "56283a362d2e4a7dff54fb4da637a700cc66ecc055f6b28e0723c89e7552d7e7",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/eval_milp/run_eval_s4_g5.py": "d5ed7470b3f054f63a90b3059889653153fd9fb42c48232d16eeb84de4ee0cc6",
+    "experiments/research_coordination/runs/cycle_gemini_s4_g5/s4_compiler/s4_beam_compiler.py": "3253de37230a51b7d3e9685a25b28c2c3e37ffdb0012ad7b0b75061433d0aea9",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_puzzles.csv": "a097648781ba8c0665557f8075fe7d2880ccddaa5a34f50bc5c151c369b20eba",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_baseline.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "experiments/research_coordination/runs/cycle_43zo97pl/scored_eligible_ids.json": "55507e665c8e57f1b866eb468c105b979794fefa13f679680a7d9c6018029c07",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/run_g6_milp_scored.py": "305f3648a84ecdb3a1662e7f8af86f388141f935b5a11c118f7d19e884852821",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/test_scored_manifest.py": "07f8f11f4ac84333afa0bcd97fcb5f89307953e409f87c465715205cdbfe0323",
+    "experiments/research_coordination/runs/cycle_g7_deep01/manifest.json": "5bae101944cde8e8b8e05f275812dc13b2633a866dafcc62245a9c31afd9531c",
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/exact/engine.py": "7dbc4e6d3a87d2470abbaa86fb6e7a43d2b703925ce5e3ef712abd7d594efd88",
+    "experiments/research_coordination/runs/cycle_g7_deep01/engines/exact/test_exact.py": "dec448eea6be295b8ae36bb1fef6e36a383b244ef4866b624750e8c2e7298a1d",
+    "experiments/research_coordination/runs/cycle_g6a_7wdnoib5/milp/scored/manifest.json": "79255a48db641f4f76c7d218fc4937f4e3e07af5bcce285d17dcf30e1fba82fc",
+    "experiments/research_coordination/runs/cycle_g6b_a7c4e2b9/iterative_milp/joint_milp.py": "af666c747178ded0d6d262ddd6412d9a5dfb82178e83daba742003287162a348",
+    "scripts/experimental_recipe_transfer.py": "df86a0662656f4c9eaaae6cab59e39a5eb8788eae2f6ffe04ee68305e966f7d7"
+  }
+}

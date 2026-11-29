@@ -1,0 +1,43 @@
+{
+  "portfolios": {
+    "practice": {
+      "replay_improved": 12,
+      "saved_by_id": {
+        "practice_0005": 2,
+        "practice_0116": 2,
+        "practice_0057": 1,
+        "practice_0118": 2,
+        "practice_0099": 1,
+        "practice_0109": 1,
+        "practice_0030": 1,
+        "practice_0066": 1,
+        "practice_0042": 3,
+        "practice_0016": 10,
+        "practice_0143": 2,
+        "practice_0158": 1
+      },
+      "total_saved": 27,
+      "byte_identical_repeat": true
+    },
+    "scored": {
+      "replay_improved": 0,
+      "saved_by_id": {},
+      "total_saved": 0,
+      "byte_identical_repeat": true
+    }
+  },
+  "output_hashes": {
+    "test_exact.py": "d87815dbc5d545eb6f1cd66a0aa18146ca49fa1130aa6aff151a6cbd1a0a05fe",
+    "exact.py": "424173c5d580ebd4b0799dd000a1510be6e184fb637053ed15b8f8e3d0ba10e0",
+    "run.py": "54edb4436595df40bf505c3627226f584336d539b67bb171b0e74bc08462028d",
+    "milp_backend.py": "56283a362d2e4a7dff54fb4da637a700cc66ecc055f6b28e0723c89e7552d7e7",
+    "practice.csv": "57a81d70f5c6cb33ac9f6ab6cb6520a7bac73f5f734b5355d9ba740e501b5323",
+    "practice_results.jsonl": "7b705de05ad07d28e9abf017508a045391f9a3079487ad06f34bbd8dc51658df",
+    "scored.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "scored_results.jsonl": "d9909e4a16b93af5c15ad6cf088bfa1427424c875f5c0f3293a59ef99908c600",
+    "manifest.json": "8c738d2bde01ad07fde1a88d02cc3b24bd6a6ebf3f4bd03710f1c619b4df82b1",
+    "summary.json": "eaa28cdef867e1b6f60f26c39886fdf2a03e26fab6f21d2484db5da6ac3ac374",
+    "report.md": "621abfeb5db13f153d19340dbb5feef387c101c03df156d47b3751a143751629"
+  },
+  "targeted_tests_passed": 6
+}

@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "phase": "development",
+    "output": "dev_r1",
+    "methods": [
+      "LNS",
+      "G5-A",
+      "G8-full",
+      "G8-regional",
+      "G9"
+    ],
+    "seconds": 1,
+    "regions": 4,
+    "s4": 0.1,
+    "hints": true
+  },
+  "cases": [
+    "known_A01",
+    "known_A06",
+    "known_B01",
+    "known_B06",
+    "known_B09",
+    "known_B12",
+    "known_C03",
+    "known_C05"
+  ],
+  "public_inputs_hash": "d23e6836c0ab03050f8e5294e5012ca67db716f285d4efb3beccca93bfc5042c"
+}

@@ -1,0 +1,21 @@
+{
+  "shared_manifest": "experiments/research_coordination/runs/cycle_43zo97pl/manifest_eligible.json",
+  "sha256": {
+    "experiments/research_coordination/runs/cycle_43zo97pl/manifest_eligible.json": "c1b1c8fa98ca2c6db7a8b42679a1cde221ddbebbfc64a66270665bfe0cf07743",
+    "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/arithmetic/run.py": "68804a616014a7514d74ce229d5f1ac1935cbc1d92a1bb33f792197b87065b02",
+    "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/arithmetic/shared_base.py": "202b1770aa3a4132b2a9b30550b0d3c5d05bd5ff509a9806aae6875490ae00ec",
+    "scripts/shared_residual_search.py": "9edc8d4b7251f5ddbc01bf13c882ca950a8324ef291c7d2f347500b7de5a8907",
+    "elf_calculator/optimizers/elf_schedule_select.py": "c1092c1580975e6a7d521d55f9353412a758f967d6346bdd8de6ff54b788a379",
+    "elf_calculator/optimizers/elf_recipe_synthesis.py": "2b4557579a37f71cca609878a767ce048435d2a5c1bc80e48bbf105cfaca0e51",
+    "elf_calculator/optimizers/elf_partial.py": "cf336e5fb79336356ca8071b7b72d5f51778833c08d4e628c6bf1ef0b875d3c5"
+  },
+  "parameters": {
+    "seconds": 1,
+    "max_trials": 72,
+    "max_control_groups": 12,
+    "workers": 1
+  },
+  "python": "3.14.10",
+  "technology": "SIGPROF / ITIMER_PROF",
+  "random_seed": null
+}

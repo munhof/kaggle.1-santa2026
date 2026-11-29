@@ -1,0 +1,62 @@
+{
+  "seed": 42,
+  "baseline": [
+    [
+      "+",
+      0,
+      1,
+      3
+    ],
+    [
+      "+",
+      1,
+      1,
+      4
+    ],
+    [
+      "+",
+      4,
+      4,
+      5
+    ]
+  ],
+  "baseline_steps": 3,
+  "elapsed_cpu": 0.0035811320000000008,
+  "peak_rss_kib": 25064,
+  "new_states": 69,
+  "valid_dags": 19,
+  "strict_physical_wins": 1,
+  "best": {
+    "program": [
+      [
+        "+",
+        0,
+        1,
+        3
+      ],
+      [
+        "+",
+        3,
+        2,
+        4
+      ]
+    ],
+    "dag": [
+      [
+        5,
+        "+",
+        2,
+        3
+      ],
+      [
+        12,
+        "+",
+        5,
+        7
+      ]
+    ],
+    "strategy": "S0",
+    "steps": 2
+  },
+  "status": "exhausted"
+}

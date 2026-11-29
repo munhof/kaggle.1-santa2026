@@ -1,0 +1,31 @@
+{
+  "schema_version": "g8_certificate_v1",
+  "recorded_at_utc": "2026-11-27T14:17:20.991286+00:00",
+  "puzzle_id": "practice_0125",
+  "starting_values": [
+    1,
+    6,
+    7
+  ],
+  "targets": [
+    3,
+    5,
+    7
+  ],
+  "value_limit": 12,
+  "target_length": 2,
+  "incumbent_length": 3,
+  "method": "A1_direct_milp",
+  "model_type": "direct_step_milp_full_domain",
+  "is_globally_complete": true,
+  "optimality_scope": "global_santa_2026_exact",
+  "restrictions": null,
+  "solver_status": "UNSAT",
+  "solver_message": "",
+  "variables": 15,
+  "constraints": 13,
+  "states_explored": 0,
+  "cpu_seconds": 0.001206,
+  "wall_seconds": 0.001257,
+  "independent_verification_note": "Independently cross-checked by second exact method: ['A1_direct_milp', 'A2_exact_bb']. Caveat: a raw solver UNSAT/INFEASIBLE log alone is not a formal machine-checked proof."
+}

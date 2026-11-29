@@ -1,0 +1,42 @@
+{
+  "shared_manifest": "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/manifest_eligible.json",
+  "config": {
+    "seconds": 0.95,
+    "seed": 42,
+    "max_cluster_size": 4,
+    "beam_width": 16,
+    "max_depth": 10,
+    "max_dict_entries": 120000,
+    "lambda_targets": 1.5,
+    "lambda_private": 0.5,
+    "penalty_mode": "none",
+    "penalty_lambda": 0.0,
+    "perturb_delta": 0,
+    "max_plateau_states": 24,
+    "max_candidates_emit": 40,
+    "enable_d1": true,
+    "enable_d2": true,
+    "enable_d3": true,
+    "enable_hubs": true,
+    "enable_division": true,
+    "enable_plateau": false,
+    "march_native": false
+  },
+  "workers": 1,
+  "compiler": "g++ (GCC) 16.2.1 20260810",
+  "flags": [
+    "-O3",
+    "-std=c++20"
+  ],
+  "sha256": {
+    "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/manifest_eligible.json": "c1b1c8fa98ca2c6db7a8b42679a1cde221ddbebbfc64a66270665bfe0cf07743",
+    "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/dag_lns/dag_lns": "437e7afb65e07731e02def5b9cd79e7d2af27f59245f15c4b1718d045dcdd53b",
+    "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/dag_lns/dag_lns_d4.patch": "30dca98e2273bfcde00c3d8115b1eec536a133ecdf17f1ee0bbd72dc8c565ea6",
+    "/home/munhof/Escritorio/proyectos/competencias/kaggle/santa-2026/experiments/research_coordination/runs/cycle_43zo97pl/dag_lns/benchmark.py": "6233e387e00e59d8555586b81f8f074f88e8ac41101c0b4dfd5c7e198a21216e",
+    "cpp/dag_lns.cpp": "6c7a28e47f30328933dc79bc96d37eeb5d7ae20fa5e04a13b766d987e5e7c6d4",
+    "elf_calculator/optimizers/dag_lns_driver.py": "e9da4583302a3ca55574517c03edb5d1533ebb28b316bef2c1762df785827bf3",
+    "elf_calculator/optimizers/elf_schedule_select.py": "c1092c1580975e6a7d521d55f9353412a758f967d6346bdd8de6ff54b788a379",
+    "scripts/dag_scheduling_experiment.py": "00241814068eb2e0daa27d4713ccb8bfb4541c02e1f10be3f8f7dfbe73746fd6"
+  },
+  "notes": "Individual process CPU. 0.95 s per arm, plus scheduling and replay overhead."
+}

@@ -1,0 +1,38 @@
+{
+  "practice": {
+    "m3_dags": 676,
+    "dag_lns_dags": 14,
+    "improved": 14,
+    "competitive_joint_ids": 3,
+    "fresh_export_savings": 7,
+    "fresh_standalone_savings": 7,
+    "milp_0": 5,
+    "saved": 32,
+    "over_prior": 5,
+    "over_standalone": 25,
+    "over_best": 3,
+    "old_rules": 8439,
+    "new_rules": 787,
+    "milp_2": 15,
+    "evaluated": 20,
+    "cpu_seconds": 7.349524918,
+    "max_rss_kib": 200172
+  },
+  "scored": {
+    "m3_dags": 2678,
+    "improved": 0,
+    "competitive_joint_ids": 0,
+    "fresh_export_savings": 0,
+    "fresh_standalone_savings": 0,
+    "milp_2": 97,
+    "saved": 0,
+    "over_prior": 0,
+    "over_standalone": 0,
+    "over_best": 0,
+    "old_rules": 52585,
+    "new_rules": 7464,
+    "evaluated": 97,
+    "cpu_seconds": 5.519349848,
+    "max_rss_kib": 201024
+  }
+}

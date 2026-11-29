@@ -1,0 +1,165 @@
+{
+  "dataset": "practice",
+  "arms": {
+    "B0": {
+      "puzzles": 20,
+      "baseline_len": 2612,
+      "final_len": 2612,
+      "total_saved": 0,
+      "mean_saved_per_puzzle": 0.0,
+      "structural_improvements": 1,
+      "physical_improvements": 0,
+      "total_new_shared_hubs": 2838,
+      "total_new_producers": 9546,
+      "total_producers_selected_by_milp": 286,
+      "total_frontier_removed": 0,
+      "total_frontier_replaced": 0,
+      "milp_statuses": {
+        "INFEASIBLE": 10,
+        "TIME_LIMIT": 9,
+        "FEASIBLE_NOT_PROVEN": 1
+      },
+      "schedulers": {
+        "original": 20
+      },
+      "generation_cpu_s": 11.917,
+      "milp_cpu_s": 9.6837,
+      "compilation_cpu_s": 0.5,
+      "total_cpu_s": 22.1007,
+      "cpu_per_instruction_saved": null
+    },
+    "B1": {
+      "puzzles": 20,
+      "baseline_len": 2612,
+      "final_len": 2612,
+      "total_saved": 0,
+      "mean_saved_per_puzzle": 0.0,
+      "structural_improvements": 1,
+      "physical_improvements": 0,
+      "total_new_shared_hubs": 3052,
+      "total_new_producers": 10061,
+      "total_producers_selected_by_milp": 287,
+      "total_frontier_removed": 47,
+      "total_frontier_replaced": 0,
+      "milp_statuses": {
+        "INFEASIBLE": 10,
+        "TIME_LIMIT": 9,
+        "FEASIBLE_NOT_PROVEN": 1
+      },
+      "schedulers": {
+        "original": 20
+      },
+      "generation_cpu_s": 13.5791,
+      "milp_cpu_s": 9.2917,
+      "compilation_cpu_s": 0.507,
+      "total_cpu_s": 23.3778,
+      "cpu_per_instruction_saved": null
+    },
+    "B2": {
+      "puzzles": 20,
+      "baseline_len": 2612,
+      "final_len": 2612,
+      "total_saved": 0,
+      "mean_saved_per_puzzle": 0.0,
+      "structural_improvements": 1,
+      "physical_improvements": 0,
+      "total_new_shared_hubs": 3012,
+      "total_new_producers": 9735,
+      "total_producers_selected_by_milp": 287,
+      "total_frontier_removed": 16,
+      "total_frontier_replaced": 32,
+      "milp_statuses": {
+        "INFEASIBLE": 10,
+        "TIME_LIMIT": 9,
+        "FEASIBLE_NOT_PROVEN": 1
+      },
+      "schedulers": {
+        "original": 20
+      },
+      "generation_cpu_s": 13.6588,
+      "milp_cpu_s": 9.4986,
+      "compilation_cpu_s": 0.5106,
+      "total_cpu_s": 23.6681,
+      "cpu_per_instruction_saved": null
+    },
+    "B3": {
+      "puzzles": 20,
+      "baseline_len": 2612,
+      "final_len": 2612,
+      "total_saved": 0,
+      "mean_saved_per_puzzle": 0.0,
+      "structural_improvements": 0,
+      "physical_improvements": 0,
+      "total_new_shared_hubs": 4032,
+      "total_new_producers": 13483,
+      "total_producers_selected_by_milp": 0,
+      "total_frontier_removed": 95,
+      "total_frontier_replaced": 0,
+      "milp_statuses": {
+        "TIME_LIMIT": 14,
+        "INFEASIBLE": 6
+      },
+      "schedulers": {
+        "original": 20
+      },
+      "generation_cpu_s": 19.3564,
+      "milp_cpu_s": 8.9533,
+      "compilation_cpu_s": 0.0,
+      "total_cpu_s": 28.3097,
+      "cpu_per_instruction_saved": null
+    },
+    "B4": {
+      "puzzles": 20,
+      "baseline_len": 2612,
+      "final_len": 2612,
+      "total_saved": 0,
+      "mean_saved_per_puzzle": 0.0,
+      "structural_improvements": 0,
+      "physical_improvements": 0,
+      "total_new_shared_hubs": 3996,
+      "total_new_producers": 13293,
+      "total_producers_selected_by_milp": 0,
+      "total_frontier_removed": 81,
+      "total_frontier_replaced": 73,
+      "milp_statuses": {
+        "TIME_LIMIT": 14,
+        "INFEASIBLE": 6
+      },
+      "schedulers": {
+        "original": 20
+      },
+      "generation_cpu_s": 20.7453,
+      "milp_cpu_s": 8.4565,
+      "compilation_cpu_s": 0.0,
+      "total_cpu_s": 29.2018,
+      "cpu_per_instruction_saved": null
+    }
+  },
+  "bank_load_cpu_s": 0.9625,
+  "cpu_budget_per_puzzle_arm": 2.0,
+  "s4_seconds": 0.5,
+  "block_sizes": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "peak_rss_kib": 272780,
+  "output_sha256": {
+    "B0.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "B0_dags.jsonl": "e0ea8ce20dae1c16e372707e7e08c6f3fd7410b9ebe957a6547c6ded1769e6e8",
+    "B0_results.jsonl": "de89da9059546140d0725e0df70d747fceaaad38abec570dd04ed64338f358ff",
+    "B1.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "B1_dags.jsonl": "0dedaa419c0ad49eec5a7a23d5d54b01f704b2479660bb407d5847ee4221c40e",
+    "B1_results.jsonl": "0e9d21345744cf2a114ee3ea769caf01bce739ab6f8bb8a8ddab5f04b7de7be5",
+    "B2.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "B2_dags.jsonl": "17a675ac372c89ad57271f77c8dfc3096929fdcbd33c7d538a6b82e2dcaeb6e7",
+    "B2_results.jsonl": "95dda6be60accd6c901c5432f5f8831022f4ee9671bb9325cd9c06608bf22792",
+    "B3.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "B3_dags.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "B3_results.jsonl": "f2946544e8f98af9faee91ecf1a567044ad37c637e027f76272ea218a509a557",
+    "B4.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0",
+    "B4_dags.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "B4_results.jsonl": "05f4111caaf23a15eead151e6130252dee20887dd49f1cb481413905b1a26bc0"
+  }
+}

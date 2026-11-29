@@ -1,0 +1,2581 @@
+{
+  "experiment": "G12_E1_frontier_gap_analysis",
+  "budget_per_synthesizer_s": 0.4,
+  "total_records": 144,
+  "puzzles_by_cohort": {
+    "cohort1_e2": 20,
+    "cohort2_practice_frontier": 10,
+    "cohort3_scored_pilot": 18
+  },
+  "by_cohort": {
+    "cohort1_e2": {
+      "count": 20,
+      "structural_gap": {
+        "count_total": 20,
+        "count_valid": 20,
+        "count_null": 0,
+        "min": -820,
+        "median": -209.5,
+        "mean": -241.15,
+        "max": -1,
+        "buckets_count": {
+          "<=0": 20,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 0
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 100.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 0.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 100.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 0.0
+        }
+      },
+      "physical_gap": {
+        "count_total": 20,
+        "count_valid": 20,
+        "count_null": 0,
+        "min": -770,
+        "median": -209.5,
+        "mean": -231.2,
+        "max": -1,
+        "buckets_count": {
+          "<=0": 20,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 0
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 100.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 0.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 100.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 0.0
+        }
+      },
+      "median_dag_ratio": 0.469,
+      "mean_spill_overhead": 9.95,
+      "max_spill_overhead": 90,
+      "nonzero_spill_count": 4,
+      "mean_useful_overlap_frac": 0.1867,
+      "mean_nontarget_overlap_frac": 0.0774,
+      "mean_jaccard": 0.1683,
+      "mean_exact_recipe_overlap_frac": 0.0437,
+      "mean_incumbent_depth": 207.95,
+      "mean_candidate_depth": 16.65,
+      "mean_incumbent_shared_hubs": 46.25,
+      "mean_candidate_shared_hubs": 39.5,
+      "mean_incumbent_toolkit_cost": 377.65,
+      "mean_candidate_toolkit_cost": 136.5
+    },
+    "cohort2_practice_frontier": {
+      "count": 10,
+      "structural_gap": {
+        "count_total": 10,
+        "count_valid": 10,
+        "count_null": 0,
+        "min": 0,
+        "median": 14.0,
+        "mean": 51.2,
+        "max": 182,
+        "buckets_count": {
+          "<=0": 2,
+          "+1..+3": 0,
+          "+4..+10": 2,
+          ">+10": 6
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 20.0,
+          "+1..+3": 0.0,
+          "+4..+10": 20.0,
+          ">+10": 60.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 20.0,
+          "+1..+3": 0.0,
+          "+4..+10": 20.0,
+          ">+10": 60.0
+        }
+      },
+      "physical_gap": {
+        "count_total": 10,
+        "count_valid": 10,
+        "count_null": 0,
+        "min": 0,
+        "median": 14.0,
+        "mean": 60.3,
+        "max": 260,
+        "buckets_count": {
+          "<=0": 2,
+          "+1..+3": 0,
+          "+4..+10": 2,
+          ">+10": 6
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 20.0,
+          "+1..+3": 0.0,
+          "+4..+10": 20.0,
+          ">+10": 60.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 20.0,
+          "+1..+3": 0.0,
+          "+4..+10": 20.0,
+          ">+10": 60.0
+        }
+      },
+      "median_dag_ratio": 1.324,
+      "mean_spill_overhead": 9.1,
+      "max_spill_overhead": 91,
+      "nonzero_spill_count": 1,
+      "mean_useful_overlap_frac": 0.4499,
+      "mean_nontarget_overlap_frac": 0.2203,
+      "mean_jaccard": 0.2946,
+      "mean_exact_recipe_overlap_frac": 0.1669,
+      "mean_incumbent_depth": 12.5,
+      "mean_candidate_depth": 14.7,
+      "mean_incumbent_shared_hubs": 34.0,
+      "mean_candidate_shared_hubs": 30.5,
+      "mean_incumbent_toolkit_cost": 67.8,
+      "mean_candidate_toolkit_cost": 119.0
+    },
+    "cohort3_scored_pilot": {
+      "count": 18,
+      "structural_gap": {
+        "count_total": 18,
+        "count_valid": 18,
+        "count_null": 0,
+        "min": 0,
+        "median": 24.5,
+        "mean": 52.39,
+        "max": 179,
+        "buckets_count": {
+          "<=0": 3,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 15
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 16.67,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 83.33
+        },
+        "buckets_pct_of_total": {
+          "<=0": 16.67,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 83.33
+        }
+      },
+      "physical_gap": {
+        "count_total": 18,
+        "count_valid": 18,
+        "count_null": 0,
+        "min": 0,
+        "median": 24.5,
+        "mean": 58.11,
+        "max": 270,
+        "buckets_count": {
+          "<=0": 3,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 15
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 16.67,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 83.33
+        },
+        "buckets_pct_of_total": {
+          "<=0": 16.67,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 83.33
+        }
+      },
+      "median_dag_ratio": 1.584,
+      "mean_spill_overhead": 5.72,
+      "max_spill_overhead": 103,
+      "nonzero_spill_count": 1,
+      "mean_useful_overlap_frac": 0.4019,
+      "mean_nontarget_overlap_frac": 0.1526,
+      "mean_jaccard": 0.2279,
+      "mean_exact_recipe_overlap_frac": 0.1158,
+      "mean_incumbent_depth": 15.22,
+      "mean_candidate_depth": 14.72,
+      "mean_incumbent_shared_hubs": 29.28,
+      "mean_candidate_shared_hubs": 28.83,
+      "mean_incumbent_toolkit_cost": 47.28,
+      "mean_candidate_toolkit_cost": 99.67
+    }
+  },
+  "by_cohort_and_method": {
+    "cohort1_e2": {
+      "A2_macro": {
+        "count": 20,
+        "structural_gap": {
+          "count_total": 20,
+          "count_valid": 20,
+          "count_null": 0,
+          "min": -820,
+          "median": -187.0,
+          "mean": -234.95,
+          "max": -1,
+          "buckets_count": {
+            "<=0": 20,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 20,
+          "count_valid": 20,
+          "count_null": 0,
+          "min": -770,
+          "median": -187.0,
+          "mean": -225.0,
+          "max": -1,
+          "buckets_count": {
+            "<=0": 20,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 0.5,
+        "mean_spill_overhead": 9.95,
+        "max_spill_overhead": 90,
+        "nonzero_spill_count": 4,
+        "mean_useful_overlap_frac": 0.1953,
+        "mean_nontarget_overlap_frac": 0.087,
+        "mean_jaccard": 0.1737,
+        "mean_exact_recipe_overlap_frac": 0.0537,
+        "mean_incumbent_depth": 207.95,
+        "mean_candidate_depth": 17.2,
+        "mean_incumbent_shared_hubs": 46.25,
+        "mean_candidate_shared_hubs": 36.3,
+        "mean_incumbent_toolkit_cost": 377.65,
+        "mean_candidate_toolkit_cost": 142.7
+      },
+      "A3_bidirectional": {
+        "count": 20,
+        "structural_gap": {
+          "count_total": 20,
+          "count_valid": 20,
+          "count_null": 0,
+          "min": -754,
+          "median": -207.5,
+          "mean": -224.0,
+          "max": -1,
+          "buckets_count": {
+            "<=0": 20,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 20,
+          "count_valid": 20,
+          "count_null": 0,
+          "min": -740,
+          "median": -207.5,
+          "mean": -220.35,
+          "max": -1,
+          "buckets_count": {
+            "<=0": 20,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 0.49,
+        "mean_spill_overhead": 3.65,
+        "max_spill_overhead": 31,
+        "nonzero_spill_count": 3,
+        "mean_useful_overlap_frac": 0.1871,
+        "mean_nontarget_overlap_frac": 0.0779,
+        "mean_jaccard": 0.1674,
+        "mean_exact_recipe_overlap_frac": 0.0446,
+        "mean_incumbent_depth": 207.95,
+        "mean_candidate_depth": 16.3,
+        "mean_incumbent_shared_hubs": 46.25,
+        "mean_candidate_shared_hubs": 49.3,
+        "mean_incumbent_toolkit_cost": 377.65,
+        "mean_candidate_toolkit_cost": 153.65
+      },
+      "best_A2_A3": {
+        "count": 20,
+        "structural_gap": {
+          "count_total": 20,
+          "count_valid": 20,
+          "count_null": 0,
+          "min": -820,
+          "median": -209.5,
+          "mean": -241.15,
+          "max": -1,
+          "buckets_count": {
+            "<=0": 20,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 20,
+          "count_valid": 20,
+          "count_null": 0,
+          "min": -770,
+          "median": -209.5,
+          "mean": -231.2,
+          "max": -1,
+          "buckets_count": {
+            "<=0": 20,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 0.469,
+        "mean_spill_overhead": 9.95,
+        "max_spill_overhead": 90,
+        "nonzero_spill_count": 4,
+        "mean_useful_overlap_frac": 0.1867,
+        "mean_nontarget_overlap_frac": 0.0774,
+        "mean_jaccard": 0.1683,
+        "mean_exact_recipe_overlap_frac": 0.0437,
+        "mean_incumbent_depth": 207.95,
+        "mean_candidate_depth": 16.65,
+        "mean_incumbent_shared_hubs": 46.25,
+        "mean_candidate_shared_hubs": 39.5,
+        "mean_incumbent_toolkit_cost": 377.65,
+        "mean_candidate_toolkit_cost": 136.5
+      }
+    },
+    "cohort2_practice_frontier": {
+      "A2_macro": {
+        "count": 10,
+        "structural_gap": {
+          "count_total": 10,
+          "count_valid": 10,
+          "count_null": 0,
+          "min": 0,
+          "median": 20.5,
+          "mean": 57.0,
+          "max": 182,
+          "buckets_count": {
+            "<=0": 2,
+            "+1..+3": 0,
+            "+4..+10": 1,
+            ">+10": 7
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 10.0,
+            ">+10": 70.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 10.0,
+            ">+10": 70.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 10,
+          "count_valid": 10,
+          "count_null": 0,
+          "min": 0,
+          "median": 20.5,
+          "mean": 66.1,
+          "max": 260,
+          "buckets_count": {
+            "<=0": 2,
+            "+1..+3": 0,
+            "+4..+10": 1,
+            ">+10": 7
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 10.0,
+            ">+10": 70.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 10.0,
+            ">+10": 70.0
+          }
+        },
+        "median_dag_ratio": 1.576,
+        "mean_spill_overhead": 9.1,
+        "max_spill_overhead": 91,
+        "nonzero_spill_count": 1,
+        "mean_useful_overlap_frac": 0.4946,
+        "mean_nontarget_overlap_frac": 0.3111,
+        "mean_jaccard": 0.3241,
+        "mean_exact_recipe_overlap_frac": 0.2155,
+        "mean_incumbent_depth": 12.5,
+        "mean_candidate_depth": 15.9,
+        "mean_incumbent_shared_hubs": 34.0,
+        "mean_candidate_shared_hubs": 29.2,
+        "mean_incumbent_toolkit_cost": 67.8,
+        "mean_candidate_toolkit_cost": 124.8
+      },
+      "A3_bidirectional": {
+        "count": 10,
+        "structural_gap": {
+          "count_total": 10,
+          "count_valid": 10,
+          "count_null": 0,
+          "min": 0,
+          "median": 14.0,
+          "mean": 61.1,
+          "max": 219,
+          "buckets_count": {
+            "<=0": 2,
+            "+1..+3": 0,
+            "+4..+10": 2,
+            ">+10": 6
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 20.0,
+            ">+10": 60.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 20.0,
+            ">+10": 60.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 10,
+          "count_valid": 10,
+          "count_null": 0,
+          "min": 0,
+          "median": 14.0,
+          "mean": 72.6,
+          "max": 309,
+          "buckets_count": {
+            "<=0": 2,
+            "+1..+3": 0,
+            "+4..+10": 2,
+            ">+10": 6
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 20.0,
+            ">+10": 60.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 20.0,
+            ">+10": 60.0
+          }
+        },
+        "median_dag_ratio": 1.348,
+        "mean_spill_overhead": 11.5,
+        "max_spill_overhead": 90,
+        "nonzero_spill_count": 2,
+        "mean_useful_overlap_frac": 0.4384,
+        "mean_nontarget_overlap_frac": 0.2025,
+        "mean_jaccard": 0.2813,
+        "mean_exact_recipe_overlap_frac": 0.1619,
+        "mean_incumbent_depth": 12.5,
+        "mean_candidate_depth": 12.8,
+        "mean_incumbent_shared_hubs": 34.0,
+        "mean_candidate_shared_hubs": 36.3,
+        "mean_incumbent_toolkit_cost": 67.8,
+        "mean_candidate_toolkit_cost": 128.9
+      },
+      "best_A2_A3": {
+        "count": 10,
+        "structural_gap": {
+          "count_total": 10,
+          "count_valid": 10,
+          "count_null": 0,
+          "min": 0,
+          "median": 14.0,
+          "mean": 51.2,
+          "max": 182,
+          "buckets_count": {
+            "<=0": 2,
+            "+1..+3": 0,
+            "+4..+10": 2,
+            ">+10": 6
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 20.0,
+            ">+10": 60.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 20.0,
+            ">+10": 60.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 10,
+          "count_valid": 10,
+          "count_null": 0,
+          "min": 0,
+          "median": 14.0,
+          "mean": 60.3,
+          "max": 260,
+          "buckets_count": {
+            "<=0": 2,
+            "+1..+3": 0,
+            "+4..+10": 2,
+            ">+10": 6
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 20.0,
+            ">+10": 60.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 20.0,
+            "+1..+3": 0.0,
+            "+4..+10": 20.0,
+            ">+10": 60.0
+          }
+        },
+        "median_dag_ratio": 1.324,
+        "mean_spill_overhead": 9.1,
+        "max_spill_overhead": 91,
+        "nonzero_spill_count": 1,
+        "mean_useful_overlap_frac": 0.4499,
+        "mean_nontarget_overlap_frac": 0.2203,
+        "mean_jaccard": 0.2946,
+        "mean_exact_recipe_overlap_frac": 0.1669,
+        "mean_incumbent_depth": 12.5,
+        "mean_candidate_depth": 14.7,
+        "mean_incumbent_shared_hubs": 34.0,
+        "mean_candidate_shared_hubs": 30.5,
+        "mean_incumbent_toolkit_cost": 67.8,
+        "mean_candidate_toolkit_cost": 119.0
+      }
+    },
+    "cohort3_scored_pilot": {
+      "A2_macro": {
+        "count": 18,
+        "structural_gap": {
+          "count_total": 18,
+          "count_valid": 18,
+          "count_null": 0,
+          "min": 0,
+          "median": 38.0,
+          "mean": 61.61,
+          "max": 179,
+          "buckets_count": {
+            "<=0": 3,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 15
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          },
+          "buckets_pct_of_total": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          }
+        },
+        "physical_gap": {
+          "count_total": 18,
+          "count_valid": 18,
+          "count_null": 0,
+          "min": 0,
+          "median": 38.0,
+          "mean": 67.33,
+          "max": 270,
+          "buckets_count": {
+            "<=0": 3,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 15
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          },
+          "buckets_pct_of_total": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          }
+        },
+        "median_dag_ratio": 1.871,
+        "mean_spill_overhead": 5.72,
+        "max_spill_overhead": 103,
+        "nonzero_spill_count": 1,
+        "mean_useful_overlap_frac": 0.4464,
+        "mean_nontarget_overlap_frac": 0.2194,
+        "mean_jaccard": 0.2644,
+        "mean_exact_recipe_overlap_frac": 0.167,
+        "mean_incumbent_depth": 15.22,
+        "mean_candidate_depth": 16.28,
+        "mean_incumbent_shared_hubs": 29.28,
+        "mean_candidate_shared_hubs": 26.72,
+        "mean_incumbent_toolkit_cost": 47.28,
+        "mean_candidate_toolkit_cost": 108.89
+      },
+      "A3_bidirectional": {
+        "count": 18,
+        "structural_gap": {
+          "count_total": 18,
+          "count_valid": 18,
+          "count_null": 0,
+          "min": 0,
+          "median": 24.5,
+          "mean": 59.17,
+          "max": 227,
+          "buckets_count": {
+            "<=0": 3,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 15
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          },
+          "buckets_pct_of_total": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          }
+        },
+        "physical_gap": {
+          "count_total": 18,
+          "count_valid": 18,
+          "count_null": 0,
+          "min": 0,
+          "median": 24.5,
+          "mean": 62.89,
+          "max": 294,
+          "buckets_count": {
+            "<=0": 3,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 15
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          },
+          "buckets_pct_of_total": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          }
+        },
+        "median_dag_ratio": 1.584,
+        "mean_spill_overhead": 3.72,
+        "max_spill_overhead": 67,
+        "nonzero_spill_count": 1,
+        "mean_useful_overlap_frac": 0.3925,
+        "mean_nontarget_overlap_frac": 0.1391,
+        "mean_jaccard": 0.2227,
+        "mean_exact_recipe_overlap_frac": 0.1039,
+        "mean_incumbent_depth": 15.22,
+        "mean_candidate_depth": 13.5,
+        "mean_incumbent_shared_hubs": 29.28,
+        "mean_candidate_shared_hubs": 33.28,
+        "mean_incumbent_toolkit_cost": 47.28,
+        "mean_candidate_toolkit_cost": 106.44
+      },
+      "best_A2_A3": {
+        "count": 18,
+        "structural_gap": {
+          "count_total": 18,
+          "count_valid": 18,
+          "count_null": 0,
+          "min": 0,
+          "median": 24.5,
+          "mean": 52.39,
+          "max": 179,
+          "buckets_count": {
+            "<=0": 3,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 15
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          },
+          "buckets_pct_of_total": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          }
+        },
+        "physical_gap": {
+          "count_total": 18,
+          "count_valid": 18,
+          "count_null": 0,
+          "min": 0,
+          "median": 24.5,
+          "mean": 58.11,
+          "max": 270,
+          "buckets_count": {
+            "<=0": 3,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 15
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          },
+          "buckets_pct_of_total": {
+            "<=0": 16.67,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 83.33
+          }
+        },
+        "median_dag_ratio": 1.584,
+        "mean_spill_overhead": 5.72,
+        "max_spill_overhead": 103,
+        "nonzero_spill_count": 1,
+        "mean_useful_overlap_frac": 0.4019,
+        "mean_nontarget_overlap_frac": 0.1526,
+        "mean_jaccard": 0.2279,
+        "mean_exact_recipe_overlap_frac": 0.1158,
+        "mean_incumbent_depth": 15.22,
+        "mean_candidate_depth": 14.72,
+        "mean_incumbent_shared_hubs": 29.28,
+        "mean_candidate_shared_hubs": 28.83,
+        "mean_incumbent_toolkit_cost": 47.28,
+        "mean_candidate_toolkit_cost": 99.67
+      }
+    }
+  },
+  "by_cohort_and_family_best": {
+    "cohort1_e2": {
+      "independent": {
+        "count": 4,
+        "structural_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -820,
+          "median": -743.0,
+          "mean": -585.0,
+          "max": -34,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -770,
+          "median": -676.0,
+          "mean": -539.0,
+          "max": -34,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 0.279,
+        "mean_spill_overhead": 46.0,
+        "max_spill_overhead": 90,
+        "nonzero_spill_count": 3,
+        "mean_useful_overlap_frac": 0.09,
+        "mean_nontarget_overlap_frac": 0.0462,
+        "mean_jaccard": 0.0706,
+        "mean_exact_recipe_overlap_frac": 0.0075,
+        "mean_incumbent_depth": 99.25,
+        "mean_candidate_depth": 31.0,
+        "mean_incumbent_shared_hubs": 57.0,
+        "mean_candidate_shared_hubs": 72.0,
+        "mean_incumbent_toolkit_cost": 793.75,
+        "mean_candidate_toolkit_cost": 208.75
+      },
+      "shared": {
+        "count": 4,
+        "structural_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -314,
+          "median": -260.0,
+          "mean": -225.25,
+          "max": -67,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -314,
+          "median": -260.0,
+          "mean": -225.25,
+          "max": -67,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 0.428,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.0869,
+        "mean_nontarget_overlap_frac": 0.0201,
+        "mean_jaccard": 0.0664,
+        "mean_exact_recipe_overlap_frac": 0.007,
+        "mean_incumbent_depth": 324.5,
+        "mean_candidate_depth": 17.0,
+        "mean_incumbent_shared_hubs": 59.25,
+        "mean_candidate_shared_hubs": 30.5,
+        "mean_incumbent_toolkit_cost": 374.25,
+        "mean_candidate_toolkit_cost": 149.0
+      },
+      "mixed": {
+        "count": 4,
+        "structural_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -253,
+          "median": -221.5,
+          "mean": -186.75,
+          "max": -51,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -238,
+          "median": -221.5,
+          "mean": -183.0,
+          "max": -51,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 0.539,
+        "mean_spill_overhead": 3.75,
+        "max_spill_overhead": 15,
+        "nonzero_spill_count": 1,
+        "mean_useful_overlap_frac": 0.0868,
+        "mean_nontarget_overlap_frac": 0.0253,
+        "mean_jaccard": 0.0605,
+        "mean_exact_recipe_overlap_frac": 0.0106,
+        "mean_incumbent_depth": 343.0,
+        "mean_candidate_depth": 16.75,
+        "mean_incumbent_shared_hubs": 55.0,
+        "mean_candidate_shared_hubs": 39.75,
+        "mean_incumbent_toolkit_cost": 386.5,
+        "mean_candidate_toolkit_cost": 199.75
+      },
+      "multiplicative": {
+        "count": 4,
+        "structural_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -224,
+          "median": -207.5,
+          "mean": -207.0,
+          "max": -189,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -224,
+          "median": -207.5,
+          "mean": -207.0,
+          "max": -189,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 0.423,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.1074,
+        "mean_nontarget_overlap_frac": 0.0247,
+        "mean_jaccard": 0.0817,
+        "mean_exact_recipe_overlap_frac": 0.0057,
+        "mean_incumbent_depth": 269.25,
+        "mean_candidate_depth": 16.5,
+        "mean_incumbent_shared_hubs": 59.75,
+        "mean_candidate_shared_hubs": 55.25,
+        "mean_incumbent_toolkit_cost": 331.25,
+        "mean_candidate_toolkit_cost": 124.25
+      },
+      "tiny": {
+        "count": 4,
+        "structural_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -3,
+          "median": -1.5,
+          "mean": -1.75,
+          "max": -1,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": -3,
+          "median": -1.5,
+          "mean": -1.75,
+          "max": -1,
+          "buckets_count": {
+            "<=0": 4,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 0.5,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.5625,
+        "mean_nontarget_overlap_frac": 0.2708,
+        "mean_jaccard": 0.5625,
+        "mean_exact_recipe_overlap_frac": 0.1875,
+        "mean_incumbent_depth": 3.75,
+        "mean_candidate_depth": 2.0,
+        "mean_incumbent_shared_hubs": 0.25,
+        "mean_candidate_shared_hubs": 0.0,
+        "mean_incumbent_toolkit_cost": 2.5,
+        "mean_candidate_toolkit_cost": 0.75
+      }
+    },
+    "cohort2_practice_frontier": {
+      "independent": {
+        "count": 2,
+        "structural_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 14,
+          "median": 91.5,
+          "mean": 91.5,
+          "max": 169,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 2
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 14,
+          "median": 137.0,
+          "mean": 137.0,
+          "max": 260,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 2
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "median_dag_ratio": 1.554,
+        "mean_spill_overhead": 45.5,
+        "max_spill_overhead": 91,
+        "nonzero_spill_count": 1,
+        "mean_useful_overlap_frac": 0.2245,
+        "mean_nontarget_overlap_frac": 0.0563,
+        "mean_jaccard": 0.0996,
+        "mean_exact_recipe_overlap_frac": 0.0226,
+        "mean_incumbent_depth": 15.5,
+        "mean_candidate_depth": 26.5,
+        "mean_incumbent_shared_hubs": 57.0,
+        "mean_candidate_shared_hubs": 66.0,
+        "mean_incumbent_toolkit_cost": 117.5,
+        "mean_candidate_toolkit_cost": 209.0
+      },
+      "shared": {
+        "count": 2,
+        "structural_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 6,
+          "median": 49.0,
+          "mean": 49.0,
+          "max": 92,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 1,
+            ">+10": 1
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 50.0,
+            ">+10": 50.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 50.0,
+            ">+10": 50.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 6,
+          "median": 49.0,
+          "mean": 49.0,
+          "max": 92,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 1,
+            ">+10": 1
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 50.0,
+            ">+10": 50.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 50.0,
+            ">+10": 50.0
+          }
+        },
+        "median_dag_ratio": 1.452,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.5259,
+        "mean_nontarget_overlap_frac": 0.3436,
+        "mean_jaccard": 0.2911,
+        "mean_exact_recipe_overlap_frac": 0.1407,
+        "mean_incumbent_depth": 16.5,
+        "mean_candidate_depth": 16.0,
+        "mean_incumbent_shared_hubs": 31.5,
+        "mean_candidate_shared_hubs": 27.0,
+        "mean_incumbent_toolkit_cost": 60.5,
+        "mean_candidate_toolkit_cost": 109.5
+      },
+      "mixed": {
+        "count": 2,
+        "structural_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 14,
+          "median": 98.0,
+          "mean": 98.0,
+          "max": 182,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 2
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 14,
+          "median": 98.0,
+          "mean": 98.0,
+          "max": 182,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 2
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "median_dag_ratio": 1.628,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.2771,
+        "mean_nontarget_overlap_frac": 0.1084,
+        "mean_jaccard": 0.1201,
+        "mean_exact_recipe_overlap_frac": 0.0577,
+        "mean_incumbent_depth": 16.0,
+        "mean_candidate_depth": 18.0,
+        "mean_incumbent_shared_hubs": 48.5,
+        "mean_candidate_shared_hubs": 26.5,
+        "mean_incumbent_toolkit_cost": 107.5,
+        "mean_candidate_toolkit_cost": 205.5
+      },
+      "multiplicative": {
+        "count": 2,
+        "structural_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 6,
+          "median": 17.5,
+          "mean": 17.5,
+          "max": 29,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 1,
+            ">+10": 1
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 50.0,
+            ">+10": 50.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 50.0,
+            ">+10": 50.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 6,
+          "median": 17.5,
+          "mean": 17.5,
+          "max": 29,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 1,
+            ">+10": 1
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 50.0,
+            ">+10": 50.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 50.0,
+            ">+10": 50.0
+          }
+        },
+        "median_dag_ratio": 1.235,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.3889,
+        "mean_nontarget_overlap_frac": 0.093,
+        "mean_jaccard": 0.2121,
+        "mean_exact_recipe_overlap_frac": 0.0299,
+        "mean_incumbent_depth": 12.0,
+        "mean_candidate_depth": 10.0,
+        "mean_incumbent_shared_hubs": 32.5,
+        "mean_candidate_shared_hubs": 31.5,
+        "mean_incumbent_toolkit_cost": 52.5,
+        "mean_candidate_toolkit_cost": 70.0
+      },
+      "tiny": {
+        "count": 2,
+        "structural_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 0,
+          "median": 0.0,
+          "mean": 0.0,
+          "max": 0,
+          "buckets_count": {
+            "<=0": 2,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 2,
+          "count_valid": 2,
+          "count_null": 0,
+          "min": 0,
+          "median": 0.0,
+          "mean": 0.0,
+          "max": 0,
+          "buckets_count": {
+            "<=0": 2,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 1.0,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.8334,
+        "mean_nontarget_overlap_frac": 0.5,
+        "mean_jaccard": 0.75,
+        "mean_exact_recipe_overlap_frac": 0.5834,
+        "mean_incumbent_depth": 2.5,
+        "mean_candidate_depth": 3.0,
+        "mean_incumbent_shared_hubs": 0.5,
+        "mean_candidate_shared_hubs": 1.5,
+        "mean_incumbent_toolkit_cost": 1.0,
+        "mean_candidate_toolkit_cost": 1.0
+      }
+    },
+    "cohort3_scored_pilot": {
+      "independent": {
+        "count": 3,
+        "structural_gap": {
+          "count_total": 3,
+          "count_valid": 3,
+          "count_null": 0,
+          "min": 27,
+          "median": 68.0,
+          "mean": 87.33,
+          "max": 167,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 3
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 3,
+          "count_valid": 3,
+          "count_null": 0,
+          "min": 27,
+          "median": 68.0,
+          "mean": 121.67,
+          "max": 270,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 3
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "median_dag_ratio": 1.827,
+        "mean_spill_overhead": 34.33,
+        "max_spill_overhead": 103,
+        "nonzero_spill_count": 1,
+        "mean_useful_overlap_frac": 0.234,
+        "mean_nontarget_overlap_frac": 0.0319,
+        "mean_jaccard": 0.0967,
+        "mean_exact_recipe_overlap_frac": 0.005,
+        "mean_incumbent_depth": 18.33,
+        "mean_candidate_depth": 30.67,
+        "mean_incumbent_shared_hubs": 52.0,
+        "mean_candidate_shared_hubs": 59.33,
+        "mean_incumbent_toolkit_cost": 90.33,
+        "mean_candidate_toolkit_cost": 177.67
+      },
+      "shared": {
+        "count": 4,
+        "structural_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": 15,
+          "median": 62.0,
+          "mean": 72.25,
+          "max": 150,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 4
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": 15,
+          "median": 62.0,
+          "mean": 72.25,
+          "max": 150,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 4
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "median_dag_ratio": 1.905,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.3959,
+        "mean_nontarget_overlap_frac": 0.1325,
+        "mean_jaccard": 0.1549,
+        "mean_exact_recipe_overlap_frac": 0.0494,
+        "mean_incumbent_depth": 15.25,
+        "mean_candidate_depth": 14.25,
+        "mean_incumbent_shared_hubs": 28.25,
+        "mean_candidate_shared_hubs": 26.25,
+        "mean_incumbent_toolkit_cost": 45.0,
+        "mean_candidate_toolkit_cost": 117.25
+      },
+      "mixed": {
+        "count": 4,
+        "structural_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": 14,
+          "median": 19.0,
+          "mean": 57.75,
+          "max": 179,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 4
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": 14,
+          "median": 19.0,
+          "mean": 57.75,
+          "max": 179,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 4
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "median_dag_ratio": 1.657,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.2918,
+        "mean_nontarget_overlap_frac": 0.0491,
+        "mean_jaccard": 0.1222,
+        "mean_exact_recipe_overlap_frac": 0.0193,
+        "mean_incumbent_depth": 17.75,
+        "mean_candidate_depth": 11.5,
+        "mean_incumbent_shared_hubs": 28.5,
+        "mean_candidate_shared_hubs": 18.5,
+        "mean_incumbent_toolkit_cost": 48.5,
+        "mean_candidate_toolkit_cost": 106.25
+      },
+      "multiplicative": {
+        "count": 4,
+        "structural_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": 15,
+          "median": 44.0,
+          "mean": 40.25,
+          "max": 58,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 4
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 4,
+          "count_valid": 4,
+          "count_null": 0,
+          "min": 15,
+          "median": 44.0,
+          "mean": 40.25,
+          "max": 58,
+          "buckets_count": {
+            "<=0": 0,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 4
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 0.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 100.0
+          }
+        },
+        "median_dag_ratio": 1.517,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.398,
+        "mean_nontarget_overlap_frac": 0.0644,
+        "mean_jaccard": 0.1885,
+        "mean_exact_recipe_overlap_frac": 0.0202,
+        "mean_incumbent_depth": 19.5,
+        "mean_candidate_depth": 15.25,
+        "mean_incumbent_shared_hubs": 35.25,
+        "mean_candidate_shared_hubs": 40.0,
+        "mean_incumbent_toolkit_cost": 50.25,
+        "mean_candidate_toolkit_cost": 90.5
+      },
+      "tiny": {
+        "count": 3,
+        "structural_gap": {
+          "count_total": 3,
+          "count_valid": 3,
+          "count_null": 0,
+          "min": 0,
+          "median": 0.0,
+          "mean": 0.0,
+          "max": 0,
+          "buckets_count": {
+            "<=0": 3,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "physical_gap": {
+          "count_total": 3,
+          "count_valid": 3,
+          "count_null": 0,
+          "min": 0,
+          "median": 0.0,
+          "mean": 0.0,
+          "max": 0,
+          "buckets_count": {
+            "<=0": 3,
+            "+1..+3": 0,
+            "+4..+10": 0,
+            ">+10": 0
+          },
+          "buckets_pct_of_valid": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          },
+          "buckets_pct_of_total": {
+            "<=0": 100.0,
+            "+1..+3": 0.0,
+            "+4..+10": 0.0,
+            ">+10": 0.0
+          }
+        },
+        "median_dag_ratio": 1.0,
+        "mean_spill_overhead": 0.0,
+        "max_spill_overhead": 0,
+        "nonzero_spill_count": 0,
+        "mean_useful_overlap_frac": 0.7301,
+        "mean_nontarget_overlap_frac": 0.5556,
+        "mean_jaccard": 0.65,
+        "mean_exact_recipe_overlap_frac": 0.5714,
+        "mean_incumbent_depth": 3.0,
+        "mean_candidate_depth": 3.0,
+        "mean_incumbent_shared_hubs": 1.0,
+        "mean_candidate_shared_hubs": 0.67,
+        "mean_incumbent_toolkit_cost": 1.67,
+        "mean_candidate_toolkit_cost": 1.67
+      }
+    }
+  },
+  "by_method_frontier_only": {
+    "A2_macro": {
+      "count": 28,
+      "structural_gap": {
+        "count_total": 28,
+        "count_valid": 28,
+        "count_null": 0,
+        "min": 0,
+        "median": 33.0,
+        "mean": 59.96,
+        "max": 182,
+        "buckets_count": {
+          "<=0": 5,
+          "+1..+3": 0,
+          "+4..+10": 1,
+          ">+10": 22
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 3.57,
+          ">+10": 78.57
+        },
+        "buckets_pct_of_total": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 3.57,
+          ">+10": 78.57
+        }
+      },
+      "physical_gap": {
+        "count_total": 28,
+        "count_valid": 28,
+        "count_null": 0,
+        "min": 0,
+        "median": 33.0,
+        "mean": 66.89,
+        "max": 270,
+        "buckets_count": {
+          "<=0": 5,
+          "+1..+3": 0,
+          "+4..+10": 1,
+          ">+10": 22
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 3.57,
+          ">+10": 78.57
+        },
+        "buckets_pct_of_total": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 3.57,
+          ">+10": 78.57
+        }
+      },
+      "median_dag_ratio": 1.741,
+      "mean_spill_overhead": 6.93,
+      "max_spill_overhead": 103,
+      "nonzero_spill_count": 2,
+      "mean_useful_overlap_frac": 0.4636,
+      "mean_nontarget_overlap_frac": 0.2522,
+      "mean_jaccard": 0.2857,
+      "mean_exact_recipe_overlap_frac": 0.1843,
+      "mean_incumbent_depth": 14.25,
+      "mean_candidate_depth": 16.14,
+      "mean_incumbent_shared_hubs": 30.96,
+      "mean_candidate_shared_hubs": 27.61,
+      "mean_incumbent_toolkit_cost": 54.61,
+      "mean_candidate_toolkit_cost": 114.57
+    },
+    "A3_bidirectional": {
+      "count": 28,
+      "structural_gap": {
+        "count_total": 28,
+        "count_valid": 28,
+        "count_null": 0,
+        "min": 0,
+        "median": 20.5,
+        "mean": 59.86,
+        "max": 227,
+        "buckets_count": {
+          "<=0": 5,
+          "+1..+3": 0,
+          "+4..+10": 2,
+          ">+10": 21
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 7.14,
+          ">+10": 75.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 7.14,
+          ">+10": 75.0
+        }
+      },
+      "physical_gap": {
+        "count_total": 28,
+        "count_valid": 28,
+        "count_null": 0,
+        "min": 0,
+        "median": 20.5,
+        "mean": 66.36,
+        "max": 309,
+        "buckets_count": {
+          "<=0": 5,
+          "+1..+3": 0,
+          "+4..+10": 2,
+          ">+10": 21
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 7.14,
+          ">+10": 75.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 7.14,
+          ">+10": 75.0
+        }
+      },
+      "median_dag_ratio": 1.545,
+      "mean_spill_overhead": 6.5,
+      "max_spill_overhead": 90,
+      "nonzero_spill_count": 3,
+      "mean_useful_overlap_frac": 0.4089,
+      "mean_nontarget_overlap_frac": 0.1617,
+      "mean_jaccard": 0.2436,
+      "mean_exact_recipe_overlap_frac": 0.1246,
+      "mean_incumbent_depth": 14.25,
+      "mean_candidate_depth": 13.25,
+      "mean_incumbent_shared_hubs": 30.96,
+      "mean_candidate_shared_hubs": 34.36,
+      "mean_incumbent_toolkit_cost": 54.61,
+      "mean_candidate_toolkit_cost": 114.46
+    },
+    "best_A2_A3": {
+      "count": 28,
+      "structural_gap": {
+        "count_total": 28,
+        "count_valid": 28,
+        "count_null": 0,
+        "min": 0,
+        "median": 20.5,
+        "mean": 51.96,
+        "max": 182,
+        "buckets_count": {
+          "<=0": 5,
+          "+1..+3": 0,
+          "+4..+10": 2,
+          ">+10": 21
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 7.14,
+          ">+10": 75.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 7.14,
+          ">+10": 75.0
+        }
+      },
+      "physical_gap": {
+        "count_total": 28,
+        "count_valid": 28,
+        "count_null": 0,
+        "min": 0,
+        "median": 20.5,
+        "mean": 58.89,
+        "max": 270,
+        "buckets_count": {
+          "<=0": 5,
+          "+1..+3": 0,
+          "+4..+10": 2,
+          ">+10": 21
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 7.14,
+          ">+10": 75.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 17.86,
+          "+1..+3": 0.0,
+          "+4..+10": 7.14,
+          ">+10": 75.0
+        }
+      },
+      "median_dag_ratio": 1.545,
+      "mean_spill_overhead": 6.93,
+      "max_spill_overhead": 103,
+      "nonzero_spill_count": 2,
+      "mean_useful_overlap_frac": 0.4191,
+      "mean_nontarget_overlap_frac": 0.1768,
+      "mean_jaccard": 0.2517,
+      "mean_exact_recipe_overlap_frac": 0.1341,
+      "mean_incumbent_depth": 14.25,
+      "mean_candidate_depth": 14.71,
+      "mean_incumbent_shared_hubs": 30.96,
+      "mean_candidate_shared_hubs": 29.43,
+      "mean_incumbent_toolkit_cost": 54.61,
+      "mean_candidate_toolkit_cost": 106.57
+    }
+  },
+  "by_family_frontier_only_best": {
+    "independent": {
+      "count": 5,
+      "structural_gap": {
+        "count_total": 5,
+        "count_valid": 5,
+        "count_null": 0,
+        "min": 14,
+        "median": 68.0,
+        "mean": 89.0,
+        "max": 169,
+        "buckets_count": {
+          "<=0": 0,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 5
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 100.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 100.0
+        }
+      },
+      "physical_gap": {
+        "count_total": 5,
+        "count_valid": 5,
+        "count_null": 0,
+        "min": 14,
+        "median": 68.0,
+        "mean": 127.8,
+        "max": 270,
+        "buckets_count": {
+          "<=0": 0,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 5
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 100.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 100.0
+        }
+      },
+      "median_dag_ratio": 1.707,
+      "mean_spill_overhead": 38.8,
+      "max_spill_overhead": 103,
+      "nonzero_spill_count": 2,
+      "mean_useful_overlap_frac": 0.2302,
+      "mean_nontarget_overlap_frac": 0.0417,
+      "mean_jaccard": 0.0978,
+      "mean_exact_recipe_overlap_frac": 0.012,
+      "mean_incumbent_depth": 17.2,
+      "mean_candidate_depth": 29.0,
+      "mean_incumbent_shared_hubs": 54.0,
+      "mean_candidate_shared_hubs": 62.0,
+      "mean_incumbent_toolkit_cost": 101.2,
+      "mean_candidate_toolkit_cost": 190.2
+    },
+    "shared": {
+      "count": 6,
+      "structural_gap": {
+        "count_total": 6,
+        "count_valid": 6,
+        "count_null": 0,
+        "min": 6,
+        "median": 55.5,
+        "mean": 64.5,
+        "max": 150,
+        "buckets_count": {
+          "<=0": 0,
+          "+1..+3": 0,
+          "+4..+10": 1,
+          ">+10": 5
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 16.67,
+          ">+10": 83.33
+        },
+        "buckets_pct_of_total": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 16.67,
+          ">+10": 83.33
+        }
+      },
+      "physical_gap": {
+        "count_total": 6,
+        "count_valid": 6,
+        "count_null": 0,
+        "min": 6,
+        "median": 55.5,
+        "mean": 64.5,
+        "max": 150,
+        "buckets_count": {
+          "<=0": 0,
+          "+1..+3": 0,
+          "+4..+10": 1,
+          ">+10": 5
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 16.67,
+          ">+10": 83.33
+        },
+        "buckets_pct_of_total": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 16.67,
+          ">+10": 83.33
+        }
+      },
+      "median_dag_ratio": 1.721,
+      "mean_spill_overhead": 0.0,
+      "max_spill_overhead": 0,
+      "nonzero_spill_count": 0,
+      "mean_useful_overlap_frac": 0.4392,
+      "mean_nontarget_overlap_frac": 0.2028,
+      "mean_jaccard": 0.2003,
+      "mean_exact_recipe_overlap_frac": 0.0799,
+      "mean_incumbent_depth": 15.67,
+      "mean_candidate_depth": 14.83,
+      "mean_incumbent_shared_hubs": 29.33,
+      "mean_candidate_shared_hubs": 26.5,
+      "mean_incumbent_toolkit_cost": 50.17,
+      "mean_candidate_toolkit_cost": 114.67
+    },
+    "mixed": {
+      "count": 6,
+      "structural_gap": {
+        "count_total": 6,
+        "count_valid": 6,
+        "count_null": 0,
+        "min": 14,
+        "median": 19.0,
+        "mean": 71.17,
+        "max": 182,
+        "buckets_count": {
+          "<=0": 0,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 6
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 100.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 100.0
+        }
+      },
+      "physical_gap": {
+        "count_total": 6,
+        "count_valid": 6,
+        "count_null": 0,
+        "min": 14,
+        "median": 19.0,
+        "mean": 71.17,
+        "max": 182,
+        "buckets_count": {
+          "<=0": 0,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 6
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 100.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 100.0
+        }
+      },
+      "median_dag_ratio": 1.657,
+      "mean_spill_overhead": 0.0,
+      "max_spill_overhead": 0,
+      "nonzero_spill_count": 0,
+      "mean_useful_overlap_frac": 0.2868,
+      "mean_nontarget_overlap_frac": 0.0689,
+      "mean_jaccard": 0.1215,
+      "mean_exact_recipe_overlap_frac": 0.0321,
+      "mean_incumbent_depth": 17.17,
+      "mean_candidate_depth": 13.67,
+      "mean_incumbent_shared_hubs": 35.17,
+      "mean_candidate_shared_hubs": 21.17,
+      "mean_incumbent_toolkit_cost": 68.17,
+      "mean_candidate_toolkit_cost": 139.33
+    },
+    "multiplicative": {
+      "count": 6,
+      "structural_gap": {
+        "count_total": 6,
+        "count_valid": 6,
+        "count_null": 0,
+        "min": 6,
+        "median": 34.0,
+        "mean": 32.67,
+        "max": 58,
+        "buckets_count": {
+          "<=0": 0,
+          "+1..+3": 0,
+          "+4..+10": 1,
+          ">+10": 5
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 16.67,
+          ">+10": 83.33
+        },
+        "buckets_pct_of_total": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 16.67,
+          ">+10": 83.33
+        }
+      },
+      "physical_gap": {
+        "count_total": 6,
+        "count_valid": 6,
+        "count_null": 0,
+        "min": 6,
+        "median": 34.0,
+        "mean": 32.67,
+        "max": 58,
+        "buckets_count": {
+          "<=0": 0,
+          "+1..+3": 0,
+          "+4..+10": 1,
+          ">+10": 5
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 16.67,
+          ">+10": 83.33
+        },
+        "buckets_pct_of_total": {
+          "<=0": 0.0,
+          "+1..+3": 0.0,
+          "+4..+10": 16.67,
+          ">+10": 83.33
+        }
+      },
+      "median_dag_ratio": 1.495,
+      "mean_spill_overhead": 0.0,
+      "max_spill_overhead": 0,
+      "nonzero_spill_count": 0,
+      "mean_useful_overlap_frac": 0.395,
+      "mean_nontarget_overlap_frac": 0.074,
+      "mean_jaccard": 0.1963,
+      "mean_exact_recipe_overlap_frac": 0.0234,
+      "mean_incumbent_depth": 17.0,
+      "mean_candidate_depth": 13.5,
+      "mean_incumbent_shared_hubs": 34.33,
+      "mean_candidate_shared_hubs": 37.17,
+      "mean_incumbent_toolkit_cost": 51.0,
+      "mean_candidate_toolkit_cost": 83.67
+    },
+    "tiny": {
+      "count": 5,
+      "structural_gap": {
+        "count_total": 5,
+        "count_valid": 5,
+        "count_null": 0,
+        "min": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0,
+        "buckets_count": {
+          "<=0": 5,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 0
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 100.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 0.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 100.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 0.0
+        }
+      },
+      "physical_gap": {
+        "count_total": 5,
+        "count_valid": 5,
+        "count_null": 0,
+        "min": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "max": 0,
+        "buckets_count": {
+          "<=0": 5,
+          "+1..+3": 0,
+          "+4..+10": 0,
+          ">+10": 0
+        },
+        "buckets_pct_of_valid": {
+          "<=0": 100.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 0.0
+        },
+        "buckets_pct_of_total": {
+          "<=0": 100.0,
+          "+1..+3": 0.0,
+          "+4..+10": 0.0,
+          ">+10": 0.0
+        }
+      },
+      "median_dag_ratio": 1.0,
+      "mean_spill_overhead": 0.0,
+      "max_spill_overhead": 0,
+      "nonzero_spill_count": 0,
+      "mean_useful_overlap_frac": 0.7714,
+      "mean_nontarget_overlap_frac": 0.5333,
+      "mean_jaccard": 0.69,
+      "mean_exact_recipe_overlap_frac": 0.5762,
+      "mean_incumbent_depth": 2.8,
+      "mean_candidate_depth": 3.0,
+      "mean_incumbent_shared_hubs": 0.8,
+      "mean_candidate_shared_hubs": 1.0,
+      "mean_incumbent_toolkit_cost": 1.4,
+      "mean_candidate_toolkit_cost": 1.4
+    }
+  },
+  "cohort1_e2_vs_witness_best": {
+    "structural_gap_to_witness": {
+      "count_total": 20,
+      "count_valid": 20,
+      "count_null": 0,
+      "min": 0,
+      "median": 45.5,
+      "mean": 55.05,
+      "max": 119,
+      "buckets_count": {
+        "<=0": 4,
+        "+1..+3": 0,
+        "+4..+10": 1,
+        ">+10": 15
+      },
+      "buckets_pct_of_valid": {
+        "<=0": 20.0,
+        "+1..+3": 0.0,
+        "+4..+10": 5.0,
+        ">+10": 75.0
+      },
+      "buckets_pct_of_total": {
+        "<=0": 20.0,
+        "+1..+3": 0.0,
+        "+4..+10": 5.0,
+        ">+10": 75.0
+      }
+    },
+    "physical_gap_to_witness": {
+      "count_total": 20,
+      "count_valid": 20,
+      "count_null": 0,
+      "min": 0,
+      "median": 45.5,
+      "mean": 65.0,
+      "max": 199,
+      "buckets_count": {
+        "<=0": 4,
+        "+1..+3": 0,
+        "+4..+10": 1,
+        ">+10": 15
+      },
+      "buckets_pct_of_valid": {
+        "<=0": 20.0,
+        "+1..+3": 0.0,
+        "+4..+10": 5.0,
+        ">+10": 75.0
+      },
+      "buckets_pct_of_total": {
+        "<=0": 20.0,
+        "+1..+3": 0.0,
+        "+4..+10": 5.0,
+        ">+10": 75.0
+      }
+    },
+    "mean_witness_nontarget_overlap_frac": 0.2434
+  },
+  "inputs_sha256": {
+    "e2_benchmark_manifest.json": "fcffcee7f479cc9856cbe2c4cddf105131024c94d9586ff48cc4f06c8159d0cf",
+    "practice.csv": "457d430b0bc4103ca981c8325c59dd3d5b0b07ba3140de8dd8d0388b45fc41f5",
+    "scored.csv": "42e6d7d594ee205bcde6cf750a86854225ff325b9ff996a0e4939b4c4eadb1b8",
+    "e3_scored_results.jsonl": "5bf44620a50669ba8149cfbeb13f07b201f039ff3c3b6e8372421f2ad8510ee8"
+  },
+  "records_sha256": "1d124409b4a37353089aae16cc9b4d479b78816f718dc33aeb44c9ceb4cdc68c"
+}

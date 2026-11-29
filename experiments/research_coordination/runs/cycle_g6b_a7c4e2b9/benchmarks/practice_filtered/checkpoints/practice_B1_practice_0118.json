@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "practice_0118",
+  "arm": "B1",
+  "completed": true,
+  "elapsed_cpu_s": 1.178675473999995,
+  "best_code": [
+    [
+      "*",
+      1,
+      1,
+      4
+    ],
+    [
+      "+",
+      4,
+      2,
+      5
+    ],
+    [
+      "*",
+      4,
+      4,
+      6
+    ],
+    [
+      "*",
+      6,
+      4,
+      7
+    ],
+    [
+      "-",
+      7,
+      3,
+      8
+    ],
+    [
+      "*",
+      5,
+      8,
+      9
+    ],
+    [
+      "-",
+      9,
+      1,
+      10
+    ],
+    [
+      "*",
+      2,
+      7,
+      11
+    ],
+    [
+      "-",
+      2,
+      1,
+      12
+    ],
+    [
+      "+",
+      11,
+      12,
+      13
+    ],
+    [
+      "+",
+      13,
+      6,
+      14
+    ],
+    [
+      "*",
+      14,
+      1,
+      15
+    ],
+    [
+      "+",
+      3,
+      0,
+      16
+    ],
+    [
+      "*",
+      14,
+      16,
+      17
+    ],
+    [
+      "-",
+      17,
+      13,
+      18
+    ],
+    [
+      "-",
+      18,
+      15,
+      19
+    ],
+    [
+      "*",
+      8,
+      4,
+      20
+    ],
+    [
+      "-",
+      19,
+      20,
+      21
+    ],
+    [
+      "+",
+      7,
+      4,
+      22
+    ],
+    [
+      "+",
+      22,
+      8,
+      23
+    ],
+    [
+      "-",
+      14,
+      23,
+      24
+    ],
+    [
+      "-",
+      24,
+      22,
+      25
+    ],
+    [
+      "+",
+      25,
+      11,
+      26
+    ],
+    [
+      "-",
+      10,
+      6,
+      27
+    ],
+    [
+      "+",
+      27,
+      21,
+      28
+    ],
+    [
+      "+",
+      26,
+      28,
+      29
+    ],
+    [
+      "+",
+      28,
+      9,
+      30
+    ],
+    [
+      "-",
+      18,
+      11,
+      31
+    ],
+    [
+      "*",
+      23,
+      1,
+      32
+    ],
+    [
+      "+",
+      31,
+      32,
+      33
+    ],
+    [
+      "+",
+      6,
+      16,
+      34
+    ],
+    [
+      "*",
+      24,
+      34,
+      35
+    ],
+    [
+      "*",
+      18,
+      16,
+      36
+    ]
+  ],
+  "record": {
+    "puzzle_id": "practice_0118",
+    "arm": "B1",
+    "region_id": "74b5c751f395f97a19cc651a13b3a06ee6a152f99eb56f00b9b45de6de532bb3",
+    "target_count": 6,
+    "region_size": 33,
+    "frontier_values_initial": [
+      16,
+      256,
+      4081,
+      45056,
+      45319,
+      110183,
+      110187,
+      725360
+    ],
+    "frontier_values_kept": [],
+    "frontier_values_removed": [
+      16,
+      256,
+      4081,
+      45056,
+      45319,
+      110183,
+      110187,
+      725360
+    ],
+    "frontier_values_replaced": [],
+    "new_shared_hubs": [],
+    "new_producers": 0,
+    "producers_selected_by_milp": 0,
+    "regional_cost_before": 33,
+    "regional_cost_after": 33,
+    "global_dag_cost_before": 33,
+    "global_dag_cost_after": 33,
+    "physical_length_before": 33,
+    "physical_length_after": 33,
+    "scheduler_winner": "original",
+    "milp_status": "TIME_LIMIT",
+    "milp_gap": null,
+    "generation_cpu_s": 0.272245,
+    "milp_cpu_s": 0.889213,
+    "compilation_cpu_s": 0.0,
+    "validation_status": "VALID"
+  },
+  "witness_dags": []
+}

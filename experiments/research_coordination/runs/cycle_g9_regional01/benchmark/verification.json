@@ -1,0 +1,11 @@
+{
+  "input_hashes_match": 7,
+  "artifact_hashes_match": 2,
+  "public_byte_identical": true,
+  "witness_semantics_identical": true,
+  "variable_fields": [
+    "proof.cpu"
+  ],
+  "distinct_practice_sources": 18,
+  "unit_tests": 4
+}

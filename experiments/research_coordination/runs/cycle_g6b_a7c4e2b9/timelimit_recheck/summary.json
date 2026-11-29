@@ -1,0 +1,24 @@
+{
+  "total_models": 11,
+  "status_15s_counts": {
+    "TIME_LIMIT": 11
+  },
+  "status_30s_counts": {
+    "TIME_LIMIT": 7,
+    "INFEASIBLE": 4
+  },
+  "final_status_counts": {
+    "TIME_LIMIT": 7,
+    "INFEASIBLE": 4
+  },
+  "structural_improvements": 0,
+  "physical_improvements": 0,
+  "total_saved": 0,
+  "total_cpu_s": 454.2608,
+  "total_wall_s": 460.7118,
+  "output_sha256": {
+    "recheck_results.jsonl": "8a5db7decb1881aa40b9fec5cddd19293d52bcb4d86abecadcc6b977457392d4",
+    "witness_dags.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "improved_programs.csv": "d3b0dbafb323ab28ba94b0d41f18220e63b9342fadbc4618e00fae591770cbd0"
+  }
+}
